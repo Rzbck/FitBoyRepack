@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-11-28T19:28:20.348588+00:00",
+  "generated_at": "2026-11-28T19:29:14.662858+00:00",
   "source_pages": 827,
   "last_full_scan_at": "2026-11-28T15:04:26.644025+00:00",
   "games": [
@@ -16,7 +16,59 @@
         "First-person",
         "3D"
       ],
-      "repack_size": "1.7 GB"
+      "repack_size": "1.7 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/9f/ee/9feebb83-c159-42c6-84c3-02a4a6f2fde5.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/9f/ee/9feebb83-c159-42c6-84c3-02a4a6f2fde5.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/50/54/505454b2-4141-4fe8-87bc-afbfd94fc4d9.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/50/54/505454b2-4141-4fe8-87bc-afbfd94fc4d9.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/0e/5c/0e5c263b-a7b7-4223-b772-4ee7efa4ec86.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/0e/5c/0e5c263b-a7b7-4223-b772-4ee7efa4ec86.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/89/57/8957c0f6-ff32-4903-9a1a-798cfb591460.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/89/57/8957c0f6-ff32-4903-9a1a-798cfb591460.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/0b/69/0b695622-299f-47bb-9175-e8b213e5df4f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/0b/69/0b695622-299f-47bb-9175-e8b213e5df4f.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/39/ab/39ab308c-fa44-4480-89f4-db9c2f8795be.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/39/ab/39ab308c-fa44-4480-89f4-db9c2f8795be.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-11-28T19:29:14.661469+00:00",
+      "details": {
+        "description": "WELCOME TO ANIMALY BAR!\nAfter animals won the war against humans, the world is now under their control. As a gorilla bartender at Animaly Bar, prepare drinks, carefully observe customers, and analyze their behavior. Because some of them may be humans in disguise.\nIdentify the suspects, wait for the right moment, and eliminate them. But be careful… choosing the wrong target or letting too many humans slip away can lead to serious consequences.\nDefend your bar against nightly invasions, maintain order, and survive. In Animaly Bar, no one is as they seem.\nIdentify. Decide. Eliminate.\nCarefully examine incoming customers. Some may be humans in disguise. If you suspect one, shoot… but don’t make a mistake.\nRun the Bar\nCollect stools, clean the floors, take out the trash, and restock drinks. Manage all the daily tasks of a real bar yourself.\nPrepare Orders\nFollow the given recipes to prepare drinks and serve orders completely and accurately.\nDefend Your Bar\nOn some nights, humans wearing animal costumes attack your bar. Stop anyone who gets inside and don’t let anything be taken.\nFear-Filled Moments\nFace the creature that haunts the bar!\nFEATURES\nIdentify Suspects\nCarefully analyze humans hiding among animals and make the right decisions.\nRun Your Bar\nControl all daily tasks from cleaning to inventory management.\nFollow Recipes\nPrepare drinks using the correct recipes to fulfill orders.\nDefend Against Invasions\nSome nights your bar is attacked. Stop intruders and protect your supplies.\nYour Choices Have Consequences\nWrong decisions can lead to financial loss and chaos.\nPlaytime\nApproximately 1.5–2 Hours of Gameplay",
+        "game_features": [],
+        "repack_features": [
+          "Based on Animaly.Bar.NO.HUMANITY-TENOKE ISO release: tenoke-animaly.bar.no.humanity.iso (2,831,468,544 bytes)",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 2.6 to 1.7 GB)",
+          "Installation takes 1-2 minutes",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 2.5 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-11-28T19:29:14.661469+00:00"
     },
     {
       "id": "company-of-heroes-3",

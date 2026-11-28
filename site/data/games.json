@@ -1,9 +1,24 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-11-28T20:46:10.284545+00:00",
+  "generated_at": "2026-11-28T21:58:28.278226+00:00",
   "source_pages": 827,
   "last_full_scan_at": "2026-11-28T15:04:26.644025+00:00",
   "games": [
+    {
+      "id": "wall-world-strategy",
+      "title": "Wall World Strategy – v1.0.0.278",
+      "source_url": "https://fitgirl-repacks.site/wall-world-strategy/",
+      "image_url": "https://i7.imageban.ru/out/2026/11/28/dc9ed5a6ae78c08bfe55ec96b424809b.jpg",
+      "post_date": "2026-11-29T00:54:39+03:00",
+      "genres": [
+        "Managerial",
+        "Strategy",
+        "Side",
+        "Top-down",
+        "3D"
+      ],
+      "repack_size": "1.2 GB"
+    },
     {
       "id": "sir-whoopass-immortal-death",
       "title": "Sir Whoopass: Immortal Death – Ultimate Rumble Edition! – v4.0.0 + 4 DLCs",

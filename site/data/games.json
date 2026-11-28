@@ -1,9 +1,23 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-11-28T15:04:26.644025+00:00",
+  "generated_at": "2026-11-28T19:28:20.348588+00:00",
   "source_pages": 827,
   "last_full_scan_at": "2026-11-28T15:04:26.644025+00:00",
   "games": [
+    {
+      "id": "animaly-bar-no-humanity",
+      "title": "Animaly Bar: NO HUMANITY!",
+      "source_url": "https://fitgirl-repacks.site/animaly-bar-no-humanity/",
+      "image_url": "https://i6.imageban.ru/out/2026/11/28/bdd5e0b611fd614df60190643c5849bf.jpg",
+      "post_date": "2026-11-28T22:25:16+03:00",
+      "genres": [
+        "Action",
+        "Adventure",
+        "First-person",
+        "3D"
+      ],
+      "repack_size": "1.7 GB"
+    },
     {
       "id": "company-of-heroes-3",
       "title": "Company of Heroes 3: Ultimate Bundle, v3.0.3.52650 + 10 DLCs",

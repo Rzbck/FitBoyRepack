@@ -1,9 +1,83 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-11-28T21:59:08.030692+00:00",
+  "generated_at": "2026-11-28T23:16:10.333181+00:00",
   "source_pages": 827,
   "last_full_scan_at": "2026-11-28T15:04:26.644025+00:00",
   "games": [
+    {
+      "id": "tank-squad",
+      "title": "Tank Squad – v1.4.0 Rev 17149 + Ponyri DLC",
+      "source_url": "https://fitgirl-repacks.site/tank-squad/",
+      "image_url": "https://i4.imageban.ru/out/2025/05/11/55cfbd94fc83e369075a6896f8948c7d.jpg",
+      "post_date": "2026-11-29T01:30:16+03:00",
+      "genres": [
+        "Strategy",
+        "Management",
+        "World War II",
+        "First-person",
+        "Third-person",
+        "3D"
+      ],
+      "repack_size": "6.9 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/9d/2a/9d2a1bbf-8c1c-48f0-acde-821ae1ba7708.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/9d/2a/9d2a1bbf-8c1c-48f0-acde-821ae1ba7708.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/63/60/6360a868-b01d-4772-b8a8-3e2166968bc1.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/63/60/6360a868-b01d-4772-b8a8-3e2166968bc1.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/74/9b/749b18d7-23bf-472d-ac0e-39a274a1bf8c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/74/9b/749b18d7-23bf-472d-ac0e-39a274a1bf8c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/56/63/5663c24e-89e6-4792-b0f5-d423a8b7e1ec.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/56/63/5663c24e-89e6-4792-b0f5-d423a8b7e1ec.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/80/f2/80f2390b-fa7f-475c-aafe-2f4048d3067b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/80/f2/80f2390b-fa7f-475c-aafe-2f4048d3067b.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/d6/af/d6af8a0b-e8f0-491e-9e3d-40d32b3dab7a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d6/af/d6af8a0b-e8f0-491e-9e3d-40d32b3dab7a.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:18:05.045422+00:00",
+      "details": {
+        "description": "Tank Squad is a tactical-combat action game, where you take command of your tank squad and lead it during tank battles of World War II. Take part in historical battles, set in linear campaigns, alone or with up to three friends. Each player can control his own tank or be a part of your tank crew.\nEach battle is a separate mission in the campaign, with separate objectives that you need to achieve to win the battle. Plan ahead of your strategy and tactics, use infantry, artillery and air support when it is available. Minimize your losses, to be prepared properly for the final battle of the campaign.",
+        "game_features": [
+          "Tanks that have been damaged during the battle can be restored to serviceability during out-of-battle repairs at the repair station. Repair damages taken during battle. Replenish tank ammo (main gun and machine guns).",
+          "Manage your soldiers. Replace the deceased, heal the wounded. Improve your crewmen skills, as they earn experience and gain levels.",
+          "Play out battles in co-operative mode supporting a total of 4 players. Use the tank radio (VoIP) to communicate and issue orders to coordinate the units in your squad.",
+          "When the battle is over, collect your own as well as your enemies’ damaged vehicles. Work together at the repair station to get your tanks back in action faster."
+        ],
+        "repack_features": [
+          "Based on Tank.Squad-TENOKE ISO release: tenoke-tank.squad.iso (17,747,107,840 bytes)",
+          "Game version: v1.0 Rev 12985",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 16.5 to 5.9 GB)",
+          "Installation takes 5-25 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 16.5 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:18:05.045422+00:00"
+    },
     {
       "id": "wall-world-strategy",
       "title": "Wall World Strategy – v1.0.0.278",
@@ -169149,80 +169223,6 @@
           "Installation takes 1-3 minutes (depending on your system)",
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: 2 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:18:05.045422+00:00"
-    },
-    {
-      "id": "tank-squad",
-      "title": "Tank Squad – v1.0 Rev 12985",
-      "source_url": "https://fitgirl-repacks.site/tank-squad/",
-      "image_url": "https://i4.imageban.ru/out/2025/05/11/55cfbd94fc83e369075a6896f8948c7d.jpg",
-      "post_date": "2025-05-11T22:25:16+03:00",
-      "genres": [
-        "Strategy",
-        "Management",
-        "World War II",
-        "First-person",
-        "Third-person",
-        "3D"
-      ],
-      "repack_size": "5.9 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/9d/2a/9d2a1bbf-8c1c-48f0-acde-821ae1ba7708.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/9d/2a/9d2a1bbf-8c1c-48f0-acde-821ae1ba7708.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/63/60/6360a868-b01d-4772-b8a8-3e2166968bc1.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/63/60/6360a868-b01d-4772-b8a8-3e2166968bc1.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/74/9b/749b18d7-23bf-472d-ac0e-39a274a1bf8c.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/74/9b/749b18d7-23bf-472d-ac0e-39a274a1bf8c.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/56/63/5663c24e-89e6-4792-b0f5-d423a8b7e1ec.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/56/63/5663c24e-89e6-4792-b0f5-d423a8b7e1ec.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/80/f2/80f2390b-fa7f-475c-aafe-2f4048d3067b.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/80/f2/80f2390b-fa7f-475c-aafe-2f4048d3067b.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/d6/af/d6af8a0b-e8f0-491e-9e3d-40d32b3dab7a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/d6/af/d6af8a0b-e8f0-491e-9e3d-40d32b3dab7a.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:18:05.045422+00:00",
-      "details": {
-        "description": "Tank Squad is a tactical-combat action game, where you take command of your tank squad and lead it during tank battles of World War II. Take part in historical battles, set in linear campaigns, alone or with up to three friends. Each player can control his own tank or be a part of your tank crew.\nEach battle is a separate mission in the campaign, with separate objectives that you need to achieve to win the battle. Plan ahead of your strategy and tactics, use infantry, artillery and air support when it is available. Minimize your losses, to be prepared properly for the final battle of the campaign.",
-        "game_features": [
-          "Tanks that have been damaged during the battle can be restored to serviceability during out-of-battle repairs at the repair station. Repair damages taken during battle. Replenish tank ammo (main gun and machine guns).",
-          "Manage your soldiers. Replace the deceased, heal the wounded. Improve your crewmen skills, as they earn experience and gain levels.",
-          "Play out battles in co-operative mode supporting a total of 4 players. Use the tank radio (VoIP) to communicate and issue orders to coordinate the units in your squad.",
-          "When the battle is over, collect your own as well as your enemies’ damaged vehicles. Work together at the repair station to get your tanks back in action faster."
-        ],
-        "repack_features": [
-          "Based on Tank.Squad-TENOKE ISO release: tenoke-tank.squad.iso (17,747,107,840 bytes)",
-          "Game version: v1.0 Rev 12985",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Significantly smaller archive size (compressed from 16.5 to 5.9 GB)",
-          "Installation takes 5-25 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 16.5 GB",
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"

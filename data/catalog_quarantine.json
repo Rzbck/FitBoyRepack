@@ -2545,6 +2545,16 @@
       "action": "excluded-new"
     },
     {
+      "id": "sir-whoopass-immortal-death-repack-updated-3",
+      "title": "Sir Whoopass: Immortal Death Repack Updated",
+      "source_url": "https://fitgirl-repacks.site/sir-whoopass-immortal-death-repack-updated-3/",
+      "classification": "non_game",
+      "reason": "repack-update-post",
+      "score": 0,
+      "signals": [],
+      "action": "excluded-new"
+    },
+    {
       "id": "sledders-repack-updated-3",
       "title": "Sledders Repack Updated",
       "source_url": "https://fitgirl-repacks.site/sledders-repack-updated-3/",
@@ -9070,10 +9080,8 @@
       "source_url": "https://fitgirl-repacks.site/updates-digest-for-november-23-2026/",
       "classification": "non_game",
       "reason": "updates-digest",
-      "score": 7,
+      "score": 1,
       "signals": [
-        "genres",
-        "repack-size",
         "image"
       ],
       "action": "excluded-new"

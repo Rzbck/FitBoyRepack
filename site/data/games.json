@@ -1,9 +1,82 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-11-28T19:29:14.662858+00:00",
+  "generated_at": "2026-11-28T20:46:10.284545+00:00",
   "source_pages": 827,
   "last_full_scan_at": "2026-11-28T15:04:26.644025+00:00",
   "games": [
+    {
+      "id": "sir-whoopass-immortal-death",
+      "title": "Sir Whoopass: Immortal Death – Ultimate Rumble Edition! – v4.0.0 + 4 DLCs",
+      "source_url": "https://fitgirl-repacks.site/sir-whoopass-immortal-death/",
+      "image_url": "https://i5.imageban.ru/out/2022/08/20/085bfb78010c6820bfa6af2a33c7bae6.jpg",
+      "post_date": "2026-11-28T23:30:36+03:00",
+      "genres": [
+        "Action",
+        "Shooter",
+        "Slasher",
+        "Fantasy",
+        "First-person",
+        "Third-person",
+        "3D"
+      ],
+      "repack_size": "6.5 GB",
+      "media": [
+        {
+          "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1240590/extras/Blackschmidt.gif",
+          "type": "gif"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/10/b5/10b52495-0c57-4234-9cbb-4cac5af06149.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/10/b5/10b52495-0c57-4234-9cbb-4cac5af06149.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/13/11/131129df-34d2-4844-a295-fad172a062e3.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/13/11/131129df-34d2-4844-a295-fad172a062e3.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/e5/28/e5289bf2-f1b0-42f3-a634-262199ef5fae.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e5/28/e5289bf2-f1b0-42f3-a634-262199ef5fae.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/49/88/4988d68c-cf1a-402a-b0ef-ab14c539e8a4.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/49/88/4988d68c-cf1a-402a-b0ef-ab14c539e8a4.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/72/aa/72aa111c-a0b0-4554-bd8c-eba70e43ea34.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/72/aa/72aa111c-a0b0-4554-bd8c-eba70e43ea34.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b6/4b/b64b3e0b-3562-4c93-8d2d-861faafda31c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b6/4b/b64b3e0b-3562-4c93-8d2d-861faafda31c.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:20:19.939330+00:00",
+      "details": {
+        "description": "While some are destined to be great heroes, others swing and miss. Meet Sir Whoopass, a try-hard hero with a heart of gold who, due to a series of hilarious and astoundingly poor life choices he manages to bring chaos and disarray to a utopian world. He must find The Legendary Villain-Beating Artifact™ on his quest to vanquish The Immortal, a mysterious recluse who for some reason is bringing down all manner of monsters and evil creatures on the world.\nSLAY THE BEASTS:\nHack and slash your way through waves of orcs, skeletons, trolls and other foul, nose-picking beasts. Level up and choose between a variety of weapons, each with an unique fighting style to accomodate all your gushing needs!\nEXPLORE THE WORLD:\nThe landscape of Wildwood is, for unexplained reasons, host to various puzzles, loot, secrets, dungeons and beautiful vistas for Our Hero to explore. With lofty forests, green meadows and rocky cliffs, Our Hero will excel in moderate adventures and Garden Gnome feasting.\nVenture deep into the damp skeleton caves and the Stinky Orc Camps to find mysterious artefacts and conveniently placed loot. Visit the local pub, The Jolly Barrel Inn, to get yourself refreshed between fights and take on quests to save the residents from the evil antagonist, The Immortal.\nBECOME THE HERO:\nThe reckless antagonist, The Immortal, can only be defeated with The Legendary Villain-Beating Artifact™, which unfortunately is splitted into three different pieces. The legend speaks of a True Hero that wields all these pieces and puts a stop to The Immortal, once and for all. Will Sir Whoopass be this Hero? Why are there some many hats laying around? Who is Sullivan the Scribe? What is the HoverCraft 2500™? And why is this animated picture censored?\nFind answers to almost all of these questions together with Sir Whoopass!",
+        "game_features": [],
+        "repack_features": [
+          "Based on scene Sir.Whoopass.Immortal.Death.Deluxe.Edition-RUNE ISO release: rune-sir.whoopass.immortal.death.deluxe.edition.iso (11,992,072,192 bytes)",
+          "Game version: v3.0.4; Threads of Mass Whoopery Skin Pack DLC is included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 11.2 to 7 GB)",
+          "Installation takes 4-6 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 23 GB",
+          "Language can be changed in game settings",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:20:19.939330+00:00"
+    },
     {
       "id": "animaly-bar-no-humanity",
       "title": "Animaly Bar: NO HUMANITY!",
@@ -230445,79 +230518,6 @@
           "HDD space after installation: 1.3 GB",
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:20:19.939330+00:00"
-    },
-    {
-      "id": "sir-whoopass-immortal-death",
-      "title": "Sir Whoopass: Immortal Death – Deluxe Edition, v3.0.4 + DLC",
-      "source_url": "https://fitgirl-repacks.site/sir-whoopass-immortal-death/",
-      "image_url": "https://i5.imageban.ru/out/2022/08/20/085bfb78010c6820bfa6af2a33c7bae6.jpg",
-      "post_date": "2024-09-28T21:30:36+03:00",
-      "genres": [
-        "Action",
-        "Shooter",
-        "Slasher",
-        "Fantasy",
-        "First-person",
-        "Third-person",
-        "3D"
-      ],
-      "repack_size": "7 GB",
-      "media": [
-        {
-          "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1240590/extras/Blackschmidt.gif",
-          "type": "gif"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/10/b5/10b52495-0c57-4234-9cbb-4cac5af06149.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/10/b5/10b52495-0c57-4234-9cbb-4cac5af06149.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/13/11/131129df-34d2-4844-a295-fad172a062e3.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/13/11/131129df-34d2-4844-a295-fad172a062e3.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/e5/28/e5289bf2-f1b0-42f3-a634-262199ef5fae.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/e5/28/e5289bf2-f1b0-42f3-a634-262199ef5fae.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/49/88/4988d68c-cf1a-402a-b0ef-ab14c539e8a4.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/49/88/4988d68c-cf1a-402a-b0ef-ab14c539e8a4.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/72/aa/72aa111c-a0b0-4554-bd8c-eba70e43ea34.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/72/aa/72aa111c-a0b0-4554-bd8c-eba70e43ea34.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/b6/4b/b64b3e0b-3562-4c93-8d2d-861faafda31c.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/b6/4b/b64b3e0b-3562-4c93-8d2d-861faafda31c.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:20:19.939330+00:00",
-      "details": {
-        "description": "While some are destined to be great heroes, others swing and miss. Meet Sir Whoopass, a try-hard hero with a heart of gold who, due to a series of hilarious and astoundingly poor life choices he manages to bring chaos and disarray to a utopian world. He must find The Legendary Villain-Beating Artifact™ on his quest to vanquish The Immortal, a mysterious recluse who for some reason is bringing down all manner of monsters and evil creatures on the world.\nSLAY THE BEASTS:\nHack and slash your way through waves of orcs, skeletons, trolls and other foul, nose-picking beasts. Level up and choose between a variety of weapons, each with an unique fighting style to accomodate all your gushing needs!\nEXPLORE THE WORLD:\nThe landscape of Wildwood is, for unexplained reasons, host to various puzzles, loot, secrets, dungeons and beautiful vistas for Our Hero to explore. With lofty forests, green meadows and rocky cliffs, Our Hero will excel in moderate adventures and Garden Gnome feasting.\nVenture deep into the damp skeleton caves and the Stinky Orc Camps to find mysterious artefacts and conveniently placed loot. Visit the local pub, The Jolly Barrel Inn, to get yourself refreshed between fights and take on quests to save the residents from the evil antagonist, The Immortal.\nBECOME THE HERO:\nThe reckless antagonist, The Immortal, can only be defeated with The Legendary Villain-Beating Artifact™, which unfortunately is splitted into three different pieces. The legend speaks of a True Hero that wields all these pieces and puts a stop to The Immortal, once and for all. Will Sir Whoopass be this Hero? Why are there some many hats laying around? Who is Sullivan the Scribe? What is the HoverCraft 2500™? And why is this animated picture censored?\nFind answers to almost all of these questions together with Sir Whoopass!",
-        "game_features": [],
-        "repack_features": [
-          "Based on scene Sir.Whoopass.Immortal.Death.Deluxe.Edition-RUNE ISO release: rune-sir.whoopass.immortal.death.deluxe.edition.iso (11,992,072,192 bytes)",
-          "Game version: v3.0.4; Threads of Mass Whoopery Skin Pack DLC is included and activated",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Significantly smaller archive size (compressed from 11.2 to 7 GB)",
-          "Installation takes 4-6 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 23 GB",
-          "Language can be changed in game settings",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },

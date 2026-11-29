@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-11-29T19:23:00.285457+00:00",
+  "generated_at": "2026-11-29T19:23:53.754881+00:00",
   "source_pages": 827,
   "last_full_scan_at": "2026-11-29T15:06:50.366867+00:00",
   "games": [
@@ -15,7 +15,60 @@
         "Top-down",
         "3D"
       ],
-      "repack_size": "3 GB"
+      "repack_size": "3 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/30/ac/30acea31-0c5c-4b4e-b288-823b6bc9d5cf.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/30/ac/30acea31-0c5c-4b4e-b288-823b6bc9d5cf.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ac/51/ac51285b-c8ad-45a5-bfb0-f0425ae31c16.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ac/51/ac51285b-c8ad-45a5-bfb0-f0425ae31c16.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/9e/48/9e48a0aa-593e-4b37-a003-5c769f0d1e47.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/9e/48/9e48a0aa-593e-4b37-a003-5c769f0d1e47.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/6a/35/6a35c9f3-d9a0-48d2-9689-6eaa11054679.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/6a/35/6a35c9f3-d9a0-48d2-9689-6eaa11054679.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ab/49/ab49d577-52f5-415d-95ed-14b57d689ddc.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ab/49/ab49d577-52f5-415d-95ed-14b57d689ddc.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/6b/62/6b6296e4-be26-4175-ac71-959e4e0391c2.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/6b/62/6b6296e4-be26-4175-ac71-959e4e0391c2.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-11-29T19:23:53.753591+00:00",
+      "details": {
+        "description": "Trakonius is an Action-Roguelike combat game set in brutal gladiator arenas. Gain permanent and temporary powers, spend the gold you earn in battle at the blacksmith, and fight your way through the journey using different weapons and abilities. Each weapon has its own unique combat style, allowing you to create different strategies through upgrades and enhancements. Every victory in the arena brings you one step closer to the truth… and to the ending you’ve been seeking.\nUnique Weapon Abilities\nEvery weapon now comes with its own unique special ability! Change your fighting style and discover new strategies to take down your enemies.\nFist Weapons:\nSet enemies on fire with every hit. The fire effect lasts for a limited time.\nSpear:\nUnleash accumulated damage against random enemies.\nSword:\nAfter 3 successful parries, throw your shield, making it bounce between enemies 3 times.\nHeavy Weapons:\nPerform a powerful special attack after landing 4 consecutive regular hits.\nCombat Style\nIn Trakonius, you must stay constantly alert, truly feeling like you are fighting within the arena itself. Since you will often face multiple enemies at once, you may be exposed to several attacks simultaneously. Of course, mastering Dodge and Parry at the right moment can dramatically change the course of battle. Just like in a real fight, your split-second decisions are crucial. Enemies will search for openings and strike when you are at your weakest. In this fast-paced and epic struggle, your strategy, reflexes, and patience will come together to become your greatest weapon.\nCharacter Progress\nThroughout his journey in the arena, Trakonius can grow stronger in many different ways. With the Gladiator Spirits earned during battle, he can unlock numerous permanent powers. As he progresses, the gold he collects can be spent at the blacksmith to purchase weapons and armor with unique advantages. By fighting in the arena, he gains experience, levels up, and obtains divine powers. And the offers of the nobles will always be there to aid him on his path…\nA Different Adventure in Every Run\nThroughout the game, Trakonius will encounter many different characters. Some will force him into unexpected events, some will sell potions, and others will offer challenges for different battles. Every choice made along the way will create new opportunities for Trakonius to grow and evolve in each run…\nFeatures\nFight in an isometric-style, top-down combat perspective.\nExperience unique combat styles with 3 different melee weapons.\nStart each new run stronger with permanent upgrades earned through Gladiator Spirits.\nSpend the gold rewarded by the crowd for your glorious battles at the blacksmith to improve your armor and attack power.\nUnlock new abilities in the realm of death with the gold earned each passing day.\nEnjoy a different experience every run with a wide variety of temporary upgrades.\nUsing combat mechanics at the right moment is the key to victory — always stay alert!\nFace challenging bosses, each with their own unique fighting styles.\nReplay again and again with different upgrades, weapons, and strategie",
+        "game_features": [],
+        "repack_features": [
+          "Based on Trakonius-TENOKE ISO release: tenoke-trakonius.iso (5,145,737,216 bytes)",
+          "Game version: v0.40.2395 (v1.0 Release)",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 4.8 to 3 GB)",
+          "Installation takes 1-4 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 4.5 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-11-29T19:23:53.753591+00:00"
     },
     {
       "id": "railroad-corporation-2",

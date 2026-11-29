@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-11-29T21:39:26.542354+00:00",
+  "generated_at": "2026-11-29T21:40:05.553792+00:00",
   "source_pages": 827,
   "last_full_scan_at": "2026-11-29T15:06:50.366867+00:00",
   "games": [
@@ -16,7 +16,60 @@
         "3D",
         "Horror"
       ],
-      "repack_size": "N/A"
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/30/4a/304ac5a5-8b36-4965-a64d-58e77ae474ed.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/30/4a/304ac5a5-8b36-4965-a64d-58e77ae474ed.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/35/04/3504663e-cf38-45cd-906c-02eaa8ff2f0a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/35/04/3504663e-cf38-45cd-906c-02eaa8ff2f0a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/86/63/8663c7d3-2eb9-4cec-b336-e821bace2c3b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/86/63/8663c7d3-2eb9-4cec-b336-e821bace2c3b.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/c7/df/c7df3918-f55e-4486-b72c-f0ffb9bd7efd.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c7/df/c7df3918-f55e-4486-b72c-f0ffb9bd7efd.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/0e/e7/0ee7b606-dba1-4326-81b3-b95dd5ad3646.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/0e/e7/0ee7b606-dba1-4326-81b3-b95dd5ad3646.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/8e/20/8e2071a7-be9a-4bf7-bc4e-ad0c89df77bb.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/8e/20/8e2071a7-be9a-4bf7-bc4e-ad0c89df77bb.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-11-29T21:40:05.553006+00:00",
+      "details": {
+        "description": "As Long As She Forgot\n– is a short horror game in the “Walking Simulator” genre.\nAverage playtime: 30–40 minutes.\nDescription:\nMarlene has spent the day preparing for her family’s visit. The house is quiet, everything is in its place, and all that’s left to do is wait.\nAs the rain grows heavier, everything begins to feel strange. The home that once brought comfort slowly becomes suffocating.\nExplore a detailed home, uncover its secrets, solve environmental puzzles, and piece together a haunting psychological story.\nThis is a story about grief, and how it can quietly reshape a person’s world.",
+        "game_features": [],
+        "repack_features": [
+          "Based on As_Long_As_She_Forgot-DINOByTES ISO release: din-aslongassheforgot.iso (10,358,620,160 bytes)",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of credits videos",
+          "Significantly smaller archive size (compressed from 9.6 to 6.4/7.2 GB)",
+          "Installation takes 4-12 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 10 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-11-29T21:40:05.553006+00:00"
     },
     {
       "id": "three-kingdoms-the-last-warlord",

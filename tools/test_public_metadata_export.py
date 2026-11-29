@@ -187,6 +187,28 @@ def main() -> None:
         assert 0 in search["prefixes"]["2024"]
         assert 0 in search["prefixes"]["action"]
 
+        # An explicitly reviewed edition supersedes only its known wrong QID.
+        evidence=source.with_name("edition-evidence.json")
+        evidence.write_text(json.dumps({"version":1,"games":{"alpha":{
+            "catalog_title":"Alpha Repack","appid":456,"store_name":"Alpha Enhanced",
+            "excluded_qid":"Q123"}}}),encoding="utf-8")
+        ratings_path=source.with_name("steam-ratings.json")
+        ratings=json.loads(ratings_path.read_text(encoding="utf-8"))
+        ratings["games"]["alpha"]={"status":"rated","steam_appid":456,
+            "steam_store_name":"Alpha Enhanced","store_verified_at":"2026-11-24T00:00:00Z",
+            "steam_release_appid":456,"steam_release_date":"2025-01-02"}
+        ratings_path.write_text(json.dumps(ratings),encoding="utf-8")
+        subprocess.run([sys.executable,str(ROOT/"tools"/"build_site_data.py"),
+            "--source",str(source),"--site-root",str(site_root),"--metadata",str(snapshot)],
+            cwd=ROOT,check=True)
+        corrected=json.loads(detail_path.read_text(encoding="utf-8"))
+        corrected_health=json.loads((site_root/"data"/"health.json").read_text(encoding="utf-8"))
+        assert "verified_metadata" not in corrected
+        assert corrected["verified_steam_appid"]==456
+        assert corrected["game_release_date"]=="2025-01-02"
+        assert corrected_health["metadata_excluded_edition"]==1
+        assert corrected_health["metadata_unmatched"]==0
+
         # A fresh export changes generated_at every run. The publisher must not
         # create a Git commit / Pages deployment when metadata itself is identical.
         remote_payload = dict(public)

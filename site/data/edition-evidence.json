@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "games": {
+    "divinity-original-sin-enhanced-edition": {
+      "catalog_title": "Divinity: Original Sin – Enhanced Edition",
+      "previous_appid": 230230,
+      "previous_name": "Divinity: Original Sin (Classic)",
+      "excluded_qid": "Q5284389",
+      "appid": 373420,
+      "store_name": "Divinity: Original Sin - Enhanced Edition",
+      "release_date": "2015-10-27",
+      "observed_at": "2026-11-29T21:16:36Z",
+      "reviews": {
+        "status": "rated",
+        "positive": 12870,
+        "negative": 1870,
+        "total_reviews": 14740,
+        "positive_percent": 87.3,
+        "review_checked_at": "2026-11-29T21:16:36Z"
+      }
+    },
+    "ori-and-the-blind-forest-definitive-edition": {
+      "catalog_title": "Ori and the Blind Forest: Definitive Edition",
+      "previous_appid": 261570,
+      "previous_name": "Ori and the Blind Forest",
+      "excluded_qid": "Q17513672",
+      "appid": 387290,
+      "store_name": "Ori and the Blind Forest: Definitive Edition",
+      "release_date": "2016-04-27",
+      "observed_at": "2026-11-29T21:16:40Z",
+      "reviews": {
+        "status": "rated",
+        "positive": 33199,
+        "negative": 2095,
+        "total_reviews": 35294,
+        "positive_percent": 94.1,
+        "review_checked_at": "2026-11-29T21:16:40Z"
+      }
+    },
+    "lost-ember-rekindled-edition": {
+      "catalog_title": "LOST EMBER: Rekindled Edition – v1.1.11 + Legendary Souls DLC",
+      "previous_appid": 563840,
+      "previous_name": "LOST EMBER",
+      "excluded_qid": "Q91188119",
+      "appid": 3086580,
+      "store_name": "LOST EMBER: Rekindled Edition",
+      "release_date": "2025-11-27",
+      "observed_at": "2026-11-29T21:16:43Z",
+      "reviews": {
+        "status": "rated",
+        "positive": 61,
+        "negative": 18,
+        "total_reviews": 79,
+        "positive_percent": 77.2,
+        "review_checked_at": "2026-11-29T21:16:43Z"
+      }
+    },
+    "samurai-shodown-neogeo-collection": {
+      "catalog_title": "Samurai Shodown: NEOGEO Collection + Multiplayer",
+      "previous_appid": 1342260,
+      "previous_name": "SAMURAI SHODOWN",
+      "excluded_qid": "Q1209867",
+      "appid": 999660,
+      "store_name": "SAMURAI SHODOWN NEOGEO COLLECTION",
+      "release_date": "2020-06-18",
+      "observed_at": "2026-11-29T21:16:47Z",
+      "reviews": {
+        "status": "rated",
+        "positive": 121,
+        "negative": 30,
+        "total_reviews": 151,
+        "positive_percent": 80.1,
+        "review_checked_at": "2026-11-29T21:16:47Z"
+      }
+    },
+    "little-nightmares": {
+      "catalog_title": "Little Nightmares: Complete Edition + OST + Wallpapers",
+      "previous_appid": 2149010,
+      "previous_name": "Little Nightmares Enhanced Edition",
+      "excluded_qid": "Q135068836",
+      "appid": 424840,
+      "store_name": "Little Nightmares",
+      "release_date": "2017-04-27",
+      "observed_at": "2026-11-29T21:16:51Z",
+      "reviews": {
+        "status": "rated",
+        "positive": 33817,
+        "negative": 2084,
+        "total_reviews": 35901,
+        "positive_percent": 94.2,
+        "review_checked_at": "2026-11-29T21:16:51Z"
+      }
+    },
+    "hellblade-senuas-sacrifice": {
+      "catalog_title": "Hellblade: Senua’s Sacrifice – Enhanced Edition",
+      "previous_appid": 747350,
+      "previous_name": "Hellblade: Senua's Sacrifice VR Edition",
+      "excluded_qid": "Q135081488",
+      "appid": 414340,
+      "store_name": "Hellblade: Senua's Sacrifice",
+      "release_date": "2017-08-07",
+      "observed_at": "2026-11-29T21:16:55Z",
+      "reviews": {
+        "status": "rated",
+        "positive": 30642,
+        "negative": 3619,
+        "total_reviews": 34261,
+        "positive_percent": 89.4,
+        "review_checked_at": "2026-11-29T21:16:55Z"
+      }
+    }
+  }
+}

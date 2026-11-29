@@ -108,6 +108,128 @@
         "positive_percent": 89.4,
         "review_checked_at": "2026-11-29T21:16:55Z"
       }
+    },
+    "command-conquer-remastered-collection": {
+      "catalog_title": "Command & Conquer: Remastered Collection – v1.153 Build 732159",
+      "previous_appid": 2229830,
+      "previous_name": "Command & Conquer™ and The Covert Operations™",
+      "excluded_qid": "Q868523",
+      "appid": 1213210,
+      "store_name": "Command & Conquer™ Remastered Collection",
+      "release_date": "2020-06-05",
+      "observed_at": "2026-11-29T21:35:46Z",
+      "reviews": {
+        "status": "rated",
+        "positive": 18484,
+        "negative": 1645,
+        "total_reviews": 20129,
+        "positive_percent": 91.8,
+        "review_checked_at": "2026-11-29T21:35:46Z"
+      },
+      "evidence_urls": [
+        "https://store.steampowered.com/app/1213210/",
+        "https://store.steampowered.com/app/1213210/"
+      ]
+    },
+    "guilty-gear-xrd-revelator-digital-deluxe-edition-v1-01-7-dlc": {
+      "catalog_title": "Guilty Gear Xrd -REVELATOR- Digital Deluxe Edition – v1.01 + 7 DLC",
+      "previous_appid": 376300,
+      "previous_name": "GUILTY GEAR Xrd -SIGN-",
+      "excluded_qid": "Q14622847",
+      "appid": 520440,
+      "store_name": "GUILTY GEAR Xrd REV 2",
+      "release_date": "2016-12-14",
+      "observed_at": "2026-11-29T21:35:49Z",
+      "reviews": {
+        "status": "rated",
+        "positive": 6523,
+        "negative": 295,
+        "total_reviews": 6818,
+        "positive_percent": 95.7,
+        "review_checked_at": "2026-11-29T21:35:49Z"
+      },
+      "evidence_urls": [
+        "https://store.steampowered.com/app/631560/",
+        "https://store.steampowered.com/app/520440/"
+      ]
+    },
+    "saloon-simulator": {
+      "catalog_title": "Saloon Simulator – v1.0-17904",
+      "appid": 1876930,
+      "store_name": "Saloon Simulator",
+      "excluded_qid": "Q135031159",
+      "reason": "Wikidata identifies the prologue, P1733=2419710",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q135031159",
+        "https://store.steampowered.com/app/1876930/"
+      ]
+    },
+    "sporting-goods-shop": {
+      "catalog_title": "Sporting Goods Shop – v1.0 (Release)",
+      "appid": 3653250,
+      "store_name": "Sporting Goods Shop",
+      "excluded_qid": "Q135078714",
+      "reason": "Wikidata identifies the prologue, P1733=3653260",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q135078714",
+        "https://store.steampowered.com/app/3653250/"
+      ]
+    },
+    "ruins-of-dawn": {
+      "catalog_title": "Ruins of Dawn – v1.08",
+      "appid": 4364910,
+      "store_name": "Ruins of Dawn",
+      "excluded_qid": "Q135059244",
+      "reason": "Wikidata identifies Ruins of Dawnseeker, P1733=3125760",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q135059244",
+        "https://store.steampowered.com/app/4364910/"
+      ]
+    },
+    "banker-simulator": {
+      "catalog_title": "Banker Simulator – v1.0 (Release) + Gold Pack DLC",
+      "appid": 3393240,
+      "store_name": "Banker Simulator",
+      "excluded_qid": "Q135073686",
+      "reason": "Wikidata identifies the prologue, P1733=3451020",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q135073686",
+        "https://store.steampowered.com/app/3393240/"
+      ]
+    },
+    "tukoni-forest-keepers": {
+      "catalog_title": "Tukoni: Forest Keepers – v1.0.4",
+      "appid": 2933200,
+      "store_name": "Tukoni: Forest Keepers",
+      "excluded_qid": "Q105613802",
+      "reason": "Wikidata identifies Tukoni, P1733=1419860",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q105613802",
+        "https://store.steampowered.com/app/2933200/"
+      ]
+    },
+    "samurai-shodown": {
+      "catalog_title": "Samurai Shodown – v2.31 + 11 DLCs",
+      "appid": 1342260,
+      "store_name": "SAMURAI SHODOWN",
+      "excluded_qid": "Q1209867",
+      "reason": "Wikidata identifies the 1993 original; publisher confirms new 2019 game",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q1209867",
+        "https://store.steampowered.com/app/1342260/",
+        "https://www.snk-corp.co.jp/us/games/samuraishodown/"
+      ]
+    },
+    "tokyo-xtreme-racer": {
+      "catalog_title": "Tokyo Xtreme Racer – v1.6.1 + 4 DLCs/Bonuses",
+      "appid": 2634950,
+      "store_name": "Tokyo Xtreme Racer",
+      "excluded_qid": "Q9287102",
+      "reason": "Wikidata identifies 1999 Dreamcast game; Store identifies 2025 game",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q9287102",
+        "https://store.steampowered.com/app/2634950/"
+      ]
     }
   }
 }

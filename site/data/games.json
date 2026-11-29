@@ -1,9 +1,75 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-11-29T19:23:53.754881+00:00",
+  "generated_at": "2026-11-29T20:19:38.637766+00:00",
   "source_pages": 827,
   "last_full_scan_at": "2026-11-29T15:06:50.366867+00:00",
   "games": [
+    {
+      "id": "three-kingdoms-the-last-warlord",
+      "title": "Three Kingdoms: The Last Warlord – v1.1.16.4102 + 16 DLCs",
+      "source_url": "https://fitgirl-repacks.site/three-kingdoms-the-last-warlord/",
+      "image_url": "https://i5.imageban.ru/out/2023/12/31/4681494c70a44d81eddb27fe01ad0e0e.jpg",
+      "post_date": "2026-11-29T23:00:07+03:00",
+      "genres": [
+        "Strategy",
+        "Isometric",
+        "2D",
+        "Turn-based"
+      ],
+      "repack_size": "1.3 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/c2/bc/c2bcb085-8ed9-435d-8897-f9c4cc9e359a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c2/bc/c2bcb085-8ed9-435d-8897-f9c4cc9e359a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/42/e2/42e22a9b-babc-45df-8225-bdad71d52ea9.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/42/e2/42e22a9b-babc-45df-8225-bdad71d52ea9.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/8e/81/8e817106-d63d-45e7-ace5-37ba24779044.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/8e/81/8e817106-d63d-45e7-ace5-37ba24779044.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/47/a4/47a4a42b-5cfb-4e72-9885-e380b2c17466.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/47/a4/47a4a42b-5cfb-4e72-9885-e380b2c17466.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/7a/55/7a55552c-32df-4374-afa4-4eb8050860aa.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/7a/55/7a55552c-32df-4374-afa4-4eb8050860aa.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/5e/33/5e337b5a-ba59-401c-b8f9-4e9248777573.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/5e/33/5e337b5a-ba59-401c-b8f9-4e9248777573.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
+      "details": {
+        "description": "Three Kingdoms: the Last Warlord is a turn-based SLG, where you are the ruler, produced by Chengdu LongYou Game studio. It is a brand new Three Kingdoms world built with Chinese people’s new thinking style of the Three Kingdoms. The game deeply delineates the difference in cities terrain and each officer’s abilities, highlights the battle spirit of timing, place and human allocation.\nIncluded DLCs\nArt Upgrade Pack\nDawn of Heroes\nDuel Expansion\nFeature DLC\nGenerals of Hana Card\nHeroes Assemble\nOath of Heaven\nOath of Heaven Wei\nThe Age of Turbulence\nTreasures Editor",
+        "game_features": [],
+        "repack_features": [
+          "Based on Three.Kingdoms.The.Last.Warlord.Oath.of.Heaven.Wei-TENOKE ISO release: tenoke-three.kingdoms.the.last.warlord.oath.of.heaven.wei.iso (5,891,235,840 bytes)",
+          "Game version: v1.1.10.4065; 10 DLCs are included and activated. OST DLC is listed in the crack’s ini, but it doesn’t include the necessary depot hence not available",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 5.5 to 1.4 GB)",
+          "Installation takes 3-6 minutes",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 5 GB",
+          "Edit “tenoke.ini” to change the game language",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
+    },
     {
       "id": "trakonius",
       "title": "Trakonius – v0.40.2395 (v1.0 Release)",
@@ -97749,72 +97815,6 @@
           "HDD space after installation: 2 GB",
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
-    },
-    {
-      "id": "three-kingdoms-the-last-warlord",
-      "title": "Three Kingdoms: The Last Warlord – v1.1.10.4065 + 10 DLCs",
-      "source_url": "https://fitgirl-repacks.site/three-kingdoms-the-last-warlord/",
-      "image_url": "https://i5.imageban.ru/out/2023/12/31/4681494c70a44d81eddb27fe01ad0e0e.jpg",
-      "post_date": "2026-02-03T00:30:07+03:00",
-      "genres": [
-        "Strategy",
-        "Isometric",
-        "2D",
-        "Turn-based"
-      ],
-      "repack_size": "1.4 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/c2/bc/c2bcb085-8ed9-435d-8897-f9c4cc9e359a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/c2/bc/c2bcb085-8ed9-435d-8897-f9c4cc9e359a.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/42/e2/42e22a9b-babc-45df-8225-bdad71d52ea9.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/42/e2/42e22a9b-babc-45df-8225-bdad71d52ea9.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/8e/81/8e817106-d63d-45e7-ace5-37ba24779044.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/8e/81/8e817106-d63d-45e7-ace5-37ba24779044.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/47/a4/47a4a42b-5cfb-4e72-9885-e380b2c17466.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/47/a4/47a4a42b-5cfb-4e72-9885-e380b2c17466.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/7a/55/7a55552c-32df-4374-afa4-4eb8050860aa.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/7a/55/7a55552c-32df-4374-afa4-4eb8050860aa.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/5e/33/5e337b5a-ba59-401c-b8f9-4e9248777573.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/5e/33/5e337b5a-ba59-401c-b8f9-4e9248777573.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
-      "details": {
-        "description": "Three Kingdoms: the Last Warlord is a turn-based SLG, where you are the ruler, produced by Chengdu LongYou Game studio. It is a brand new Three Kingdoms world built with Chinese people’s new thinking style of the Three Kingdoms. The game deeply delineates the difference in cities terrain and each officer’s abilities, highlights the battle spirit of timing, place and human allocation.\nIncluded DLCs\nArt Upgrade Pack\nDawn of Heroes\nDuel Expansion\nFeature DLC\nGenerals of Hana Card\nHeroes Assemble\nOath of Heaven\nOath of Heaven Wei\nThe Age of Turbulence\nTreasures Editor",
-        "game_features": [],
-        "repack_features": [
-          "Based on Three.Kingdoms.The.Last.Warlord.Oath.of.Heaven.Wei-TENOKE ISO release: tenoke-three.kingdoms.the.last.warlord.oath.of.heaven.wei.iso (5,891,235,840 bytes)",
-          "Game version: v1.1.10.4065; 10 DLCs are included and activated. OST DLC is listed in the crack’s ini, but it doesn’t include the necessary depot hence not available",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Significantly smaller archive size (compressed from 5.5 to 1.4 GB)",
-          "Installation takes 3-6 minutes",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 5 GB",
-          "Edit “tenoke.ini” to change the game language",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },

@@ -2,7 +2,7 @@
 from datetime import datetime, timedelta, timezone
 from fast_metadata_bootstrap import cache_key
 
-RECOVERY_VERSION = 1
+RECOVERY_VERSION = 2
 RETRY_DAYS = 30
 BATCH_LIMIT = 25
 
@@ -33,6 +33,7 @@ def schedule_reviews(conn, *, now=None, limit=BATCH_LIMIT):
           AND NOT EXISTS (SELECT 1 FROM results v WHERE v.game_id=j.game_id)
           AND (r.attempted_at IS NULL OR r.attempted_at<=?)
         ORDER BY CASE WHEN r.attempted_at IS NULL THEN 0 ELSE 1 END,
+                 CASE WHEN j.last_error LIKE '%best=0.000%' THEN 0 ELSE 1 END,
                  r.attempted_at,j.game_id LIMIT ?
     """,(RECOVERY_VERSION,cutoff,limit)).fetchall()
     has_llm = conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='llm_review_state'").fetchone()

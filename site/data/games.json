@@ -1,9 +1,24 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-11-28T23:16:10.333181+00:00",
+  "generated_at": "2026-11-29T01:41:26.095517+00:00",
   "source_pages": 827,
   "last_full_scan_at": "2026-11-28T15:04:26.644025+00:00",
   "games": [
+    {
+      "id": "appulse",
+      "title": "Appulse – v1.00.01",
+      "source_url": "https://fitgirl-repacks.site/appulse/",
+      "image_url": "https://i1.imageban.ru/out/2026/11/29/d114d29474c4d1f8f44f499ec378483f.jpg",
+      "post_date": "2026-11-29T04:27:35+03:00",
+      "genres": [
+        "Arcade",
+        "Pinball",
+        "Shoot 'em up",
+        "Top-down",
+        "3D"
+      ],
+      "repack_size": "660 MB"
+    },
     {
       "id": "tank-squad",
       "title": "Tank Squad – v1.4.0 Rev 17149 + Ponyri DLC",

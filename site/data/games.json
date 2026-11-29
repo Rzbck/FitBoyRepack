@@ -1,9 +1,22 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-11-29T16:32:13.589713+00:00",
+  "generated_at": "2026-11-29T19:23:00.285457+00:00",
   "source_pages": 827,
   "last_full_scan_at": "2026-11-29T15:06:50.366867+00:00",
   "games": [
+    {
+      "id": "trakonius",
+      "title": "Trakonius – v0.40.2395 (v1.0 Release)",
+      "source_url": "https://fitgirl-repacks.site/trakonius/",
+      "image_url": "https://i7.imageban.ru/out/2026/11/29/bf5240fff79d31260b89e3907269d848.jpg",
+      "post_date": "2026-11-29T22:15:14+03:00",
+      "genres": [
+        "Arcade",
+        "Top-down",
+        "3D"
+      ],
+      "repack_size": "3 GB"
+    },
     {
       "id": "railroad-corporation-2",
       "title": "Railroad Corporation 2 – v1.0.21101 + 2 DLCs",

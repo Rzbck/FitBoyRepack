@@ -438,6 +438,50 @@
         "https://store.steampowered.com/app/412020/",
         "https://store.steampowered.com/news/posts/?appids=412020&enddate=1620211739&feed=steam_community_announcements"
       ]
+    },
+    "master-orion-collectors-edition": {
+      "catalog_title": "Master of Orion: Collector’s Edition + Revenge of Antares + Bonus Content",
+      "appid": 298050,
+      "store_name": "Master of Orion",
+      "excluded_qid": "Q1155454",
+      "reason": "2016 catalog description identifies the NGD Studios revival; Wikidata identifies 1993 Simtex game",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q1155454",
+        "https://store.steampowered.com/app/298050/"
+      ]
+    },
+    "star-wars-battlefront-ii": {
+      "catalog_title": "Star Wars: Battlefront II – v06.11.2019",
+      "appid": 1237950,
+      "store_name": "STAR WARS™ Battlefront™ II",
+      "excluded_qid": "Q54865",
+      "reason": "2019 catalog description includes DICE campaign after Return of the Jedi; Wikidata identifies the 2005 Pandemic game",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q54865",
+        "https://store.steampowered.com/app/1237950/"
+      ]
+    },
+    "lords-of-the-fallen": {
+      "catalog_title": "Lords of the Fallen – v1.0/24706 GOG + All DLCs + Bonus Content",
+      "previous_appid": 1501750,
+      "previous_name": "Lords of the Fallen",
+      "appid": 265300,
+      "store_name": "Lords Of The Fallen™ 2014",
+      "release_date": "2014-10-28",
+      "observed_at": "2026-11-29T21:47:46Z",
+      "reviews": {
+        "status": "rated",
+        "positive": 4070,
+        "negative": 3681,
+        "total_reviews": 7751,
+        "positive_percent": 52.5,
+        "review_checked_at": "2026-11-29T21:47:46Z"
+      },
+      "reason": "Catalog listing from 2018 and original Rhogar campaign description confirm 2014 game, not 2023 sequel/homonym",
+      "evidence_urls": [
+        "https://store.steampowered.com/app/265300/",
+        "https://www.wikidata.org/wiki/Q16946847"
+      ]
     }
   }
 }

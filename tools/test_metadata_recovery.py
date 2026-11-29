@@ -21,6 +21,12 @@ def main():
           NULL,NULL,'no evidence',NULL,'2026-10-01' FROM jobs WHERE game_id='1'""")
         c.commit()
         now=datetime(2026,11,24,tzinfo=timezone.utc)
+        # Prior version attempts must not suppress the new bounded recovery.
+        c.execute("""CREATE TABLE metadata_recovery_state (
+          game_id TEXT NOT NULL,fingerprint TEXT NOT NULL,version INTEGER NOT NULL,attempted_at TEXT NOT NULL,
+          PRIMARY KEY(game_id,fingerprint,version))""")
+        c.execute("INSERT INTO metadata_recovery_state SELECT game_id,fingerprint,1,? FROM jobs WHERE status='review'",(now.isoformat(),))
+        c.commit()
         assert schedule_reviews(c,now=now)==25
         assert schedule_reviews(c,now=now)==0
         assert c.execute("SELECT count(*) FROM metadata_recovery_llm_history WHERE game_id='1'").fetchone()[0]==1
@@ -33,7 +39,7 @@ def main():
         c.execute("UPDATE jobs SET status='review' WHERE status='pending'"); c.commit()
         assert schedule_reviews(c,now=now+timedelta(days=29))==0
         assert schedule_reviews(c,now=now+timedelta(days=30))==25
-        assert c.execute("SELECT count(*) FROM metadata_recovery_state").fetchone()[0]==30
+        assert c.execute("SELECT count(*) FROM metadata_recovery_state WHERE version=2").fetchone()[0]==30
         c.close()
     print("metadata recovery bounded retry OK")
 if __name__=="__main__": main()

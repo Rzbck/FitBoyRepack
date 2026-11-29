@@ -34,6 +34,7 @@ def candidate(label: str, qid: str = "Q1") -> dict:
 
 
 def main() -> None:
+    assert fast.FastWikidataRetriever._label({"labels":{"mul":{"value":"007 First Light"}}})=="007 First Light"
     assert fast.clean_fast_title("007 First Light – v1.1.0 (Denuvoless)") == "007 First Light"
     assert fast.clean_fast_title("10 Dead Doves, v1.13.3 + Bonus Soundtrack") == "10 Dead Doves"
 

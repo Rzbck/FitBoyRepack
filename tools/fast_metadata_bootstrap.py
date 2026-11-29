@@ -265,7 +265,7 @@ class FastWikidataRetriever:
             "action": "wbgetentities",
             "ids": "|".join(ids),
             "props": props,
-            "languages": "en|fr",
+            "languages": "en|fr|mul",
         })
         entities = data.get("entities")
         return entities if isinstance(entities, dict) else {}
@@ -273,7 +273,7 @@ class FastWikidataRetriever:
     @staticmethod
     def _label(entity: dict[str, Any]) -> str | None:
         labels = entity.get("labels") if isinstance(entity.get("labels"), dict) else {}
-        for language in ("en", "fr"):
+        for language in ("en", "mul", "fr"):
             item = labels.get(language)
             if isinstance(item, dict) and item.get("value"):
                 return str(item["value"])
@@ -315,7 +315,7 @@ class FastWikidataRetriever:
             claims = entity.get("claims") if isinstance(entity.get("claims"), dict) else {}
             descriptions = entity.get("descriptions") if isinstance(entity.get("descriptions"), dict) else {}
             description = ""
-            for language in ("en", "fr"):
+            for language in ("en", "mul", "fr"):
                 item = descriptions.get(language)
                 if isinstance(item, dict) and item.get("value"):
                     description = str(item["value"])

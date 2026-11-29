@@ -79,6 +79,14 @@ class TransientClient(FakeClient):
 
 
 def main() -> None:
+    assert batched.entity_label({"labels":{"mul":{"value":"007 First Light"}}})=="007 First Light"
+    assert batched.entity_label({"labels":{"en":{"value":"English"},"mul":{"value":"Shared"}}})=="English"
+    assert batched.entity_label({"labels":{"fr":{"value":"Français"}}})=="Français"
+    entity=candidate_entity("A Quiet Place: The Road Ahead")
+    entity["labels"]={"mul":{"value":"A Quiet Place: The Road Ahead"}}
+    item=batched.build_candidate("Q109274964",entity,{"QGENRE":"Adventure"})
+    assert item["label"]=="A Quiet Place: The Road Ahead"
+    assert batched.choose_candidate("A Quiet Place: The Road Ahead",[item])[0] is not None
     original = batched.BatchWikidataClient
     try:
         batched.BatchWikidataClient = FakeClient

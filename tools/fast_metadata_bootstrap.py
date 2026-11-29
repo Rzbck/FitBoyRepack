@@ -58,8 +58,11 @@ class TransientWikidataError(RuntimeError):
     """A rate-limit/service/network condition that should be retried later."""
 
 
+from catalog_title import strip_annotations
+
+
 def clean_fast_title(title: str) -> str:
-    value = html.unescape(title).strip()
+    value = strip_annotations(html.unescape(title))
     value = re.sub(r"\s+\+\s+.*$", "", value)
     value = re.sub(
         r"(?:\s*[,–—-]\s*|\s+)v(?:ersion)?\s*\d[\w.\-]*(?:\s.*)?$",

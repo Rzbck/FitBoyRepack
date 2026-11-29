@@ -187,6 +187,24 @@ def main() -> None:
         assert 0 in search["prefixes"]["2024"]
         assert 0 in search["prefixes"]["action"]
 
+        ratings_path=source.with_name("steam-ratings.json")
+        ratings=json.loads(ratings_path.read_text(encoding="utf-8"))
+        ratings["games"]["beta"]["steam_metadata"]={"appid":123,"store_name":"Beta",
+            "catalog_title":catalog["games"][1]["title"],"checked_at":"2026-11-24T00:00:00Z",
+            "fields":{"genres":["Action"],"developer":"Steam Studio","publisher":"Steam Publisher","platforms":["Windows"]}}
+        ratings_path.write_text(json.dumps(ratings),encoding="utf-8")
+        subprocess.run([sys.executable,str(ROOT/"tools"/"build_site_data.py"),
+            "--source",str(source),"--site-root",str(site_root),"--metadata",str(snapshot)],cwd=ROOT,check=True)
+        enriched=json.loads((site_root/"data"/"catalog.json").read_text(encoding="utf-8"))
+        enriched_health=json.loads((site_root/"data"/"health.json").read_text(encoding="utf-8"))
+        assert enriched["games"][1]["metadata_developer"]=="Steam Studio"
+        assert enriched["games"][1]["metadata_field_sources"]["developer"]=="steam"
+        assert enriched_health["metadata_verified"]==1
+        assert enriched_health["metadata_steam_only"]==1
+        assert enriched_health["metadata_effective"]==2
+        enriched_detail=json.loads((site_root/beta["detail_path"]).read_text(encoding="utf-8"))
+        assert enriched_detail["verified_metadata"]["field_sources"]["platforms"]=="steam"
+
         # An explicitly reviewed edition supersedes only its known wrong QID.
         evidence=source.with_name("edition-evidence.json")
         evidence.write_text(json.dumps({"version":1,"games":{"alpha":{

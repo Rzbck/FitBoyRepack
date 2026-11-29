@@ -56,3 +56,22 @@ indefinitely. A small source-anchored correction pass fixes confirmed legacy
 terminology errors once per quality version. The Steam description link is
 constructed only from verified app IDs; no localized Steam prose is imported
 without a confirmed reuse grant.
+
+
+### Structured Steam enrichment
+The existing serialized Steam worker collects genres, developer, publisher
+and supported desktop platforms alongside Store identity and release date.
+Observations are bound to the exact catalog title, verified AppID and Store
+name. Distinct-edition marker disagreements defer enrichment without removing
+ratings. The reviewed-edition evidence can authorize explicitly reviewed matches.
+Unused slots in the existing 25-item date backfill and the shared Store request
+budget are reused; missing Wikidata records are prioritized among new metadata
+observations. Metadata-only failures retain existing ratings and dates and defer
+retries for seven days; successful observations are refreshed after 90 days.
+The catalog fills missing fields only and records source per field. Wikidata
+coverage and Steam-only/mixed coverage remain separate. Steam desktop platform
+support is not a complete list of all platforms on which a game was released.
+A changed Wikidata QID proposing another AppID cannot overwrite an existing
+verified Steam identity; its candidate and observation date are retained
+separately for review. This is an incremental guard, not proof that all legacy
+Wikidata/Steam identities agree.

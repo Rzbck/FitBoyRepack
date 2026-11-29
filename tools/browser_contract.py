@@ -62,11 +62,17 @@ def main():
                 if args.language:
                     context.add_init_script("localStorage.setItem('fitboyrepack:language:v1', "+repr(args.language)+")")
                 page=context.new_page()
+                page.on("pageerror",lambda error:print("Browser page error:",error,file=sys.stderr))
+                page.on("console",lambda message:print("Browser console error:",message.text,file=sys.stderr) if message.type=="error" else None)
                 page.route("**/*",lambda route:route.abort() if route.request.resource_type=="image" or not route.request.url.startswith("http://127.0.0.1:4173/") else route.continue_())
                 page.goto(args.url,wait_until="domcontentloaded",timeout=30000)
                 page.wait_for_function("document.querySelectorAll('#gameGrid .game-card').length >= 20",timeout=20000)
                 if "#game=" in args.url:
-                    page.wait_for_function("document.querySelector('#gameDialog')?.open && document.querySelector('.dialog-layout.rich-details:not(.dialog-loading)') && !document.querySelector('.detail-loading-shell')",timeout=20000)
+                    try:
+                        page.wait_for_function("document.querySelector('#gameDialog')?.open && document.querySelector('.dialog-layout.rich-details:not(.dialog-loading)') && !document.querySelector('.detail-loading-shell')",timeout=20000)
+                    except Error:
+                        print('Deep link state:',page.evaluate("()=>({open:document.querySelector('#gameDialog')?.open,layout:document.querySelector('.dialog-layout')?.className,detailStatus:document.querySelector('[data-detail-status]')?.textContent})"),file=sys.stderr)
+                        raise
                 if args.language:page.wait_for_function("(lang)=>document.documentElement.dataset.language===lang",arg=args.language,timeout=10000)
                 print(page.content())
         finally:

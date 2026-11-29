@@ -1,3 +1,5 @@
+// Ensure the detail listener exists before the initial catalog deep link.
+import './details.js?v=9';
 import { loadCatalogPayload, loadSearchIndexPayload, loadHealthPayload, loadSteamRatingsPayload, searchIndexMatchesCatalog } from './core/catalog-api.js';
 import { createCardWindow } from './catalog/card-window.js?v=2';
 import { normalized, createQueryScorer } from './catalog/search-score.js';
@@ -594,6 +596,7 @@ function safeInitialHttpsUrl(value){
 
 function initialMetadataSourceLabel(url){
   const host=url.hostname.toLowerCase();
+  if(host==='store.steampowered.com')return 'Steam';
   if(host==='www.wikidata.org')return 'Wikidata';
   if(host.endsWith('.wikipedia.org'))return 'Wikipedia';
   return host;
@@ -615,7 +618,7 @@ function buildInitialVerifiedIdentity(game){
   const list=document.createElement('dl');
   list.className='identity-fact-list';
 
-  const appendFact=(labelKey,value)=>{
+  const appendFact=(labelKey,value,source)=>{
     if(!value)return;
     const row=document.createElement('div');
     row.className='identity-fact';
@@ -624,13 +627,14 @@ function buildInitialVerifiedIdentity(game){
     term.textContent=t(labelKey);
     const description=document.createElement('dd');
     description.textContent=value;
+    if(source==='steam'||source==='wikidata')description.title=source==='steam'?'Steam':'Wikidata';
     row.append(term,description);
     list.append(row);
   };
 
-  appendFact('detail.developer',developer);
-  appendFact('detail.publisher',publisher);
-  appendFact('detail.platforms',platforms.join(' · '));
+  appendFact('detail.developer',developer,game.metadata_field_sources?.developer);
+  appendFact('detail.publisher',publisher,game.metadata_field_sources?.publisher);
+  appendFact(game.metadata_field_sources?.platforms==='steam'?'detail.steamPlatforms':'detail.platforms',platforms.join(' · '),game.metadata_field_sources?.platforms);
   if(list.childElementCount)facts.append(list);
 
   if(sources.length){

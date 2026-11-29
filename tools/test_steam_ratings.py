@@ -44,6 +44,72 @@ class SteamRatingBotTests(unittest.TestCase):
             self.assertEqual(import_observations([changed_game],rows,evidence,now),0)
             self.assertEqual(rows["edition"],changed_row)
 
+    def test_steam_metadata_merge_and_identity(self):
+        from steam_metadata import parse_store_fields,observation,merge,current_observation
+        game={"id":"g","title":"Game"}
+        row={"status":"rated","steam_appid":10,"steam_store_name":"Game","store_verified_at":bot.iso(bot.utc_now())}
+        fields=parse_store_fields({"developers":["Studio","Studio","<bad>"],"publishers":["Publisher"],
+            "genres":[{"description":"Action"},{"description":"Action"}],
+            "platforms":{"windows":True,"mac":False,"linux":True}})
+        self.assertEqual(fields,{"developer":"Studio","publisher":"Publisher","genres":["Action"],"platforms":["Windows","Linux"]})
+        self.assertTrue(observation(game,row,{"name":"Game","type":"game","metadata_fields":fields},bot.iso(bot.utc_now())))
+        wiki={"developer":"Original Studio","genres":["adventure"],"release_date":"2019-01-01","evidence_urls":["https://www.wikidata.org/wiki/Q1"]}
+        merged,sources=merge(game,wiki,row)
+        self.assertEqual(merged["developer"],"Original Studio")
+        self.assertEqual(merged["genres"],["adventure"])
+        self.assertEqual(sources,{"publisher":"steam","platforms":"steam"})
+        self.assertEqual(merged["field_sources"]["developer"],"wikidata")
+        self.assertEqual(merged["release_date"],"2019-01-01")
+        self.assertEqual(merge(game,None,row)[0]["developer"],"Studio")
+        self.assertIsNone(current_observation(game,{**row,"steam_appid":11}))
+        self.assertIsNone(current_observation({**game,"title":"Game II"},row))
+        self.assertFalse(observation({"id":"g","title":"Game Definitive Edition"},row,
+                        {"name":"Game","type":"game","metadata_fields":fields},bot.iso(bot.utc_now())))
+        self.assertFalse(observation(game,row,{"name":"Other","type":"game","metadata_fields":fields},bot.iso(bot.utc_now())))
+
+    def test_metadata_backfill_preserves_ratings_and_dates(self):
+        with tempfile.TemporaryDirectory() as root:
+            folder=Path(root)
+            source,meta,cache=[folder/n for n in ("games.json","meta.json","cache.json")]
+            source.write_text(json.dumps({"games":[{"id":"a","title":"First"},{"id":"b","title":"Second"}]}),encoding="utf-8")
+            meta.write_text(json.dumps({"metadata_version":1,"games":{"a":{"developer":"Wiki Studio"}}}),encoding="utf-8")
+            stamp=bot.iso(bot.utc_now())
+            def row(app,name):
+                return {"status":"rated","steam_appid":app,"steam_store_name":name,"store_verified_at":stamp,
+                    "review_checked_at":stamp,"steam_release_checked_at":stamp,"steam_release_appid":app,
+                    "steam_release_date":"2020-01-01","positive":90,"negative":10,"total_reviews":100,"positive_percent":90.0}
+            old={"a":row(111,"First"),"b":row(222,"Second")}
+            cache.write_text(json.dumps({"rating_version":1,"games":old}),encoding="utf-8")
+            args=Namespace(resolve_limit=0,reviews_limit=0,fallback_limit=0,store_fallback_limit=0,store_details_limit=1,pause=0,dry_run=False)
+            with patch.object(bot,"CATALOG",source),patch.object(bot,"METADATA",meta),patch.object(bot,"OUTPUT",cache),patch.object(bot,"store_details",side_effect=lambda app:{"type":"game","name":{111:"First",222:"Second"}[app],"metadata_fields":{"developer":"Steam Studio"}}) as store:
+                self.assertEqual(bot.update(args)["store_metadata_backfill_attempts"],1)
+                self.assertEqual(store.call_args.args[0],222)
+                self.assertEqual(bot.update(args)["store_metadata_backfill_attempts"],1)
+                self.assertEqual(bot.update(args)["store_checks_this_run"],0)
+            rows=json.loads(cache.read_text(encoding="utf-8"))["games"]
+            for k in old:
+                self.assertEqual({x:rows[k][x] for x in old[k]},old[k])
+                self.assertEqual(rows[k]["steam_metadata"]["appid"],old[k]["steam_appid"])
+
+    def test_new_wikidata_appid_cannot_replace_verified_store(self):
+        with tempfile.TemporaryDirectory() as root:
+            folder=Path(root)
+            source,meta,cache=[folder/n for n in ("games.json","meta.json","cache.json")]
+            source.write_text(json.dumps({"games":[{"id":"g","title":"Game"}]}),encoding="utf-8")
+            meta.write_text(json.dumps({"metadata_version":1,"games":{"g":{"evidence_urls":["https://www.wikidata.org/wiki/Q22"]}}}),encoding="utf-8")
+            stamp=bot.iso(bot.utc_now())
+            old={"status":"rated","steam_appid":111,"steam_store_name":"Game","store_verified_at":stamp,
+                 "wikidata_id":"Q11","review_checked_at":stamp,"steam_release_checked_at":stamp,"steam_release_date":"2020-01-01",
+                 "steam_release_appid":111,"total_reviews":100,"positive":90,"negative":10,"positive_percent":90}
+            cache.write_text(json.dumps({"rating_version":1,"games":{"g":old}}),encoding="utf-8")
+            args=Namespace(resolve_limit=10,reviews_limit=0,fallback_limit=0,store_fallback_limit=0,store_details_limit=0,pause=0,dry_run=False)
+            with patch.object(bot,"CATALOG",source),patch.object(bot,"METADATA",meta),patch.object(bot,"OUTPUT",cache),patch.object(bot,"wikidata_entities",return_value={"Q22":entity(222)}) as lookup:
+                bot.update(args);bot.update(args)
+                lookup.assert_called_once()
+            row=json.loads(cache.read_text(encoding="utf-8"))["games"]["g"]
+            self.assertEqual({k:row[k] for k in old},old)
+            self.assertEqual(row["wikidata_appid_observation"]["candidate_appid"],222)
+
     def test_common_catalog_annotations(self):
         for original, expected in [
             ("11F + Windows 7 Fix","11F"),
@@ -63,7 +129,7 @@ class SteamRatingBotTests(unittest.TestCase):
         with patch.object(bot,"get_json",return_value={"281990":{"success":True,"data":{"name":"Stellaris","type":"game","release_date":{"coming_soon":False,"date":"May 9, 2016"}}}}) as request:
             details=bot.store_details(281990,pause=0)
             self.assertEqual(details["release_date"],"2016-05-09")
-            self.assertEqual(request.call_args.args[1]["filters"],"basic,release_date")
+            self.assertEqual(request.call_args.args[1]["filters"],"basic,release_date,genres,developers,publishers,platforms")
 
     def test_date_migration_preserves_reviews_and_request_budget(self):
         with tempfile.TemporaryDirectory() as root:
@@ -75,7 +141,7 @@ class SteamRatingBotTests(unittest.TestCase):
             old={"status":"rated","steam_appid":4450660,"store_verified_at":now,"review_checked_at":now,"positive":70,"negative":2,"total_reviews":72,"positive_percent":97.2}
             cache.write_text(json.dumps({"rating_version":1,"games":{"flick":old}}),encoding="utf-8")
             args=Namespace(resolve_limit=0,reviews_limit=0,fallback_limit=0,store_fallback_limit=0,store_details_limit=1,pause=0,dry_run=False)
-            with patch.object(bot,"CATALOG",source),patch.object(bot,"METADATA",meta),patch.object(bot,"OUTPUT",cache),patch.object(bot,"store_details",return_value={"name":"Flick","type":"game","release_date":"2026-11-19"}) as store:
+            with patch.object(bot,"CATALOG",source),patch.object(bot,"METADATA",meta),patch.object(bot,"OUTPUT",cache),patch.object(bot,"store_details",return_value={"name":"Flick","type":"game","release_date":"2026-11-19","metadata_fields":{"genres":["Action"],"developer":"Studio"}}) as store:
                 stats=bot.update(args)
                 self.assertEqual(stats["store_checks_this_run"],1)
                 self.assertEqual(bot.update(args)["store_checks_this_run"],0)
@@ -129,7 +195,7 @@ class SteamRatingBotTests(unittest.TestCase):
                              side_effect=lambda q: {qid: entity(int(qid[1:])) for qid in q}), \
                  patch.object(bot, "collect_steam_reviews", side_effect=fetch_reviews), \
                  patch.object(bot, "store_details", side_effect=lambda appid: {
-                     "name": {111: "First", 222: "Second"}[appid], "type": "game"}):
+                     "name": {111: "First", 222: "Second"}[appid], "type": "game", "metadata_fields":{}}):
                 self.assertEqual(bot.update(args)["rated"], 1)
                 initial = output.read_text(encoding="utf-8")
                 self.assertEqual(bot.update(args)["steam_calls_this_run"], 0)

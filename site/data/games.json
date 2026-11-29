@@ -1,9 +1,23 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-11-29T20:19:38.637766+00:00",
+  "generated_at": "2026-11-29T21:39:26.542354+00:00",
   "source_pages": 827,
   "last_full_scan_at": "2026-11-29T15:06:50.366867+00:00",
   "games": [
+    {
+      "id": "as-long-as-she-forgot",
+      "title": "As Long As She Forgot",
+      "source_url": "https://fitgirl-repacks.site/as-long-as-she-forgot/",
+      "image_url": "https://i1.imageban.ru/out/2026/11/29/b3c247fff8c47074c30e660dc7dba846.jpg",
+      "post_date": "2026-11-30T00:31:07+03:00",
+      "genres": [
+        "Exploration",
+        "First-person",
+        "3D",
+        "Horror"
+      ],
+      "repack_size": "N/A"
+    },
     {
       "id": "three-kingdoms-the-last-warlord",
       "title": "Three Kingdoms: The Last Warlord – v1.1.16.4102 + 16 DLCs",

@@ -33,7 +33,8 @@ def make_db(path: Path) -> None:
           platforms_json TEXT NOT NULL,
           confidence REAL NOT NULL,
           evidence_json TEXT NOT NULL,
-          checked_at TEXT NOT NULL
+          checked_at TEXT NOT NULL,
+          raw_json TEXT
         );
         """
     )
@@ -67,6 +68,7 @@ def make_db(path: Path) -> None:
                 "2026-10-02T12:00:00+00:00",
             ),
         )
+    conn.execute("UPDATE results SET raw_json=? WHERE game_id='alpha'",(json.dumps({"candidate":{"id":"Q123","label":"Alpha Prime","release_dates":["2024-01-02","2025-01-02","2024-02-30","2025-01-02"]},"private":"not exported"}),))
     conn.commit()
     conn.close()
 
@@ -123,6 +125,8 @@ def main() -> None:
         public = json.loads(snapshot.read_text(encoding="utf-8"))
         assert public["count"] == 1
         assert set(public["games"]) == {"alpha"}
+        assert public["games"]["alpha"]["release_dates"]==["2024-01-02","2025-01-02"]
+        assert "raw_json" not in public["games"]["alpha"]
         alpha = public["games"]["alpha"]
         assert alpha["canonical_title"] == "Alpha Prime"
         assert alpha["wikidata_id"] == "Q123"
@@ -189,6 +193,9 @@ def main() -> None:
 
         ratings_path=source.with_name("steam-ratings.json")
         ratings=json.loads(ratings_path.read_text(encoding="utf-8"))
+        ratings["games"]["alpha"]={"status":"rated","steam_appid":789,"store_name":"Alpha Prime",
+            "store_verified_at":"2026-11-24T00:00:00Z","steam_release_appid":789,
+            "steam_release_date":"2025-01-02"}
         ratings["games"]["beta"]["steam_metadata"]={"appid":123,"store_name":"Beta",
             "catalog_title":catalog["games"][1]["title"],"checked_at":"2026-11-24T00:00:00Z",
             "fields":{"genres":["Action"],"developer":"Steam Studio","publisher":"Steam Publisher","platforms":["Windows"]}}
@@ -202,6 +209,11 @@ def main() -> None:
         assert enriched_health["metadata_verified"]==1
         assert enriched_health["metadata_steam_only"]==1
         assert enriched_health["metadata_effective"]==2
+        assert enriched_health["release_date_steam_also_wikidata"]==1
+        assert enriched["games"][0]["game_release_date"]=="2024-01-02"
+        assert enriched["games"][0]["steam_release_date"]=="2025-01-02"
+        assert enriched["games"][0]["game_release_conflict"] is True
+        assert json.loads(detail_path.read_text(encoding="utf-8"))["release_date_difference"]["steam_also_wikidata"] is True
         enriched_detail=json.loads((site_root/beta["detail_path"]).read_text(encoding="utf-8"))
         assert enriched_detail["verified_metadata"]["field_sources"]["platforms"]=="steam"
 

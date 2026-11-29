@@ -1,5 +1,5 @@
 // Ensure the detail listener exists before the initial catalog deep link.
-import './details.js?v=9';
+import './details.js?v=10';
 import { loadCatalogPayload, loadSearchIndexPayload, loadHealthPayload, loadSteamRatingsPayload, searchIndexMatchesCatalog } from './core/catalog-api.js';
 import { createCardWindow } from './catalog/card-window.js?v=2';
 import { normalized, createQueryScorer } from './catalog/search-score.js';
@@ -666,9 +666,13 @@ function buildInitialCoverIdentity(cover,game){
   meta.className='cover-details-meta';
   appendInitialIdentityFact(meta,'detail.published',formatDate(game.post_date),{dateValue:game.post_date});
   if(game.game_release_date){
-    appendInitialIdentityFact(meta,'detail.releaseDate',formatDate(game.game_release_date),{dateValue:game.game_release_date});
+    appendInitialIdentityFact(meta,game.game_release_conflict?(game.game_release_source==='steam'?'detail.steamReleaseDate':'detail.wikidataReleaseDate'):'detail.releaseDate',formatDate(game.game_release_date),{dateValue:game.game_release_date});
     const dateFact=meta.lastElementChild;
     if(dateFact&&game.game_release_source) dateFact.title=game.game_release_source==='steam'?'Steam':'Wikidata';
+    if(game.game_release_conflict){
+      const alternate=game.game_release_source==='steam'?game.wikidata_release_date:game.steam_release_date;
+      if(alternate&&alternate!==game.game_release_date)appendInitialIdentityFact(meta,game.game_release_source==='steam'?'detail.wikidataReleaseDate':'detail.steamReleaseDate',formatDate(alternate),{dateValue:alternate});
+    }
   }
   if(game.repack_size&&game.repack_size!=='N/A')appendInitialIdentityFact(meta,'detail.repackSize',game.repack_size);
   card.append(meta);

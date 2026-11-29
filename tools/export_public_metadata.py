@@ -14,6 +14,7 @@ import sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
+from release_dates import normalize_date
 
 DEFAULT_DB = Path("/var/lib/fitboy/ai/catalog_enrichment.sqlite3")
 DEFAULT_OUTPUT = Path("/var/lib/fitboy/ai/metadata-enrichment.json")
@@ -103,6 +104,18 @@ def _snapshot_entry(row: sqlite3.Row) -> dict[str, object] | None:
     match = re.search(r"/wiki/(Q\d+)$", first, flags=re.I)
     if match and WIKIDATA_QID_RE.fullmatch(match.group(1)):
         entry["wikidata_id"] = match.group(1).upper()
+        # Export only normalized dates from the same accepted candidate.
+        # Never publish internal raw data or infer what a date represents.
+        try:
+            candidate=json.loads(row["raw_json"] or "{}").get("candidate",{})
+            if candidate.get("id")==entry["wikidata_id"] and candidate.get("label")==canonical:
+                values=candidate.get("release_dates")
+                dates=sorted({d for value in values if isinstance(value,str) and (d:=normalize_date(value))}) if isinstance(values,list) else []
+                if len(dates)>1 and normalize_date(release) in dates:
+                    entry["release_dates"]=dates[:32]
+        except (ValueError,TypeError,AttributeError):
+            pass
+
 
     return entry
 
@@ -127,7 +140,8 @@ def export_snapshot(db_path: Path, output_path: Path, min_confidence: float) -> 
               r.platforms_json,
               r.confidence,
               r.evidence_json,
-              r.checked_at
+              r.checked_at,
+              r.raw_json
             FROM jobs AS j
             JOIN results AS r ON r.game_id=j.game_id
             WHERE j.active=1

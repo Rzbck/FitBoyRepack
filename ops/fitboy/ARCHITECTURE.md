@@ -75,3 +75,16 @@ A changed Wikidata QID proposing another AppID cannot overwrite an existing
 verified Steam identity; its candidate and observation date are retained
 separately for review. This is an incremental guard, not proof that all legacy
 Wikidata/Steam identities agree.
+
+
+### Release-date provenance
+The public metadata exporter also retains validated dates from the accepted
+Wikidata candidate's stored release-date list, only when the QID and label
+match the accepted record. No private raw candidate data is published.
+The catalog keeps the selected date and separately identifies the Steam date;
+a conflict can also be corroborated when Steam's exact date occurs among
+the accepted Wikidata dates. This is not proof of early access versus 1.0
+or platform-specific release semantics. Fiches display the two source
+dates when they differ. Sorting and the selected release date are unchanged.
+Reviewed identity evidence remains bound to the source title and verified
+Store identity, including the Metro Exodus shared commercial listing.

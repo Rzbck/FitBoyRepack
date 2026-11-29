@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-11-29T01:41:26.095517+00:00",
+  "generated_at": "2026-11-29T01:42:33.747160+00:00",
   "source_pages": 827,
   "last_full_scan_at": "2026-11-28T15:04:26.644025+00:00",
   "games": [
@@ -17,7 +17,55 @@
         "Top-down",
         "3D"
       ],
-      "repack_size": "660 MB"
+      "repack_size": "660 MB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/99/7e/997e2435-104b-454d-b1e5-e21e99cac78c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/99/7e/997e2435-104b-454d-b1e5-e21e99cac78c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/25/51/2551fa3e-5311-474f-ae27-5f6c53ae71ce.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/25/51/2551fa3e-5311-474f-ae27-5f6c53ae71ce.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ac/7c/ac7cef9c-5c5a-4d90-a790-ae99297da31e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ac/7c/ac7cef9c-5c5a-4d90-a790-ae99297da31e.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/70/75/7075b7bf-662a-4add-8754-42c84f291650.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/70/75/7075b7bf-662a-4add-8754-42c84f291650.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ac/c6/acc64ace-5cd1-4ff7-9ae7-846c939934ec.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ac/c6/acc64ace-5cd1-4ff7-9ae7-846c939934ec.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-11-29T01:42:33.745682+00:00",
+      "details": {
+        "description": "A brand-new genre blend of action, top-down shooter, and pinball. Master the use of flippers and recoil with precision, craft your own build, and climb the scoreboard in a vibrant intergalactic war.\nMASTER THE RECOIL\nYou think this is “just pinball”? Well… think again 🚀\nIn Appulse, the twist is the added recoil when firing your guns. Each shot will push you in the opposite direction, allowing you to control the ball after using the flippers. There’s no luck involved, only your skills: Learn how to leverage every part of the board, get rewards, and you will be able to go anywhere you want… including the top of the leaderboard, of course.\nROGUELITE SHOOTER\nDive into this intense roguelite shooter that puts a unique twist into classic pinball mechanics. Your mission is to defend the fleet of Vektor Dynamics, but guns are not the only thing giving you the edge. Special perks earned during your adventure will power up your ball. Need more recoil when firing? To ram your enemies with increased close-range strength? Or maybe the ability to slow down time to create a flawless combo move? Try multiple options until you create the perfect build!\nSPACE ACTION\nIn a classic space-opera style, you will be able to explore and expand your fleet. Charge on enemy ships using your ejection cannon. Challenges and special quests await you in those unknown territories: Conquer new shuttles to win the war against the Iron Accord. On to glory, T1LT-UNIT!",
+        "game_features": [],
+        "repack_features": [
+          "Based on Appulse-RUNE ISO release: rune-appulse.iso (1,173,094,400 bytes)",
+          "Game version: v1.00.01",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 1.1 GB to 660 MB)",
+          "Installation takes one minute",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 1.1 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-11-29T01:42:33.745682+00:00"
     },
     {
       "id": "tank-squad",

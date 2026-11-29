@@ -1,3 +1,5 @@
+// Ensure the detail listener exists before the initial catalog deep link.
+import './details.js?v=9';
 import { loadCatalogPayload, loadSearchIndexPayload, loadHealthPayload, loadSteamRatingsPayload, searchIndexMatchesCatalog } from './core/catalog-api.js';
 import { createCardWindow } from './catalog/card-window.js?v=2';
 import { normalized, createQueryScorer } from './catalog/search-score.js';

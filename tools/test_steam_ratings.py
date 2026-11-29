@@ -16,6 +16,21 @@ def entity(appid):
 
 
 class SteamRatingBotTests(unittest.TestCase):
+    def test_common_catalog_annotations(self):
+        for original, expected in [
+            ("11F + Windows 7 Fix","11F"),
+            ("35MM v1.1","35MM"),
+            ("9 Monkeys of Shaolin + Update 2","9 Monkeys of Shaolin"),
+            ("AI.VI + Bonus OST","AI.VI"),
+            ("Dialtown: Phone Dating Sim + Roger’s Route DLC + Bonus OST","Dialtown: Phone Dating Sim + Roger’s Route DLC + Bonus OST"),
+            ("Tony Hawk's Pro Skater 1 + 2","Tony Hawk's Pro Skater 1 + 2"),
+            ("Divinity: Original Sin Enhanced Edition","Divinity: Original Sin Enhanced Edition"),
+            ("Game II","Game II"),
+            ("Game V8","Game V8"),
+        ]:
+            self.assertEqual(bot.clean_title(original),expected)
+        self.assertTrue(bot.store_verified({"title":"11F + Windows 7 Fix"},{},{"name":"11F","type":"game"}))
+
     def test_store_details_release_date(self):
         with patch.object(bot,"get_json",return_value={"281990":{"success":True,"data":{"name":"Stellaris","type":"game","release_date":{"coming_soon":False,"date":"May 9, 2016"}}}}) as request:
             details=bot.store_details(281990,pause=0)
@@ -206,6 +221,23 @@ class SteamRatingBotTests(unittest.TestCase):
             self.assertEqual(row["status"],"mismatch")
             self.assertEqual(row["invalid_steam_appid"],2104890)
             self.assertEqual(row["store_match_rule_version"],bot.STORE_MATCH_RULE_VERSION)
+
+    def test_annotation_recovery_is_bounded(self):
+        with tempfile.TemporaryDirectory() as root:
+            folder=Path(root)
+            source,meta,cache=[folder/n for n in ("games.json","meta.json","cache.json")]
+            source.write_text(json.dumps({"games":[{"id":"annotated","title":"11F + Windows 7 Fix"},
+                {"id":"unchanged","title":"Unknown Game"}]}),encoding="utf-8")
+            meta.write_text(json.dumps({"metadata_version":1,"games":{}}),encoding="utf-8")
+            recent={"status":"no_match","store_match_rule_version":2,"store_lookup_checked_at":bot.iso(bot.utc_now())}
+            cache.write_text(json.dumps({"rating_version":1,"games":{"annotated":recent,"unchanged":recent}}),encoding="utf-8")
+            args=Namespace(resolve_limit=0,reviews_limit=0,fallback_limit=0,store_fallback_limit=1,pause=0,dry_run=False)
+            with (patch.object(bot,"CATALOG",source),patch.object(bot,"METADATA",meta),
+                  patch.object(bot,"OUTPUT",cache),patch.object(bot,"exact_store_search",return_value=None) as search):
+                bot.update(args)
+                bot.update(args)
+                search.assert_called_once()
+                self.assertEqual(search.call_args.args[0]["id"],"annotated")
 
     def test_strict_store_title_identity(self):
         cyberpunk = {

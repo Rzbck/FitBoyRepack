@@ -32,7 +32,7 @@ STORE_VERIFY_AGE_DAYS = 28
 STORE_DETAILS_LIMIT = 160
 STORE_FALLBACK_LIMIT = 20
 STORE_AUDIT_LIMIT = 35
-STORE_MATCH_RULE_VERSION = 2
+STORE_MATCH_RULE_VERSION = 3
 STORE_DATE_BACKFILL_LIMIT = 25
 USER_AGENT = "FitBoyRepack-SteamReviews/1.0 (https://github.com/Rzbck/FitBoyRepack; keyless public metadata research)"
 QID_RE = re.compile(r"^https?://(?:www\.)?wikidata\.org/(?:wiki/|entity/)(Q[1-9]\d*)/?$")
@@ -159,8 +159,11 @@ def wikidata_entities(ids):
     return out
 
 
+from catalog_title import strip_annotations
+
+
 def clean_title(text):
-    text = str(text or "").strip()
+    text = strip_annotations(text)
     # Strip repack release suffix, not meaningful title words.
     text = re.split(r"\s+[–—-]\s+(?=v\d|build\b|update\b|repack\b)", text, maxsplit=1, flags=re.I)[0]
     return text.strip()
@@ -579,9 +582,11 @@ def update(args):
                if not records.get(str(game["id"]), {}).get("steam_appid")
                and (days_since(records.get(str(game["id"]), {}).get("store_lookup_checked_at"), now)
                     >= STORE_LOOKUP_AGE_DAYS
-                    or (records.get(str(game["id"]), {}).get("status") == "mismatch"
-                        and records.get(str(game["id"]), {}).get("store_match_rule_version", 0)
-                            < STORE_MATCH_RULE_VERSION))]
+                    or ((records.get(str(game["id"]), {}).get("status") == "mismatch"
+                          or (records.get(str(game["id"]), {}).get("status") == "no_match"
+                              and strip_annotations(game.get("title")) != str(game.get("title") or "").strip()))
+                         and records.get(str(game["id"]), {}).get("store_match_rule_version", 0)
+                             < STORE_MATCH_RULE_VERSION))]
     missing.sort(key=lambda game: (
         records.get(str(game["id"]), {}).get("status") != "mismatch",
         records.get(str(game["id"]), {}).get("status") != "no_match",
@@ -622,6 +627,7 @@ def update(args):
         except (HTTPError, ValueError) as error:
             LOGGER.warning("Steam Store lookup unavailable for %s: %s; trying next", game_id, error)
             row["store_lookup_checked_at"] = iso(now)
+            row["store_match_rule_version"] = STORE_MATCH_RULE_VERSION
             changes += 1
             continue
         except (URLError, TimeoutError) as error:

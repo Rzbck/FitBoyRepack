@@ -9,7 +9,7 @@ FIELDS=("genres","developer","publisher","platforms")
 _MARKERS=re.compile(r"\b(?:enhanced edition|definitive edition|rekindled edition|remaster(?:ed)?|remake|redux|reimagined|vr edition|director['’]?s cut|neogeo collection|revelator|prologue|demo)\b",re.I)
 
 def markers(title):
-    return {m.group().casefold().replace("remastered","remaster") for m in _MARKERS.finditer(strip_annotations(title))}
+    return {m.group().casefold().replace("remastered","remaster") for m in _MARKERS.finditer(strip_annotations(title).replace("\u2019","\u0027").replace("\u2018","\u0027"))}
 
 def clean_values(values):
     if not isinstance(values,list):return []

@@ -44,6 +44,30 @@ class SteamRatingBotTests(unittest.TestCase):
             self.assertEqual(import_observations([changed_game],rows,evidence,now),0)
             self.assertEqual(rows["edition"],changed_row)
 
+    def test_directors_cut_apostrophe_equivalence(self):
+        from steam_metadata import markers, eligible
+        row={"status":"rated","steam_appid":10,"steam_store_name":"Game Director's Cut",
+            "store_verified_at":bot.iso(bot.utc_now())}
+        self.assertEqual(markers("Game Director\u2019s Cut"),markers(row["steam_store_name"]))
+        self.assertTrue(eligible({"title":"Game Director\u2019s Cut"},row))
+        self.assertFalse(eligible({"title":"Game"},row))
+        self.assertFalse(eligible({"title":"Game Enhanced Edition"},row))
+
+    def test_reviewed_qid_only_exclusion_does_not_change_ratings(self):
+        from reviewed_editions import import_observations,confirmed,exclude_metadata
+        game={"id":"g","title":"Game"}
+        row={"status":"rated","steam_appid":10,"steam_store_name":"Game",
+            "store_verified_at":bot.iso(bot.utc_now()),"total_reviews":100}
+        evidence={"g":{"catalog_title":"Game","appid":10,"store_name":"Game","excluded_qid":"Q123"}}
+        rows={"g":dict(row)}
+        self.assertEqual(import_observations([game],rows,evidence,bot.utc_now()),0)
+        self.assertEqual(rows["g"],row)
+        self.assertTrue(confirmed(game,row,evidence))
+        self.assertFalse(confirmed(game,{**row,"steam_appid":20},evidence))
+        self.assertFalse(confirmed({**game,"title":"Game II"},row,evidence))
+        self.assertTrue(exclude_metadata(game,{"wikidata_id":"Q123"},evidence))
+        self.assertFalse(exclude_metadata(game,{"wikidata_id":"Q456"},evidence))
+
     def test_steam_metadata_merge_and_identity(self):
         from steam_metadata import parse_store_fields,observation,merge,current_observation
         game={"id":"g","title":"Game"}

@@ -229,14 +229,26 @@ function renderCoverDetails(layout, game) {
   if (game.game_release_date) {
     const release = document.createElement('span');
     const releaseLabel = document.createElement('small');
-    releaseLabel.dataset.i18n = 'detail.releaseDate';
-    releaseLabel.textContent = t('detail.releaseDate');
+    releaseLabel.dataset.i18n = game.game_release_conflict?(game.game_release_source==='steam'?'detail.steamReleaseDate':'detail.wikidataReleaseDate'):'detail.releaseDate';
+    releaseLabel.textContent = t(releaseLabel.dataset.i18n);
     const releaseValue = document.createElement('strong');
     releaseValue.dataset.i18nDate = game.game_release_date;
     releaseValue.textContent = formatDate(game.game_release_date);
     if(game.game_release_source) releaseValue.title=game.game_release_source==="steam"?"Steam":"Wikidata";
     release.append(releaseLabel, releaseValue);
     meta.append(release);
+    if(game.game_release_conflict){
+      const alternate=game.game_release_source==='steam'?game.wikidata_release_date:game.steam_release_date;
+      if(alternate&&alternate!==game.game_release_date){
+        const alt=document.createElement('span');
+        const label=document.createElement('small');
+        label.dataset.i18n=game.game_release_source==='steam'?'detail.wikidataReleaseDate':'detail.steamReleaseDate';
+        label.textContent=t(label.dataset.i18n);
+        const value=document.createElement('strong');
+        value.dataset.i18nDate=alternate;value.textContent=formatDate(alternate);
+        alt.append(label,value);meta.append(alt);
+      }
+    }
   }
 
   if (game.repack_size && game.repack_size !== 'N/A') {

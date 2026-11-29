@@ -279,6 +279,7 @@ def main():
         "release_dates_known": 0,
         "release_dates_steam": 0,
         "release_dates_conflicting": 0,
+        "release_date_steam_also_wikidata":0,
         "release_date_conflict_buckets": {},
         "release_date_conflict_directions": {},
         "translation_games": 0,
@@ -307,6 +308,9 @@ def main():
                                                  release["steam_release_date"])
         if difference:
             detail_game["release_date_difference"] = difference
+            if release["steam_release_date"] in (verified_metadata or {}).get("release_dates",[]):
+                detail_game["release_date_difference"]["steam_also_wikidata"]=True
+                stats["release_date_steam_also_wikidata"]+=1
             for key, value in (("release_date_conflict_buckets", difference["bucket"]),
                                ("release_date_conflict_directions", difference["direction"])):
                 if value is not None:

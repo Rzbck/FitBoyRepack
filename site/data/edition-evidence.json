@@ -230,6 +230,214 @@
         "https://www.wikidata.org/wiki/Q9287102",
         "https://store.steampowered.com/app/2634950/"
       ]
+    },
+    "astro-fighters-2": {
+      "catalog_title": "Astro Fighters 2 – v1.9.9.9.9",
+      "appid": 3994080,
+      "store_name": "Astro Fighters 2",
+      "excluded_qid": "Q112148719",
+      "reason": "Distinct Wikidata label Astro Fighters 2178; P1733=1565790 differs from independently verified storefront",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q112148719",
+        "https://store.steampowered.com/app/3994080/"
+      ]
+    },
+    "call-of-duty-modern-warfare-ii": {
+      "catalog_title": "Call of Duty: Modern Warfare II, v9.7 (Campaign) / v9.40 (Multiplayer/Co-Op with Bots) + 8 Bonus Soundtracks",
+      "appid": 3595230,
+      "store_name": "Call of Duty®: Modern Warfare® II",
+      "excluded_qid": "Q121295422",
+      "reason": "Distinct Wikidata label Call of Duty: Modern Warfare III; P1733=2519060 differs from independently verified storefront",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q121295422",
+        "https://store.steampowered.com/app/3595230/"
+      ]
+    },
+    "demolish-and-build-3": {
+      "catalog_title": "Demolish & Build 3",
+      "appid": 1203670,
+      "store_name": "Demolish & Build 3",
+      "excluded_qid": "Q122356057",
+      "reason": "Distinct Wikidata label Demolish & Build 3: Excavator Playground; P1733=2021130 differs from independently verified storefront",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q122356057",
+        "https://store.steampowered.com/app/1203670/"
+      ]
+    },
+    "dragon-quest-heroes-slime-edition": {
+      "catalog_title": "Dragon Quest Heroes: Slime Edition",
+      "appid": 410850,
+      "store_name": "DRAGON QUEST HEROES™ Slime Edition",
+      "excluded_qid": "Q22131519",
+      "reason": "Distinct Wikidata label Dragon Quest Heroes II; P1733=574050 differs from independently verified storefront",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q22131519",
+        "https://store.steampowered.com/app/410850/"
+      ]
+    },
+    "granblue-fantasy-versus": {
+      "catalog_title": "Granblue Fantasy: Versus – v2.40 + 20 DLCs",
+      "appid": 1090630,
+      "store_name": "Granblue Fantasy: Versus",
+      "excluded_qid": "Q116927438",
+      "reason": "Distinct Wikidata label Granblue Fantasy Versus: Rising; P1733=2157560 differs from independently verified storefront",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q116927438",
+        "https://store.steampowered.com/app/1090630/"
+      ]
+    },
+    "i-am-jesus-christ": {
+      "catalog_title": "I Am Jesus Christ – v1.1.8",
+      "appid": 1198970,
+      "store_name": "I Am Jesus Christ",
+      "excluded_qid": "Q134990872",
+      "reason": "Distinct Wikidata label I Am Jesus Christ: Prologue; P1733=1509650 differs from independently verified storefront",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q134990872",
+        "https://store.steampowered.com/app/1198970/"
+      ]
+    },
+    "inner-voice": {
+      "catalog_title": "Inner Voice – v1.0.0.1",
+      "appid": 4139880,
+      "store_name": "Inner Voice",
+      "excluded_qid": "Q115201755",
+      "reason": "Distinct Wikidata label Inner Voices; P1733=559130 differs from independently verified storefront",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q115201755",
+        "https://store.steampowered.com/app/4139880/"
+      ]
+    },
+    "medieval-crafter-blacksmith": {
+      "catalog_title": "Medieval Crafter: Blacksmith – v1.0.0",
+      "appid": 2331280,
+      "store_name": "Medieval Crafter: Blacksmith",
+      "excluded_qid": "Q135053325",
+      "reason": "Distinct Wikidata label Medieval Crafter: Blacksmith Prologue; P1733=2950720 differs from independently verified storefront",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q135053325",
+        "https://store.steampowered.com/app/2331280/"
+      ]
+    },
+    "miami-hotel-simulator": {
+      "catalog_title": "Miami Hotel Simulator – v0.13.345.pa",
+      "appid": 1936810,
+      "store_name": "Miami Hotel Simulator",
+      "excluded_qid": "Q135016977",
+      "reason": "Distinct Wikidata label Miami Hotel Simulator Prologue; P1733=1967700 differs from independently verified storefront",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q135016977",
+        "https://store.steampowered.com/app/1936810/"
+      ]
+    },
+    "monster-energy-supercross-the-official-videogame": {
+      "catalog_title": "Monster Energy Supercross: The Official Videogame",
+      "appid": 711750,
+      "store_name": "Monster Energy Supercross - The Official Videogame",
+      "excluded_qid": "Q111306662",
+      "reason": "Distinct Wikidata label Monster Energy Supercross: The Official Videogame 5; P1733=1610460 differs from independently verified storefront",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q111306662",
+        "https://store.steampowered.com/app/711750/"
+      ]
+    },
+    "mushi": {
+      "catalog_title": "Mushi – v1.49 Build 133",
+      "appid": 4192770,
+      "store_name": "Mushi",
+      "excluded_qid": "Q337995",
+      "reason": "Distinct Wikidata label Mushihimesama; P1733=377860 differs from independently verified storefront",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q337995",
+        "https://store.steampowered.com/app/4192770/"
+      ]
+    },
+    "sniper-elite-v2-remastered": {
+      "catalog_title": "Sniper Elite V2 Remastered",
+      "appid": 728740,
+      "store_name": "Sniper Elite V2 Remastered",
+      "excluded_qid": "Q2708028",
+      "reason": "Distinct Wikidata label Sniper Elite; P1733=3700 differs from independently verified storefront",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q2708028",
+        "https://store.steampowered.com/app/728740/"
+      ]
+    },
+    "the-planet-crafter": {
+      "catalog_title": "The Planet Crafter: Deluxe Bundle, v2.008 + 3 DLCs/Bonuses",
+      "appid": 1284190,
+      "store_name": "The Planet Crafter",
+      "excluded_qid": "Q135019978",
+      "reason": "Distinct Wikidata label The Planet Crafter: Prologue; P1733=1830840 differs from independently verified storefront",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q135019978",
+        "https://store.steampowered.com/app/1284190/"
+      ]
+    },
+    "the-riftbreaker": {
+      "catalog_title": "The Riftbreaker: Complete Pack, v2.0 (1092/718) + 3 DLCs + Bonus Soundtrack",
+      "appid": 780310,
+      "store_name": "The Riftbreaker",
+      "excluded_qid": "Q134968752",
+      "reason": "Distinct Wikidata label The Riftbreaker: Prologue; P1733=1293860 differs from independently verified storefront",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q134968752",
+        "https://store.steampowered.com/app/780310/"
+      ]
+    },
+    "the-rpg": {
+      "catalog_title": "The RPG – v1.001/v1.004",
+      "appid": 2429270,
+      "store_name": "The RPG",
+      "excluded_qid": "Q135025011",
+      "reason": "Distinct Wikidata label The RPG Engine; P1733=1818180 differs from independently verified storefront",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q135025011",
+        "https://store.steampowered.com/app/2429270/"
+      ]
+    },
+    "tormentor": {
+      "catalog_title": "TORMENTOR",
+      "appid": 1493440,
+      "store_name": "TORMENTOR",
+      "excluded_qid": "Q110681505",
+      "reason": "Distinct Wikidata label Tormentor X Punisher; P1733=500670 differs from independently verified storefront",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q110681505",
+        "https://store.steampowered.com/app/1493440/"
+      ]
+    },
+    "truck-mechanic-dangerous-paths": {
+      "catalog_title": "Truck Mechanic: Dangerous Paths",
+      "appid": 995680,
+      "store_name": "Truck Mechanic: Dangerous Paths",
+      "excluded_qid": "Q134994700",
+      "reason": "Distinct Wikidata label Truck Mechanic: Dangerous Paths - Prologue; P1733=1635550 differs from independently verified storefront",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q134994700",
+        "https://store.steampowered.com/app/995680/"
+      ]
+    },
+    "two-worlds-ii-hd": {
+      "catalog_title": "Two Worlds II HD – v2.07 + All DLCs",
+      "appid": 7520,
+      "store_name": "Two Worlds II HD",
+      "excluded_qid": "Q122384954",
+      "reason": "Distinct Wikidata label Two Worlds II HD - Shattered Embrace; P1733=578990 differs from independently verified storefront",
+      "evidence_urls": [
+        "https://www.wikidata.org/wiki/Q122384954",
+        "https://store.steampowered.com/app/7520/"
+      ]
+    },
+    "metro-exodus-enhanced-edition": {
+      "catalog_title": "Metro Exodus: Enhanced Edition – v2.0.0.0 + 2 DLCs",
+      "appid": 412020,
+      "store_name": "Metro Exodus",
+      "reason": "PC Enhanced Edition included with ownership of the base game; distinct technical AppID 1449560, same commercial storefront and reviews",
+      "evidence_urls": [
+        "https://store.steampowered.com/app/412020/",
+        "https://store.steampowered.com/news/posts/?appids=412020&enddate=1620211739&feed=steam_community_announcements"
+      ]
     }
   }
 }

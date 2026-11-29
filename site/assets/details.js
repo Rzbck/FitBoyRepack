@@ -67,6 +67,7 @@ function safeHttpsUrl(value) {
 
 function metadataSourceLabel(url) {
   const host = url.hostname.toLowerCase();
+  if (host === 'store.steampowered.com') return 'Steam';
   if (host === 'www.wikidata.org') return 'Wikidata';
   if (host.endsWith('.wikipedia.org')) return 'Wikipedia';
   return host;
@@ -109,7 +110,7 @@ function cleanMetadataList(value, cleaner = cleanMetadataScalar) {
   return out;
 }
 
-function appendIdentityFact(list, labelKey, value) {
+function appendIdentityFact(list, labelKey, value, source) {
   if (!value) return;
   const row = document.createElement('div');
   row.className = 'identity-fact';
@@ -118,6 +119,7 @@ function appendIdentityFact(list, labelKey, value) {
   term.textContent = t(labelKey);
   const description = document.createElement('dd');
   description.textContent = value;
+  if (source==='steam'||source==='wikidata') description.title=source==='steam'?'Steam':'Wikidata';
   row.append(term, description);
   list.append(row);
 }
@@ -132,11 +134,11 @@ function makeIdentityFacts(game) {
   const list = document.createElement('dl');
   list.className = 'identity-fact-list';
 
-  appendIdentityFact(list, 'detail.developer', cleanMetadataScalar(metadata.developer));
-  appendIdentityFact(list, 'detail.publisher', cleanMetadataScalar(metadata.publisher));
+  appendIdentityFact(list, 'detail.developer', cleanMetadataScalar(metadata.developer), metadata.field_sources?.developer);
+  appendIdentityFact(list, 'detail.publisher', cleanMetadataScalar(metadata.publisher), metadata.field_sources?.publisher);
 
   const platforms = cleanMetadataList(metadata.platforms, cleanPlatformLabel);
-  appendIdentityFact(list, 'detail.platforms', platforms.slice(0, 5).join(' · '));
+  appendIdentityFact(list, metadata.field_sources?.platforms==='steam'?'detail.steamPlatforms':'detail.platforms', platforms.slice(0, 5).join(' · '), metadata.field_sources?.platforms);
 
   if (list.childElementCount) facts.append(list);
 

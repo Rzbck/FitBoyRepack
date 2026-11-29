@@ -9,6 +9,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from release_dates import classify_release_difference, release_choice, load_release_seed, apply_release_seed
 
+from steam_metadata import merge as merge_steam_metadata, current_observation, eligible as steam_metadata_eligible
 from reviewed_editions import load_evidence, confirmed, exclude_metadata
 
 DEFAULT_SOURCE = Path("site/data/games.json")
@@ -266,6 +267,14 @@ def main():
         "media_items": 0,
         "enrichment_pending": 0,
         "metadata_verified": 0,
+        "metadata_steam_observed":0,
+        "metadata_steam_eligible":0,
+        "metadata_steam_deferred_identity":0,
+        "metadata_wikidata_appid_disagreements":0,
+        "metadata_steam_enriched":0,
+        "metadata_steam_only":0,
+        "metadata_effective":0,
+        "metadata_steam_fields":{},
         "metadata_excluded_edition":0,
         "release_dates_known": 0,
         "release_dates_steam": 0,
@@ -310,8 +319,24 @@ def main():
             and steam_row.get("status") in {"rated","pending","no_reviews","unavailable"}):
             detail_game["verified_steam_appid"]=appid
         if verified_metadata:
-            detail_game["verified_metadata"] = verified_metadata
             used_metadata_ids.add(game_id)
+        reviewed=confirmed(game,steam_row,edition_evidence)
+        eligible=steam_metadata_eligible(game,steam_row,reviewed)
+        stats["metadata_steam_eligible"]+=int(eligible)
+        stats["metadata_steam_deferred_identity"]+=int(bool(steam_row.get("store_verified_at")) and not eligible)
+        stats["metadata_wikidata_appid_disagreements"]+=int(bool(steam_row.get("wikidata_appid_observation")))
+        stats["metadata_steam_observed"]+=int(current_observation(game,steam_row,reviewed) is not None)
+        effective_metadata,steam_fields=merge_steam_metadata(game,verified_metadata,steam_row,reviewed)
+        detail_game.pop("verified_metadata",None)
+        if effective_metadata:
+            detail_game["verified_metadata"]=effective_metadata
+            stats["metadata_effective"]+=1
+        if steam_fields:
+            stats["metadata_steam_enriched"]+=1
+            stats["metadata_steam_only"]+=int(not verified_metadata)
+            for field in steam_fields:
+                counts=stats["metadata_steam_fields"]
+                counts[field]=counts.get(field,0)+1
 
         media = game.get("media") if isinstance(game.get("media"), list) else []
         details = game.get("details") if isinstance(game.get("details"), dict) else {}
@@ -342,18 +367,19 @@ def main():
             "has_description": bool(description),
             "media_count": media_count,
             "has_gif": has_gif,
-            "metadata_ready": bool(verified_metadata),
-            "canonical_title": verified_metadata.get("canonical_title") if verified_metadata else None,
+            "metadata_ready": bool(effective_metadata),
+            "metadata_field_sources": (effective_metadata or {}).get("field_sources",{}),
+            "canonical_title": effective_metadata.get("canonical_title") if effective_metadata else None,
             **release,
-            "metadata_genres": verified_metadata.get("genres", []) if verified_metadata else [],
-            "metadata_developer": verified_metadata.get("developer") if verified_metadata else None,
-            "metadata_publisher": verified_metadata.get("publisher") if verified_metadata else None,
-            "metadata_platforms": verified_metadata.get("platforms", []) if verified_metadata else [],
-            "metadata_evidence_urls": verified_metadata.get("evidence_urls", [])[:2] if verified_metadata else [],
+            "metadata_genres": effective_metadata.get("genres", []) if effective_metadata else [],
+            "metadata_developer": effective_metadata.get("developer") if effective_metadata else None,
+            "metadata_publisher": effective_metadata.get("publisher") if effective_metadata else None,
+            "metadata_platforms": effective_metadata.get("platforms", []) if effective_metadata else [],
+            "metadata_evidence_urls": effective_metadata.get("evidence_urls", [])[:2] if effective_metadata else [],
             "detail_updated_at": newest_iso(
                 game.get("details_checked_at"),
                 game.get("media_checked_at"),
-                verified_metadata.get("checked_at") if verified_metadata else None,
+                effective_metadata.get("checked_at") if effective_metadata else None,
             ),
         })
         ordinal = len(catalog_games)
@@ -416,6 +442,7 @@ def main():
             "galleries": round(stats["with_gallery"] * 100 / total, 1),
             "gifs": round(stats["with_gif"] * 100 / total, 1),
             "metadata": round(stats["metadata_verified"] * 100 / total, 1),
+            "metadata_effective":round(stats["metadata_effective"]*100/total,1),
         },
         "expected_versions": {
             "details": EXPECTED_DETAILS_VERSION,

@@ -254,9 +254,12 @@ def store_game_title(game, metadata=None):
     return next((name for name in candidates if 3 <= len(name) <= 110), "")
 
 
+from steam_metadata import parse_store_fields, eligible as metadata_eligible, observation, current_observation
+
+
 def store_details(appid, pause=1.5):
     response = get_json(STEAM_STORE, {
-        "appids": int(appid), "cc": "us", "l": "en", "filters": "basic,release_date"
+        "appids": int(appid), "cc": "us", "l": "en", "filters": "basic,release_date,genres,developers,publishers,platforms"
     }, pause=pause)
     item = response.get(str(appid), {})
     if item.get("success") is not True or not isinstance(item.get("data"), dict):
@@ -266,7 +269,7 @@ def store_details(appid, pause=1.5):
     kind = str(data.get("type") or "").lower()
     if not name or not kind:
         raise ValueError("Steam Store app details missing name/type")
-    return {"name": name, "type": kind, "release_date": steam_date(data.get("release_date"))}
+    return {"name": name, "type": kind, "release_date": steam_date(data.get("release_date")), "metadata_fields":parse_store_fields(data)}
 
 
 def store_verified(game, metadata, details):
@@ -344,7 +347,7 @@ def invalidate_match(record, reason):
     record["invalid_steam_appid"] = record.pop("steam_appid", None)
     for key in ("positive", "negative", "positive_percent", "total_reviews",
                 "review_checked_at", "store_verified_at", "steam_store_name",
-                "steam_release_date", "steam_release_appid", "steam_release_checked_at", "steam_release_retry_at"):
+                "steam_release_date", "steam_release_appid", "steam_release_checked_at", "steam_release_retry_at", "steam_metadata", "steam_metadata_retry_at"):
         record.pop(key, None)
     record["status"] = "mismatch"
     record["identity_issue"] = reason
@@ -405,6 +408,9 @@ def load_state():
 def eligible_to_resolve(row, qid, now):
     if row is None:
         return True
+    observation=row.get("wikidata_appid_observation")
+    if isinstance(observation,dict) and observation.get("qid")==qid and observation.get("verified_appid")==row.get("steam_appid"):
+        return days_since(observation.get("checked_at"),now)>=60
     if row.get("wikidata_id") != qid:
         return True
     return row.get("status") == "no_match" and days_since(row.get("lookup_checked_at"), now) >= 60
@@ -483,6 +489,14 @@ def update(args):
         for game_id, qid in batch:
             appid = steam_id_from_entity(entities.get(qid, {}))
             old = records.get(game_id, {})
+            # A new Wikidata candidate cannot replace a verified Store identity
+            # without independent review; keep the disagreement as evidence.
+            if old.get("store_verified_at") and old.get("steam_appid") and appid!=old["steam_appid"]:
+                old["wikidata_appid_observation"]={"qid":qid,"candidate_appid":appid,
+                    "verified_appid":old["steam_appid"],"checked_at":iso(now)}
+                changes+=1
+                continue
+            old.pop("wikidata_appid_observation",None)
             if appid:
                 records[game_id] = {
                     **(old if old.get("steam_appid") == appid else {}),
@@ -559,6 +573,7 @@ def update(args):
         row["store_verified_at"] = iso(now)
         row["steam_store_name"] = details["name"]
         record_store_date(row, details, now)
+        observation(game,row,details,iso(now),reviewed_match)
         row.pop("identity_issue", None)
         changes += 1
         return True
@@ -627,6 +642,7 @@ def update(args):
                         "status": "pending",
                     })
                     record_store_date(row, details, now)
+                    observation(game,row,details,iso(now))
                     row.pop("identity_issue", None)
                 else:
                     LOGGER.warning("Rejected fallback %s for %s (%s)",
@@ -677,6 +693,45 @@ def update(args):
             records[str(game["id"])]["steam_release_retry_at"]=iso(now)
             changes+=1
             continue
+
+    # Use unused date-backfill slots for structured observations. This path
+    # cannot invalidate old ratings or dates when a Store name changed.
+    metadata_attempts=0
+    metadata_queue=[]
+    for game in games:
+        gid=str(game["id"]);row=records.get(gid,{})
+        reviewed=confirmed(game,row,evidence)
+        if not metadata_eligible(game,row,reviewed):continue
+        if days_since(row.get("steam_metadata_retry_at"),now)<7:continue
+        existing=current_observation(game,row,reviewed)
+        if existing and days_since(existing["checked_at"],now)<90:continue
+        metadata_queue.append((game,existing))
+    metadata_queue.sort(key=lambda pair: (pair[1] is not None,
+        bool(metadata.get(str(pair[0]["id"]))),
+        str((pair[1] or {}).get("checked_at") or "")))
+    for game,existing in ([] if date_paused else metadata_queue[:max(0,STORE_DATE_BACKFILL_LIMIT-date_attempts)]):
+        if store_calls>=store_budget:break
+        gid=str(game["id"]);row=records[gid];appid=row["steam_appid"]
+        try:
+            metadata_attempts+=1
+            if appid not in store_cache:
+                store_calls+=1
+                store_cache[appid]=store_details(appid)
+            details=store_cache[appid]
+            reviewed=confirmed(game,row,evidence)
+            if (reviewed or store_verified(game,metadata.get(gid),details)) and observation(game,row,details,iso(now),reviewed):
+                changes+=1
+            else:
+                row["steam_metadata_retry_at"]=iso(now)
+                changes+=1
+        except (Cooldown,URLError,TimeoutError) as error:
+            LOGGER.warning("Steam metadata backfill paused: %s",error)
+            date_paused=True
+            break
+        except (HTTPError,ValueError) as error:
+            row["steam_metadata_retry_at"]=iso(now)
+            changes+=1
+            LOGGER.warning("Steam metadata unavailable for %s: %s",gid,error)
 
     # Prefer new/unrated games. Recheck existing scores at most every 28 days.
     review_queue = [game for game in games
@@ -755,6 +810,9 @@ def update(args):
         "store_checks_this_run": store_calls,
         "store_searches_this_run": store_search_calls,
         "store_date_backfill_attempts": date_attempts,
+        "store_metadata_backfill_attempts": metadata_attempts,
+        "store_metadata_observations":sum(bool(row.get("steam_metadata")) for row in records.values()),
+        "wikidata_appid_disagreements":sum(bool(row.get("wikidata_appid_observation")) for row in records.values()),
         "store_release_dates": sum(bool(row.get("steam_release_date")) for row in records.values()),
     }
     LOGGER.info("Steam: %s", stats)

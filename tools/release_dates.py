@@ -30,6 +30,34 @@ def steam_date(payload):
     value=normalize_date(f"{year}-{mo:02d}-{int(day):02d}")
     return value if value and value<=datetime.now(timezone.utc).date().isoformat() else None
 
+def classify_release_difference(wikidata, steam):
+    """Describe an observed difference, not its presumed cause.
+
+    The caller must supply a verified Steam observation. Partial dates are
+    never converted into invented days.
+    """
+    wiki = normalize_date(wikidata)
+    store = normalize_date(steam)
+    if not wiki or not store or len(store) != 10 or store.startswith(wiki):
+        return None
+    if len(wiki) != 10:
+        return {"bucket": "partial", "days": None, "direction": None}
+    days = (date.fromisoformat(store) - date.fromisoformat(wiki)).days
+    absolute = abs(days)
+    if absolute == 1:
+        bucket = "one_day"
+    elif absolute <= 7:
+        bucket = "two_to_seven_days"
+    elif absolute <= 30:
+        bucket = "eight_to_thirty_days"
+    elif absolute <= 365:
+        bucket = "thirty_one_to_365_days"
+    else:
+        bucket = "over_365_days"
+    return {"bucket": bucket, "days": days,
+            "direction": "steam_later" if days > 0 else "steam_earlier"}
+
+
 def release_choice(metadata,row):
     wiki=normalize_date((metadata or {}).get("release_date"))
     steam=None

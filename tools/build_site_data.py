@@ -7,7 +7,7 @@ import shutil
 import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
-from release_dates import release_choice, load_release_seed, apply_release_seed
+from release_dates import classify_release_difference, release_choice, load_release_seed, apply_release_seed
 
 DEFAULT_SOURCE = Path("site/data/games.json")
 DEFAULT_SITE_ROOT = Path("site")
@@ -266,6 +266,8 @@ def main():
         "release_dates_known": 0,
         "release_dates_steam": 0,
         "release_dates_conflicting": 0,
+        "release_date_conflict_buckets": {},
+        "release_date_conflict_directions": {},
         "translation_games": 0,
         "translation_fields": 0,
     }
@@ -284,6 +286,15 @@ def main():
         detail_game = dict(game)
         release=release_choice(verified_metadata,steam_rows.get(game_id))
         detail_game.update(release)
+        difference = classify_release_difference(release["wikidata_release_date"],
+                                                 release["steam_release_date"])
+        if difference:
+            detail_game["release_date_difference"] = difference
+            for key, value in (("release_date_conflict_buckets", difference["bucket"]),
+                               ("release_date_conflict_directions", difference["direction"])):
+                if value is not None:
+                    counts = stats[key]
+                    counts[value] = counts.get(value, 0) + 1
         steam_row=steam_rows.get(game_id,{})
         appid=steam_row.get("steam_appid")
         detail_game.pop("verified_steam_appid",None)

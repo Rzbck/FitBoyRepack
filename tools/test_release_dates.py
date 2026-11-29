@@ -1,5 +1,5 @@
 import unittest
-from release_dates import normalize_date,steam_date,release_choice,apply_release_seed
+from release_dates import classify_release_difference,normalize_date,steam_date,release_choice,apply_release_seed
 
 class ReleaseDates(unittest.TestCase):
     def test_precision(self):
@@ -20,6 +20,19 @@ class ReleaseDates(unittest.TestCase):
         self.assertEqual(rows["a"]["total_reviews"],42)
         self.assertEqual(apply_release_seed(rows,{"a":entry}),0)
         self.assertTrue(all("steam_release_date" not in rows[k] for k in ("b","c","d","e")))
+    def test_difference_classification(self):
+        from datetime import date,timedelta
+        base=date(2020,1,1)
+        for gap,bucket in [(1,"one_day"),(2,"two_to_seven_days"),(7,"two_to_seven_days"),
+                           (8,"eight_to_thirty_days"),(30,"eight_to_thirty_days"),
+                           (31,"thirty_one_to_365_days"),(365,"thirty_one_to_365_days"),(366,"over_365_days")]:
+            for sign in (1,-1):
+                days=gap*sign
+                result=classify_release_difference(base.isoformat(),(base+timedelta(days=days)).isoformat())
+                self.assertEqual(result,{"bucket":bucket,"days":days,"direction":"steam_later" if sign==1 else "steam_earlier"})
+        self.assertEqual(classify_release_difference("2019","2020-01-01"),{"bucket":"partial","days":None,"direction":None})
+        for a,b in [(None,"2020-01-01"),("2020","2020-01-01"),("2020-01","2020-01-01"),("2020-01-01","2020-01-01"),("2020-02-30","2020-01-01")]:
+            self.assertIsNone(classify_release_difference(a,b))
     def test_choice(self):
         row={"status":"rated","steam_appid":281990,"steam_release_appid":281990,"store_verified_at":"verified","steam_release_date":"2016-05-09"}
         for wiki,expected,source,conflict in [(None,"2016-05-09","steam",False),("1995-00-00","2016-05-09","steam",True),("2016-05-00","2016-05-09","steam",False),("2015-01-02","2015-01-02","wikidata",True),("2016-05-09","2016-05-09","wikidata",False)]:

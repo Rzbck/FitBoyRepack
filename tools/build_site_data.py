@@ -9,6 +9,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from release_dates import classify_release_difference, release_choice, load_release_seed, apply_release_seed
 
+from reviewed_editions import load_evidence, confirmed, exclude_metadata
+
 DEFAULT_SOURCE = Path("site/data/games.json")
 DEFAULT_SITE_ROOT = Path("site")
 CATALOG_FILENAME = "catalog.json"
@@ -237,6 +239,7 @@ def main():
     steam_generated_at=steam_payload.get("generated_at")
     seed,seed_generated_at=load_release_seed(args.source.with_name("steam-release-seed.json"))
     apply_release_seed(steam_rows,seed)
+    edition_evidence=load_evidence(args.source.with_name("edition-evidence.json"))
     translation_sample = None
 
     data_dir = args.site_root / "data"
@@ -263,6 +266,7 @@ def main():
         "media_items": 0,
         "enrichment_pending": 0,
         "metadata_verified": 0,
+        "metadata_excluded_edition":0,
         "release_dates_known": 0,
         "release_dates_steam": 0,
         "release_dates_conflicting": 0,
@@ -283,6 +287,10 @@ def main():
         filenames.add(filename)
 
         verified_metadata = public_metadata.get(game_id)
+        if confirmed(game,steam_rows.get(game_id,{}),edition_evidence) and exclude_metadata(game,verified_metadata,edition_evidence):
+            used_metadata_ids.add(game_id)
+            verified_metadata=None
+            stats["metadata_excluded_edition"]+=1
         detail_game = dict(game)
         release=release_choice(verified_metadata,steam_rows.get(game_id))
         detail_game.update(release)

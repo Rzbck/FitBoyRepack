@@ -437,6 +437,9 @@ def collect_steam_reviews(appid, pause):
     }
 
 
+from reviewed_editions import load_evidence, entry_for, confirmed, exclude_metadata, import_observations
+
+
 def update(args):
     now = utc_now()
     games, metadata = load_source()
@@ -448,6 +451,12 @@ def update(args):
     seed,_=load_release_seed(OUTPUT.with_name("steam-release-seed.json"))
     changes = apply_release_seed(records,seed)
     if changes: LOGGER.info("Imported %s independently verified release dates",changes)
+    evidence=load_evidence(CATALOG.with_name("edition-evidence.json"))
+    corrected=import_observations(games,records,evidence,now)
+    changes+=corrected
+    if corrected:LOGGER.info("Imported %s reviewed edition observations",corrected)
+    metadata={str(g["id"]): metadata[str(g["id"])] for g in games
+              if str(g["id"]) in metadata and not exclude_metadata(g,metadata[str(g["id"])],evidence)}
 
     games.sort(key=lambda game: str(game.get("post_date", "")), reverse=True)
     by_id = {str(game["id"]): game for game in games}
@@ -459,7 +468,8 @@ def update(args):
 
     # Wikidata P1733 is only a *candidate*: Steam itself verifies name and type.
     candidates = [(game_id, qid) for game_id, qid in known_qids.items()
-                  if eligible_to_resolve(records.get(game_id), qid, now)][:args.resolve_limit]
+                  if not confirmed(by_id[game_id],records.get(game_id,{}),evidence)
+                  and eligible_to_resolve(records.get(game_id), qid, now)][:args.resolve_limit]
     for offset in range(0, len(candidates), 25):
         batch = candidates[offset:offset + 25]
         try:
@@ -537,7 +547,10 @@ def update(args):
             store_calls += 1
             store_cache[appid] = store_details(appid)
         details = store_cache[appid]
-        if not store_verified(game, metadata.get(str(game["id"])), details):
+        entry=entry_for(game,evidence)
+        reviewed_match=bool(entry and entry["appid"]==appid and details.get("type")=="game"
+                            and details.get("name")==entry.get("store_name"))
+        if not reviewed_match and not store_verified(game, metadata.get(str(game["id"])), details):
             LOGGER.warning("REJECTED Steam ID %s for %s: Steam says %s (%s)",
                            appid, game["id"], details["name"], details["type"])
             invalidate_match(row, "wrong_game_or_app_type")

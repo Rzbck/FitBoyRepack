@@ -16,6 +16,34 @@ def entity(appid):
 
 
 class SteamRatingBotTests(unittest.TestCase):
+    def test_reviewed_edition_import_and_idempotence(self):
+        from reviewed_editions import import_observations, confirmed, exclude_metadata
+        now=bot.utc_now()
+        stamp=bot.iso(now)
+        game={"id":"edition","title":"Game Enhanced Edition"}
+        old={"steam_appid":10,"steam_store_name":"Game","store_verified_at":stamp,
+             "status":"rated","positive":99,"total_reviews":100,"wikidata_id":"Q10"}
+        evidence={"edition":{"catalog_title":game["title"],"previous_appid":10,
+                    "previous_name":"Game","excluded_qid":"Q10","appid":20,
+                    "store_name":"Game Enhanced Edition","release_date":"2020-01-01",
+                    "observed_at":stamp,"reviews":{"status":"rated","positive":8,
+                        "negative":2,"total_reviews":10,"positive_percent":80.0,"review_checked_at":stamp}}}
+        rows={"edition":dict(old)}
+        self.assertEqual(import_observations([game],rows,evidence,now),1)
+        self.assertEqual(rows["edition"]["steam_appid"],20)
+        self.assertEqual(rows["edition"]["total_reviews"],10)
+        self.assertEqual(rows["edition"]["steam_release_appid"],20)
+        self.assertNotIn("wikidata_id",rows["edition"])
+        self.assertTrue(confirmed(game,rows["edition"],evidence))
+        self.assertTrue(exclude_metadata(game,{"wikidata_id":"Q10"},evidence))
+        self.assertFalse(exclude_metadata(game,{"wikidata_id":"Q20"},evidence))
+        self.assertEqual(import_observations([game],rows,evidence,now),0)
+        for changed_game,changed_row in [({**game,"title":"Game II"},old),(game,{**old,"steam_appid":99}),
+                                          (game,{**old,"steam_store_name":"Another Game"})]:
+            rows={"edition":dict(changed_row)}
+            self.assertEqual(import_observations([changed_game],rows,evidence,now),0)
+            self.assertEqual(rows["edition"],changed_row)
+
     def test_common_catalog_annotations(self):
         for original, expected in [
             ("11F + Windows 7 Fix","11F"),

@@ -1,9 +1,86 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-11-29T15:06:50.366867+00:00",
+  "generated_at": "2026-11-29T16:32:13.589713+00:00",
   "source_pages": 827,
   "last_full_scan_at": "2026-11-29T15:06:50.366867+00:00",
   "games": [
+    {
+      "id": "railroad-corporation-2",
+      "title": "Railroad Corporation 2 – v1.0.21101 + 2 DLCs",
+      "source_url": "https://fitgirl-repacks.site/railroad-corporation-2/",
+      "image_url": "https://i6.imageban.ru/out/2026/02/27/9278c8e609fede777bfa06c8da33ec4b.jpg",
+      "post_date": "2026-11-29T18:00:47+03:00",
+      "genres": [
+        "Management",
+        "Strategy",
+        "Top",
+        "3D",
+        "Trains"
+      ],
+      "repack_size": "1.9 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/96/3e/963e7975-126d-4ffa-89de-0a3225be9d33.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/96/3e/963e7975-126d-4ffa-89de-0a3225be9d33.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/1f/cf/1fcf9164-70ed-4b05-9a66-c1c6a6f45598.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/1f/cf/1fcf9164-70ed-4b05-9a66-c1c6a6f45598.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/5c/ff/5cffa01c-f356-4697-9294-8bc99628f445.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/5c/ff/5cffa01c-f356-4697-9294-8bc99628f445.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ce/ce/cece93ba-3941-47de-bf18-155cf51ad497.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ce/ce/cece93ba-3941-47de-bf18-155cf51ad497.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/c3/e7/c3e7acea-f238-469e-9c32-76574c291c18.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c3/e7/c3e7acea-f238-469e-9c32-76574c291c18.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/c7/e8/c7e82a7d-60fc-4ae8-b02e-6447d70ab65a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c7/e8/c7e82a7d-60fc-4ae8-b02e-6447d70ab65a.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
+      "details": {
+        "description": "In the city’s bustling heart, amid the clatter of trains and the bustle of commuters, your journey begins. As you step into your newly established office, a map spreads out before you, and with dreams of the corporation in mind, you’re ready to lay the foundations of your railroad legacy. The city streets may be crowded, but your path is clear – forge ahead, build your network, and rise to greatness.\nRailroad Corporation 2 is a train tycoon game set at the turn of the 20th century, where you take on the mantle of a railroad magnate to start your new railroad corporation. Seize the opportunity of railroad electrification to lead the charge in the new era of trains. Strategize as you lay tracks, balance finances, deploy locomotives to ferry goods across vast landscapes, and outpace the competition.\nON THE RIGHT TRACK\n– Onwards and upwards! Connect the region by rail to promote trade and supply your organization. Upgrade your tracks over time, unlock diesel and electric locomotives, and increase speed and efficiency to deliver more goods across the country. Control semaphores to control the flow of traffic, and keep junctions clear and trains running smoothly. Construct bridges, tunnels, or level crossings to manage a vast network of tracks and locomotives.\nSETTLE AND EXPAND\n– Establish cities, and cultivate their growth over time. Research and build industry production facilities, hospitals and banks, among other structures, to reveal unique benefits that will help your corporation thrive. Construct power plants to supply electricity to cities and railroads. Upgrade these structures to push your corporation to its full potential. Resources becoming scarce? Unlock additional resources through geological exploration, and discover groundbreaking ways to develop the landscape.\nFINANCING THE FUTURE\n– Financial acumen is as vital as laying tracks and running trains. Analyze accounting reports to assess your fiscal health and make strategic decisions. Dive into the world of loans and bonds to infuse your corporation with much-needed capital, through the Financial Department. But tread carefully – each financial choice carries its own risks and rewards. Buy low, sell high, and shape global commodity prices to your advantage. But remember, every trade has consequences, and your actions can ripple through the market. With the Lobbying Department, influence government policies and local regulations to your advantage. Whether it’s securing tax breaks or reducing construction costs, strategic lobbying can give you the edge.\nDEPARTMENTS & STAFFING\n– Build new departments within your corporation, such as research, financial, and lobbying departments, to open up new opportunities, such as researching new locomotives, establishing new settlements, and issuing bonds. Hire and manage staff within each department, leveraging their passive abilities to enhance your operations. As you expand and upgrade your departments, you can attract and recruit higher-level employees who bring even more productivity, pushing your corporation towards greater success.\nALL ABOARD\n– Grow your corporation through the campaign mode! Test your skills and compete against your friends for prominence in online multiplayer. Forge partnerships and work together in co-op mode, or focus on your solo corporation in Sandbox mode. You can even start your railroad career on your own, uniquely customized maps! The choice is yours!",
+        "game_features": [
+          "Immerse yourself in a story-driven campaign.",
+          "Go head to head or co-operate with up to 4 players in Multiplayer.",
+          "Generate maps with unique biomes, terrain types, map sizes & raw materials in single- and multiplayer mode.",
+          "Purchase new, state-of-the-art locomotives (including electric & Diesel engines).",
+          "Optimize your networks using rail mechanics (crossings, slopes, tunnels, electric lines and upgradeable bridges).",
+          "Build public buildings (banks, stores, churches, more!) to influence cities in your favor.",
+          "Operate unique office staff specialties and departments (science, geology, lobbying, finance).",
+          "Manage your networks using semaphores and route checkpoints.",
+          "Analyze various types of reports to streamline your business (balance sheet, multiplayer reports, and more!)."
+        ],
+        "repack_features": [
+          "Based on Railroad.Corporation.2-RUNE ISO release: rune-railroad.corporation.2.iso (3,159,457,792 bytes)",
+          "Game version: v1.0.19116; Subzero Supporter Pack DLC is included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 2.9 to 1.9 GB)",
+          "Installation takes 1-2 minutes",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 6.6 GB",
+          "Language can be changed in game settings",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
+    },
     {
       "id": "appulse",
       "title": "Appulse – v1.00.01",
@@ -90012,83 +90089,6 @@
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: 10.1 GB",
           "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
-    },
-    {
-      "id": "railroad-corporation-2",
-      "title": "Railroad Corporation 2 – v1.0.19116 + DLC",
-      "source_url": "https://fitgirl-repacks.site/railroad-corporation-2/",
-      "image_url": "https://i6.imageban.ru/out/2026/02/27/9278c8e609fede777bfa06c8da33ec4b.jpg",
-      "post_date": "2026-02-27T03:29:47+03:00",
-      "genres": [
-        "Management",
-        "Strategy",
-        "Top",
-        "3D",
-        "Trains"
-      ],
-      "repack_size": "1.9 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/96/3e/963e7975-126d-4ffa-89de-0a3225be9d33.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/96/3e/963e7975-126d-4ffa-89de-0a3225be9d33.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/1f/cf/1fcf9164-70ed-4b05-9a66-c1c6a6f45598.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/1f/cf/1fcf9164-70ed-4b05-9a66-c1c6a6f45598.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/5c/ff/5cffa01c-f356-4697-9294-8bc99628f445.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/5c/ff/5cffa01c-f356-4697-9294-8bc99628f445.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/ce/ce/cece93ba-3941-47de-bf18-155cf51ad497.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/ce/ce/cece93ba-3941-47de-bf18-155cf51ad497.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/c3/e7/c3e7acea-f238-469e-9c32-76574c291c18.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/c3/e7/c3e7acea-f238-469e-9c32-76574c291c18.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/c7/e8/c7e82a7d-60fc-4ae8-b02e-6447d70ab65a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/c7/e8/c7e82a7d-60fc-4ae8-b02e-6447d70ab65a.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
-      "details": {
-        "description": "In the city’s bustling heart, amid the clatter of trains and the bustle of commuters, your journey begins. As you step into your newly established office, a map spreads out before you, and with dreams of the corporation in mind, you’re ready to lay the foundations of your railroad legacy. The city streets may be crowded, but your path is clear – forge ahead, build your network, and rise to greatness.\nRailroad Corporation 2 is a train tycoon game set at the turn of the 20th century, where you take on the mantle of a railroad magnate to start your new railroad corporation. Seize the opportunity of railroad electrification to lead the charge in the new era of trains. Strategize as you lay tracks, balance finances, deploy locomotives to ferry goods across vast landscapes, and outpace the competition.\nON THE RIGHT TRACK\n– Onwards and upwards! Connect the region by rail to promote trade and supply your organization. Upgrade your tracks over time, unlock diesel and electric locomotives, and increase speed and efficiency to deliver more goods across the country. Control semaphores to control the flow of traffic, and keep junctions clear and trains running smoothly. Construct bridges, tunnels, or level crossings to manage a vast network of tracks and locomotives.\nSETTLE AND EXPAND\n– Establish cities, and cultivate their growth over time. Research and build industry production facilities, hospitals and banks, among other structures, to reveal unique benefits that will help your corporation thrive. Construct power plants to supply electricity to cities and railroads. Upgrade these structures to push your corporation to its full potential. Resources becoming scarce? Unlock additional resources through geological exploration, and discover groundbreaking ways to develop the landscape.\nFINANCING THE FUTURE\n– Financial acumen is as vital as laying tracks and running trains. Analyze accounting reports to assess your fiscal health and make strategic decisions. Dive into the world of loans and bonds to infuse your corporation with much-needed capital, through the Financial Department. But tread carefully – each financial choice carries its own risks and rewards. Buy low, sell high, and shape global commodity prices to your advantage. But remember, every trade has consequences, and your actions can ripple through the market. With the Lobbying Department, influence government policies and local regulations to your advantage. Whether it’s securing tax breaks or reducing construction costs, strategic lobbying can give you the edge.\nDEPARTMENTS & STAFFING\n– Build new departments within your corporation, such as research, financial, and lobbying departments, to open up new opportunities, such as researching new locomotives, establishing new settlements, and issuing bonds. Hire and manage staff within each department, leveraging their passive abilities to enhance your operations. As you expand and upgrade your departments, you can attract and recruit higher-level employees who bring even more productivity, pushing your corporation towards greater success.\nALL ABOARD\n– Grow your corporation through the campaign mode! Test your skills and compete against your friends for prominence in online multiplayer. Forge partnerships and work together in co-op mode, or focus on your solo corporation in Sandbox mode. You can even start your railroad career on your own, uniquely customized maps! The choice is yours!",
-        "game_features": [
-          "Immerse yourself in a story-driven campaign.",
-          "Go head to head or co-operate with up to 4 players in Multiplayer.",
-          "Generate maps with unique biomes, terrain types, map sizes & raw materials in single- and multiplayer mode.",
-          "Purchase new, state-of-the-art locomotives (including electric & Diesel engines).",
-          "Optimize your networks using rail mechanics (crossings, slopes, tunnels, electric lines and upgradeable bridges).",
-          "Build public buildings (banks, stores, churches, more!) to influence cities in your favor.",
-          "Operate unique office staff specialties and departments (science, geology, lobbying, finance).",
-          "Manage your networks using semaphores and route checkpoints.",
-          "Analyze various types of reports to streamline your business (balance sheet, multiplayer reports, and more!)."
-        ],
-        "repack_features": [
-          "Based on Railroad.Corporation.2-RUNE ISO release: rune-railroad.corporation.2.iso (3,159,457,792 bytes)",
-          "Game version: v1.0.19116; Subzero Supporter Pack DLC is included and activated",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Significantly smaller archive size (compressed from 2.9 to 1.9 GB)",
-          "Installation takes 1-2 minutes",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 6.6 GB",
-          "Language can be changed in game settings",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },

@@ -9,6 +9,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from release_dates import classify_release_difference, release_choice, load_release_seed, apply_release_seed
 
+from steam_lookup_state import wikidata_observation_kind
 from steam_metadata import merge as merge_steam_metadata, current_observation, eligible as steam_metadata_eligible
 from reviewed_editions import load_evidence, confirmed, exclude_metadata
 
@@ -271,6 +272,9 @@ def main():
         "metadata_steam_eligible":0,
         "metadata_steam_deferred_identity":0,
         "metadata_wikidata_appid_disagreements":0,
+        "metadata_wikidata_appid_missing":0,
+        "metadata_wikidata_appid_multiple":0,
+        "metadata_wikidata_appid_unclassified":0,
         "metadata_steam_enriched":0,
         "metadata_steam_only":0,
         "metadata_effective":0,
@@ -328,7 +332,9 @@ def main():
         eligible=steam_metadata_eligible(game,steam_row,reviewed)
         stats["metadata_steam_eligible"]+=int(eligible)
         stats["metadata_steam_deferred_identity"]+=int(bool(steam_row.get("store_verified_at")) and not eligible)
-        stats["metadata_wikidata_appid_disagreements"]+=int(bool(steam_row.get("wikidata_appid_observation")))
+        kind=wikidata_observation_kind(steam_row)
+        if kind:
+            stats["metadata_wikidata_appid_"+("disagreements" if kind=="conflict" else kind)]+=1
         stats["metadata_steam_observed"]+=int(current_observation(game,steam_row,reviewed) is not None)
         effective_metadata,steam_fields=merge_steam_metadata(game,verified_metadata,steam_row,reviewed)
         detail_game.pop("verified_metadata",None)

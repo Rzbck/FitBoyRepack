@@ -134,6 +134,96 @@ class SteamRatingBotTests(unittest.TestCase):
             self.assertEqual({k:row[k] for k in old},old)
             self.assertEqual(row["wikidata_appid_observation"]["candidate_appid"],222)
 
+    def test_fair_backfill_with_full_date_queue(self):
+        with tempfile.TemporaryDirectory() as root:
+            folder=Path(root)
+            source,meta,cache=[folder/n for n in ("games.json","meta.json","cache.json")]
+            stamp=bot.iso(bot.utc_now())
+            games=[];rows={};wiki={}
+            for i in range(40):
+                k=f"g{i}";name=f"Game {i}";appid=1000+i
+                games.append({"id":k,"title":name})
+                rows[k]={"status":"rated","steam_appid":appid,"steam_store_name":name,"store_verified_at":stamp,
+                    "review_checked_at":stamp,"positive":90,"negative":10,"total_reviews":100,"positive_percent":90}
+                if i<30:wiki[k]={"release_date":"2020-01-01"}
+                else:rows[k].update({"steam_release_date":"2020-01-01","steam_release_appid":appid,"steam_release_checked_at":stamp})
+            source.write_text(json.dumps({"games":games}),encoding="utf-8")
+            meta.write_text(json.dumps({"metadata_version":1,"games":wiki}),encoding="utf-8")
+            cache.write_text(json.dumps({"rating_version":1,"games":rows}),encoding="utf-8")
+            args=Namespace(resolve_limit=0,reviews_limit=0,fallback_limit=0,store_fallback_limit=0,store_details_limit=25,pause=0,dry_run=False)
+            def details(app):
+                return {"type":"game","name":f"Game {app-1000}","release_date":"2020-01-01",
+                        "metadata_fields":{"developer":"Studio","genres":["Action"]}}
+            with patch.object(bot,"CATALOG",source),patch.object(bot,"METADATA",meta),patch.object(bot,"OUTPUT",cache),patch.object(bot,"store_details",side_effect=details) as store:
+                stats=bot.update(args)
+                self.assertEqual(stats["store_date_backfill_attempts"],15)
+                self.assertEqual(stats["store_metadata_backfill_attempts"],10)
+                self.assertEqual(stats["store_checks_this_run"],25)
+                self.assertEqual(store.call_count,25)
+            out=json.loads(cache.read_text(encoding="utf-8"))["games"]
+            for i in range(30,40):
+                self.assertEqual(out[f"g{i}"]["steam_metadata"]["fields"]["developer"],"Studio")
+            for k in rows:self.assertEqual(out[k]["positive_percent"],90)
+
+    def test_store_unavailable_cooldown_shared_and_preserves_scores(self):
+        with tempfile.TemporaryDirectory() as root:
+            folder=Path(root)
+            source,meta,cache=[folder/n for n in ("games.json","meta.json","cache.json")]
+            now=bot.utc_now()
+            stamp=bot.iso(now-timedelta(days=30))
+            source.write_text(json.dumps({"games":[{"id":"a","title":"Game"},{"id":"b","title":"Game Deluxe"}]}),encoding="utf-8")
+            meta.write_text(json.dumps({"metadata_version":1,"games":{}}),encoding="utf-8")
+            old={"status":"rated","steam_appid":111,"review_checked_at":stamp,"total_reviews":100,"positive_percent":90}
+            cache.write_text(json.dumps({"rating_version":1,"games":{"a":old,"b":old}}),encoding="utf-8")
+            args=Namespace(resolve_limit=0,reviews_limit=10,fallback_limit=0,store_fallback_limit=0,store_details_limit=25,pause=0,dry_run=False)
+            with patch.object(bot,"CATALOG",source),patch.object(bot,"METADATA",meta),patch.object(bot,"OUTPUT",cache),patch.object(bot,"utc_now",return_value=now) as clock,patch.object(bot,"store_details",side_effect=bot.StoreUnavailable("not public")) as store:
+                self.assertEqual(bot.update(args)["store_unavailable_deferred"],2)
+                store.assert_called_once_with(111)
+                self.assertEqual(bot.update(args)["store_checks_this_run"],0)
+                clock.return_value=now+timedelta(days=7)
+                self.assertEqual(bot.update(args)["store_checks_this_run"],1)
+                self.assertEqual(store.call_count,2)
+            out=json.loads(cache.read_text(encoding="utf-8"))["games"]
+            for row in out.values():
+                self.assertEqual({k:row[k] for k in old},old)
+                self.assertEqual(row["store_unavailable"]["appid"],111)
+            from steam_lookup_state import store_retry_due
+            self.assertTrue(store_retry_due({**out["a"],"steam_appid":222},now))
+
+    def test_store_explicit_unavailable_is_distinct_from_malformed(self):
+        with patch.object(bot,"get_json",return_value={"111":{"success":False}}):
+            with self.assertRaises(bot.StoreUnavailable):bot.store_details(111,pause=0)
+        with patch.object(bot,"get_json",return_value={}):
+            with self.assertRaises(ValueError) as caught:bot.store_details(111,pause=0)
+            self.assertNotIsInstance(caught.exception,bot.StoreUnavailable)
+
+    def test_wikidata_missing_multiple_and_conflict(self):
+        from steam_lookup_state import wikidata_observation_kind
+        with tempfile.TemporaryDirectory() as root:
+            folder=Path(root);source,meta,cache=[folder/n for n in ("games.json","meta.json","cache.json")]
+            stamp=bot.iso(bot.utc_now())
+            games=[{"id":k,"title":k} for k in ("missing","multiple","conflict","agree")]
+            wiki={g["id"]:{"evidence_urls":[f"https://www.wikidata.org/wiki/Q{i+1}"]} for i,g in enumerate(games)}
+            rows={g["id"]:{"status":"rated","steam_appid":111,"steam_store_name":g["title"],"store_verified_at":stamp,"review_checked_at":stamp,"total_reviews":10} for g in games}
+            source.write_text(json.dumps({"games":games}),encoding="utf-8")
+            meta.write_text(json.dumps({"metadata_version":1,"games":wiki}),encoding="utf-8")
+            cache.write_text(json.dumps({"rating_version":1,"games":rows}),encoding="utf-8")
+            multi={"claims":{"P1733":entity(111)["claims"]["P1733"]+entity(222)["claims"]["P1733"]}}
+            args=Namespace(resolve_limit=10,reviews_limit=0,fallback_limit=0,store_fallback_limit=0,store_details_limit=0,pause=0,dry_run=False)
+            with patch.object(bot,"CATALOG",source),patch.object(bot,"METADATA",meta),patch.object(bot,"OUTPUT",cache),patch.object(bot,"wikidata_entities",return_value={"Q2":multi,"Q3":entity(222),"Q4":entity(111)}) as lookup:
+                stats=bot.update(args);bot.update(args)
+                lookup.assert_called_once()
+            out=json.loads(cache.read_text(encoding="utf-8"))["games"]
+            self.assertEqual(stats["wikidata_appid_disagreements"],1)
+            self.assertEqual(stats["wikidata_appid_missing"],1)
+            self.assertEqual(stats["wikidata_appid_multiple"],1)
+            self.assertEqual(stats["wikidata_appid_unclassified"],0)
+            for k in ("missing","multiple","conflict"):
+                self.assertEqual(wikidata_observation_kind(out[k]),k)
+                self.assertEqual(out[k]["steam_appid"],111)
+            self.assertEqual(out["multiple"]["wikidata_appid_observation"]["candidate_appids"],[111,222])
+            self.assertIsNone(wikidata_observation_kind(out["agree"]))
+
     def test_common_catalog_annotations(self):
         for original, expected in [
             ("11F + Windows 7 Fix","11F"),

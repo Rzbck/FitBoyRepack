@@ -88,3 +88,19 @@ or platform-specific release semantics. Fiches display the two source
 dates when they differ. Sorting and the selected release date are unchanged.
 Reviewed identity evidence remains bound to the source title and verified
 Store identity, including the Metro Exodus shared commercial listing.
+
+
+### Fair Steam backfill and lookup cooldown
+The shared 25-entry backfill budget reserves up to ten entries for structured
+metadata, with fifteen available for dates when both queues are full.
+Unused slots are reassigned; existing Store request caps still apply.
+New observations for games without verified Wikidata metadata come first.
+Explicit Store unavailability (negative app response or HTTP 400/404/410)
+is shared by AppID across catalog rows and retried after seven days.
+Transient provider/network errors retain existing behavior and are not
+classified as permanent absence. Existing reviews and dates are not
+discarded on unavailability. A changed AppID does not inherit the cooldown.
+Wikidata AppID observations separately count missing claims, multiple claims
+and a contradictory single claim. Legacy null observations are rechecked
+rather than presumed absent. These diagnostics never replace a verified
+Steam identity without further independent evidence.

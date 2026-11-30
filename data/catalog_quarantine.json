@@ -1724,6 +1724,16 @@
       "action": "excluded-new"
     },
     {
+      "id": "mutant-football-league-2-repack-updated",
+      "title": "Mutant Football League 2 Repack Updated",
+      "source_url": "https://fitgirl-repacks.site/mutant-football-league-2-repack-updated/",
+      "classification": "non_game",
+      "reason": "repack-update-post",
+      "score": 0,
+      "signals": [],
+      "action": "excluded-new"
+    },
+    {
       "id": "my-new-record",
       "title": "My New Record!",
       "source_url": "https://fitgirl-repacks.site/my-new-record/",

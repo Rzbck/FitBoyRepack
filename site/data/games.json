@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-11-30T23:40:57.329146+00:00",
+  "generated_at": "2026-11-30T23:41:49.149633+00:00",
   "source_pages": 827,
   "last_full_scan_at": "2026-11-30T15:13:55.992354+00:00",
   "games": [
@@ -20,7 +20,60 @@
         "Top-down",
         "3D"
       ],
-      "repack_size": "1 GB"
+      "repack_size": "1 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/a2/ad/a2ad2c82-bc42-4f99-a60d-d0130b5ea3df.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a2/ad/a2ad2c82-bc42-4f99-a60d-d0130b5ea3df.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/9a/48/9a48206a-621a-41bf-a873-d74dc310f7c2.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/9a/48/9a48206a-621a-41bf-a873-d74dc310f7c2.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/cf/7a/cf7a23ca-39b1-4c21-be53-314a06eb4a30.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/cf/7a/cf7a23ca-39b1-4c21-be53-314a06eb4a30.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/63/50/6350a717-bc87-4a11-8394-f8881f835661.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/63/50/6350a717-bc87-4a11-8394-f8881f835661.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/31/ff/31fff4c1-fa16-4afa-9293-585b6f2d32eb.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/31/ff/31fff4c1-fa16-4afa-9293-585b6f2d32eb.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/e4/29/e429dc60-86bc-47f0-8408-f0aeb2ff23ac.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e4/29/e429dc60-86bc-47f0-8408-f0aeb2ff23ac.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-11-30T23:41:49.147873+00:00",
+      "details": {
+        "description": "This is an open-world criminal empire simulator.\nBuild Your Criminal Empire From the Streets Up.\nSteal cars, run illegal businesses, recruit your own crime family and conquer the city in a seamless open-world criminal empire simulator. Every crime, business and territory is connected, allowing you to build your organization from a small-time hustler into the city’s most powerful kingpin.\nA True Criminal Playground\nChoose how your empire begins. Become a car thief, drug producer, nightclub owner, dealer or crime boss. Every path leads to the same goal: control the city.\nKey Features\nBuild Your Criminal Empire: Start with nothing and rise from a small-time hustler to the city’s most powerful crime boss.\nCommit Crimes Your Way: Steal cars, pickpocket civilians, rob targets, evade the police, and complete criminal jobs across the city.\nRun Illegal Businesses: Build warehouses, manage nightclubs, automate production chains, and expand your criminal network.\nRecruit Your Crime Family: Hire gangsters, assign criminal operations, eliminate rival families, and take control of every district.\nConquer the City: Fight for control of 11 unique districts, eliminate rival families, earn Prestige, and dominate the city’s criminal underworld.\nLiving Open World: NPCs, police, traffic, businesses, and rival organizations react dynamically to your actions.\nVehicle Theft & Customization: Steal, customize, upgrade, race, or dismantle vehicles for profit.\nDeep Progression System: Unlock skills, improve your abilities, expand your businesses, and discover new ways to build your empire.\nEvery System is Connected: Crimes, businesses, territories, economy, and progression work together to create one seamless criminal empire simulation.",
+        "game_features": [],
+        "repack_features": [
+          "Based on The.Boss.Gangster.Criminal.Empire-RUNE ISO release: rune-the.boss.gangster.criminal.empire.iso (1,792,573,440 bytes)",
+          "Game version: v1.0.2",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 1.7 GB to 1 GB)",
+          "Installation takes 1-2 minutes",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 8.1 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-11-30T23:41:49.147873+00:00"
     },
     {
       "id": "mutant-football-league-2",

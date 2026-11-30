@@ -1,9 +1,74 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-11-29T21:40:05.553792+00:00",
+  "generated_at": "2026-11-30T00:28:34.306352+00:00",
   "source_pages": 827,
   "last_full_scan_at": "2026-11-29T15:06:50.366867+00:00",
   "games": [
+    {
+      "id": "the-awakener-battle-tendency",
+      "title": "The Awakener: Battle Tendency – v2.0",
+      "source_url": "https://fitgirl-repacks.site/the-awakener-battle-tendency/",
+      "image_url": "https://i2.imageban.ru/out/2026/05/12/2f3886b5231417e704e288ccf12646cf.jpg",
+      "post_date": "2026-11-30T03:00:10+03:00",
+      "genres": [
+        "Action",
+        "Third-person",
+        "3D"
+      ],
+      "repack_size": "15.6 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/53/30/5330f7bb-9c20-4b86-9ed9-457127ed18e3.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/53/30/5330f7bb-9c20-4b86-9ed9-457127ed18e3.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ec/60/ec60a457-d48a-4b2e-a2d6-c00ed529751b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ec/60/ec60a457-d48a-4b2e-a2d6-c00ed529751b.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a4/28/a428a225-d909-4fee-bfd7-37ed068c9626.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a4/28/a428a225-d909-4fee-bfd7-37ed068c9626.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/30/1b/301b5fce-3a82-4968-b899-3196487ee361.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/30/1b/301b5fce-3a82-4968-b899-3196487ee361.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/77/2f/772f2b10-4904-47bc-ad74-a51141a26027.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/77/2f/772f2b10-4904-47bc-ad74-a51141a26027.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a8/1e/a81eb88b-bb37-4d52-b8b7-68254628d42a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a8/1e/a81eb88b-bb37-4d52-b8b7-68254628d42a.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
+      "details": {
+        "description": "The Awakener: Battle Tendency\nis an action RPG that blends hack-and-slash combat with a deep loot grind and affix-driven builds. From a third person perspective, you command Awakeners to confront fate’s echoes. Across ever-shifting illusory battlefields, fight alongside warriors from different eras, defy the laws of fate, grow through life and death trials, and seek a way to defeat the encroaching demon lord, the Erosion King.\nWhen “Loot” Meets “Action”\n– One years ago when we started this project, the idea was pretty simple, we wanted an action RPG that we’d actually enjoy playing ourselves. Not one of those “live service” games where you have to log in every day. No pay to win skins, no FOMO mechanics. Just something you can boot up after work, grind a few runs, find a piece of gear that feels rewarding, and close it feeling good. Like the old Diablo or Musou days. You know the feeling. That’s what Battle Tendency is. We put a lot into the combat. It’s not a stand there and spam skills kind of game. You dodge, you position, you time your burst windows. When enemies swarm you and you land a crit that fills the screen with damage numbers. Honestly, we’ve lost track of time more than once during our own playtests.\nDeep Buildcrafting: A Tribute to Classic Number Crunching Beauty\n– The Equipment System is where it gets interesting. Random affixes that combine in pretty wild ways. Chain lightning bouncing around, meteors dropping on crits, attack speed stacking until you’re basically a human gatling gun. During testing, players came up with builds we never even thought of. That was cool to see.\n20–50 Hours of Pure, Concentrated Fun\n– Roughly 20 to 50 hours. We didn’t want to pad it with repetitive side quests or pointless backtracking. Every level is hand crafted. After you finish, there’s higher difficulty content for people who want to push their builds to the limit. That’s it. No seasons, no battle pass, no daily quests. One purchase, it’s yours. Hope you have fun with it.",
+        "game_features": [],
+        "repack_features": [
+          "Based on The.Awakener.Battle.Tendency-RUNE ISO release: rune-the.awakener.battle.tendency.iso (25,274,187,776 bytes)",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 23.5 to 14.8 GB)",
+          "Installation takes 8-25 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 24.2 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
+    },
     {
       "id": "as-long-as-she-forgot",
       "title": "As Long As She Forgot",
@@ -69289,71 +69354,6 @@
           "Installation takes 11-40 minutes (depending on your system)",
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: 35.6 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
-    },
-    {
-      "id": "the-awakener-battle-tendency",
-      "title": "The Awakener: Battle Tendency",
-      "source_url": "https://fitgirl-repacks.site/the-awakener-battle-tendency/",
-      "image_url": "https://i2.imageban.ru/out/2026/05/12/2f3886b5231417e704e288ccf12646cf.jpg",
-      "post_date": "2026-05-12T20:38:10+03:00",
-      "genres": [
-        "Action",
-        "Third-person",
-        "3D"
-      ],
-      "repack_size": "14.8 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/53/30/5330f7bb-9c20-4b86-9ed9-457127ed18e3.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/53/30/5330f7bb-9c20-4b86-9ed9-457127ed18e3.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/ec/60/ec60a457-d48a-4b2e-a2d6-c00ed529751b.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/ec/60/ec60a457-d48a-4b2e-a2d6-c00ed529751b.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/a4/28/a428a225-d909-4fee-bfd7-37ed068c9626.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/a4/28/a428a225-d909-4fee-bfd7-37ed068c9626.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/30/1b/301b5fce-3a82-4968-b899-3196487ee361.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/30/1b/301b5fce-3a82-4968-b899-3196487ee361.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/77/2f/772f2b10-4904-47bc-ad74-a51141a26027.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/77/2f/772f2b10-4904-47bc-ad74-a51141a26027.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/a8/1e/a81eb88b-bb37-4d52-b8b7-68254628d42a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/a8/1e/a81eb88b-bb37-4d52-b8b7-68254628d42a.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
-      "details": {
-        "description": "The Awakener: Battle Tendency\nis an action RPG that blends hack-and-slash combat with a deep loot grind and affix-driven builds. From a third person perspective, you command Awakeners to confront fate’s echoes. Across ever-shifting illusory battlefields, fight alongside warriors from different eras, defy the laws of fate, grow through life and death trials, and seek a way to defeat the encroaching demon lord, the Erosion King.\nWhen “Loot” Meets “Action”\n– One years ago when we started this project, the idea was pretty simple, we wanted an action RPG that we’d actually enjoy playing ourselves. Not one of those “live service” games where you have to log in every day. No pay to win skins, no FOMO mechanics. Just something you can boot up after work, grind a few runs, find a piece of gear that feels rewarding, and close it feeling good. Like the old Diablo or Musou days. You know the feeling. That’s what Battle Tendency is. We put a lot into the combat. It’s not a stand there and spam skills kind of game. You dodge, you position, you time your burst windows. When enemies swarm you and you land a crit that fills the screen with damage numbers. Honestly, we’ve lost track of time more than once during our own playtests.\nDeep Buildcrafting: A Tribute to Classic Number Crunching Beauty\n– The Equipment System is where it gets interesting. Random affixes that combine in pretty wild ways. Chain lightning bouncing around, meteors dropping on crits, attack speed stacking until you’re basically a human gatling gun. During testing, players came up with builds we never even thought of. That was cool to see.\n20–50 Hours of Pure, Concentrated Fun\n– Roughly 20 to 50 hours. We didn’t want to pad it with repetitive side quests or pointless backtracking. Every level is hand crafted. After you finish, there’s higher difficulty content for people who want to push their builds to the limit. That’s it. No seasons, no battle pass, no daily quests. One purchase, it’s yours. Hope you have fun with it.",
-        "game_features": [],
-        "repack_features": [
-          "Based on The.Awakener.Battle.Tendency-RUNE ISO release: rune-the.awakener.battle.tendency.iso (25,274,187,776 bytes)",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Significantly smaller archive size (compressed from 23.5 to 14.8 GB)",
-          "Installation takes 8-25 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 24.2 GB",
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"

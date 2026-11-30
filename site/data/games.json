@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-11-30T02:12:10.561681+00:00",
+  "generated_at": "2026-11-30T02:13:08.000424+00:00",
   "source_pages": 827,
   "last_full_scan_at": "2026-11-29T15:06:50.366867+00:00",
   "games": [
@@ -16,7 +16,60 @@
         "Top-down",
         "3D"
       ],
-      "repack_size": "1.1 GB"
+      "repack_size": "1.1 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/e5/cd/e5cd4de4-7ba4-4c5c-ad2c-d24a0c117f82.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e5/cd/e5cd4de4-7ba4-4c5c-ad2c-d24a0c117f82.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ff/de/ffde1ab6-5d2e-4e69-9816-bfd044bf7fd3.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ff/de/ffde1ab6-5d2e-4e69-9816-bfd044bf7fd3.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/93/4c/934ca689-97d9-4384-9904-adb1a3bcc7e5.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/93/4c/934ca689-97d9-4384-9904-adb1a3bcc7e5.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/24/91/2491370f-5ebe-471e-bc19-aa4cfbfab8e8.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/24/91/2491370f-5ebe-471e-bc19-aa4cfbfab8e8.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/e9/1c/e91c4297-6035-408f-8c7e-247e3d6ebfb7.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e9/1c/e91c4297-6035-408f-8c7e-247e3d6ebfb7.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/05/35/05351c4d-9760-4992-a755-57e33bca565b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/05/35/05351c4d-9760-4992-a755-57e33bca565b.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-11-30T02:13:07.999787+00:00",
+      "details": {
+        "description": "In the near and depressing future, when the world is on the verge of destruction, ONLY THEY can revive production!\nYes, yes, ONLY MEOWORKERS!\nBuild magnificent factories to meet the needs of laazy hoomans!\nAnd don’t forget — when your meoworkers only have paws, hammies are tough to handle.\nAutomate production lines and manage limited space to achieve perfection. Connect machines with conveyor lines and minimize hand (well, paw) labour!\nOh, also keep an eye on your fluffy conveyor belt riders and pull them away before they stick their curious noses into machines!\nBuild a full production cycle to maximize product variety for your customers!\nAnd make sure your fluffy employees don’t gobble up everything along the way!\nGather a team of professionals! Look after their mood, cleanliness, and find the right place for each of them!\nOtherwise, these cats will blow up, puke on, or burn down everything you’ve built, or at the very least turn your nice and tidy factory into a branch of cat hell.\nAnd break the record for the number of days without accidents!\nIt will be EXTREMELY DIFFICULT.\nAll this awaits you at the MEOWFACTORY!",
+        "game_features": [],
+        "repack_features": [
+          "Based on MeowFactory-TENOKE ISO release: tenoke-meowfactory.iso (3,872,735,232 bytes)",
+          "Bonus OST is included by default",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 3.6 GB to 1.1 GB)",
+          "Installation takes 1-2 minutes",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 3.6 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-11-30T02:13:07.999787+00:00"
     },
     {
       "id": "the-awakener-battle-tendency",

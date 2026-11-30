@@ -1,9 +1,27 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-11-30T21:05:35.026384+00:00",
+  "generated_at": "2026-11-30T23:40:57.329146+00:00",
   "source_pages": 827,
   "last_full_scan_at": "2026-11-30T15:13:55.992354+00:00",
   "games": [
+    {
+      "id": "the-boss-gangster-criminal-empire",
+      "title": "The Boss Gangster: Criminal Empire – v1.0.2",
+      "source_url": "https://fitgirl-repacks.site/the-boss-gangster-criminal-empire/",
+      "image_url": "https://i4.imageban.ru/out/2026/12/01/944e0640b48225c15078bbaef87b6128.jpg",
+      "post_date": "2026-12-01T02:34:29+03:00",
+      "genres": [
+        "Action",
+        "Lifestyle",
+        "Managerial",
+        "Open world",
+        "First-person",
+        "Third-person",
+        "Top-down",
+        "3D"
+      ],
+      "repack_size": "1 GB"
+    },
     {
       "id": "mutant-football-league-2",
       "title": "Mutant Football League 2 – Build 26226769 + 2 DLCs",

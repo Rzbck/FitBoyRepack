@@ -1,9 +1,23 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-11-30T23:41:49.149633+00:00",
+  "generated_at": "2026-12-01T01:04:30.302627+00:00",
   "source_pages": 827,
   "last_full_scan_at": "2026-11-30T15:13:55.992354+00:00",
   "games": [
+    {
+      "id": "astro-bot",
+      "title": "Astro Bot – v1.019.000 (Recompiled for PC v1.2.33)",
+      "source_url": "https://fitgirl-repacks.site/astro-bot/",
+      "image_url": "https://i8.imageban.ru/out/2026/12/01/21550c0ca9c12957708875de156f29d9.jpg",
+      "post_date": "2026-12-01T03:59:22+03:00",
+      "genres": [
+        "Arcade",
+        "Jump and run",
+        "Third-person",
+        "3D"
+      ],
+      "repack_size": "26.3 GB"
+    },
     {
       "id": "the-boss-gangster-criminal-empire",
       "title": "The Boss Gangster: Criminal Empire – v1.0.2",

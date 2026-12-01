@@ -1,9 +1,23 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-01T22:08:46.991707+00:00",
+  "generated_at": "2026-12-01T23:32:15.531198+00:00",
   "source_pages": 828,
   "last_full_scan_at": "2026-12-01T15:21:57.150894+00:00",
   "games": [
+    {
+      "id": "taeneras-offer",
+      "title": "Taenera’s Offer – v1.0.0.7",
+      "source_url": "https://fitgirl-repacks.site/taeneras-offer/",
+      "image_url": "https://i5.imageban.ru/out/2026/12/02/af1fa5f0b4b33a1fb6ccc3afe7e3970c.jpg",
+      "post_date": "2026-12-02T02:16:57+03:00",
+      "genres": [
+        "Action",
+        "Shooter",
+        "Side",
+        "3D"
+      ],
+      "repack_size": "835 MB"
+    },
     {
       "id": "forbidden-solitaire",
       "title": "Forbidden Solitaire: Deluxe Edition – v1.08 + 2 DLCs/Bonuses",

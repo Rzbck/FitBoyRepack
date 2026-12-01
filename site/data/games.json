@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-01T23:32:15.531198+00:00",
+  "generated_at": "2026-12-01T23:33:11.558367+00:00",
   "source_pages": 828,
   "last_full_scan_at": "2026-12-01T15:21:57.150894+00:00",
   "games": [
@@ -16,7 +16,59 @@
         "Side",
         "3D"
       ],
-      "repack_size": "835 MB"
+      "repack_size": "835 MB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/e3/5b/e35b03ce-f571-47b0-8aba-1d2c1dd0d2a5.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e3/5b/e35b03ce-f571-47b0-8aba-1d2c1dd0d2a5.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/4b/5e/4b5ee77f-bc66-40da-b4f7-a15433a44171.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/4b/5e/4b5ee77f-bc66-40da-b4f7-a15433a44171.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/72/8c/728cd58a-cc2b-4357-9de2-34ee772e3035.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/72/8c/728cd58a-cc2b-4357-9de2-34ee772e3035.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/55/43/5543c64e-99f1-4721-b04b-413b65fe87ad.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/55/43/5543c64e-99f1-4721-b04b-413b65fe87ad.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/60/b5/60b57f6e-61cc-4066-8089-a2dbb2b004f0.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/60/b5/60b57f6e-61cc-4066-8089-a2dbb2b004f0.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/09/8b/098bcdd2-761f-4a85-8759-e462d84f7a40.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/09/8b/098bcdd2-761f-4a85-8759-e462d84f7a40.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-01T23:33:11.556300+00:00",
+      "details": {
+        "description": "A DYING PLANET. ONE WAY OUT.\nThe planet is falling apart. You’re a mercenary trying to earn enough to leave it behind. Taenera, a mysterious organization controlling access to valuable locations, offers a way to make money — if you’re willing to take the risks.\nRAID. LOOT. EXTRACT.\nExplore abandoned facilities and hostile settlements. Search for weapons, ammunition, supplies, equipment and valuables. Fight androids, the infected and other threats, collect what you can carry, and make it out alive.\nSell your haul, manage your resources, upgrade your capabilities and unlock new locations. Every expedition is a chance to get richer — or lose your gains.\nFIGHT YOUR WAY\nAim for different body parts, switch between weapons and use dodges, rolls and jumps to evade attacks. Enemies have different strengths and weaknesses, so standing still and holding the trigger won’t always be enough.\nGrenades roll and bounce through the environment. Knives follow ballistic trajectories. Explosions can destroy targets and trigger environmental interactions.\nExperiment with the tools around you and turn the battlefield to your advantage.\nTAKE THE CONTRACT — OR GO YOUR OWN WAY\nTaenera offers contracts with specific objectives, logistical support, transport and extraction. Complete the assignment to earn your reward.\nPrefer to operate on your own terms? Pay for your own expedition and go after whatever you find, without contract objectives.\nBut every trip costs money, and every decision carries risk. Choose your gear, decide what to take with you, and know when it’s time to get out.\nHOW MUCH ARE YOU WILLING TO RISK?\nEarn money. Improve your equipment. Unlock new opportunities. Get closer to your escape from a dying world.\nTaenera has an offer for you. Make it count.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Taeneras_Offer-FLT ISO release: flt-taeneras_offer.iso (1,474,719,744 bytes)",
+          "Game version: v1.0.0.7",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 1.4 GB to 835 MB)",
+          "Installation takes 1-2 minutes",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 1.8 GB",
+          "Language can be changed in game settings",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-01T23:33:11.556300+00:00"
     },
     {
       "id": "forbidden-solitaire",

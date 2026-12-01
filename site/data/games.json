@@ -1,9 +1,78 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-01T23:33:11.558367+00:00",
+  "generated_at": "2026-12-01T23:47:36.427048+00:00",
   "source_pages": 828,
   "last_full_scan_at": "2026-12-01T15:21:57.150894+00:00",
   "games": [
+    {
+      "id": "dungeon-defenders",
+      "title": "Dungeon Defenders: Ultimate Collection – v10.10.0 + 51 DLCs",
+      "source_url": "https://fitgirl-repacks.site/dungeon-defenders/",
+      "image_url": "https://i4.imageban.ru/out/2023/07/04/e0604e107aa53a6d79ee4f09e894324c.jpg",
+      "post_date": "2026-12-02T02:35:41+03:00",
+      "genres": [
+        "Action",
+        "Shooter",
+        "Tower defense",
+        "First-person",
+        "Third-person",
+        "3D"
+      ],
+      "repack_size": "3.1 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/85/89/85894207-0e43-4ec0-a8c3-2ae9b38ee460.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/85/89/85894207-0e43-4ec0-a8c3-2ae9b38ee460.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/30/4b/304bf5b9-4849-48a7-800f-052d0ebd0f9d.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/30/4b/304bf5b9-4849-48a7-800f-052d0ebd0f9d.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/c7/37/c7371ce7-32f3-46d8-906c-102040ad8b9b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c7/37/c7371ce7-32f3-46d8-906c-102040ad8b9b.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/fb/24/fb24701c-3a64-41ef-99ad-b3227253f11d.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/fb/24/fb24701c-3a64-41ef-99ad-b3227253f11d.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/e3/3c/e33cabcf-c8d6-4407-9f67-37aa99c1cec2.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e3/3c/e33cabcf-c8d6-4407-9f67-37aa99c1cec2.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/c3/32/c3325a0c-bfed-409f-a170-f5a69f4d6f16.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c3/32/c3325a0c-bfed-409f-a170-f5a69f4d6f16.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
+      "details": {
+        "description": "Dungeon Defenders is a Tower Defense Action-RPG where you must save the land of Etheria from an Ancient Evil! Create a hero from one of four distinct classes to fight back wave after wave of enemies by summoning defenses and directly participating in the action-packed combat!\nCustomize and level your character, forge equipment, gather loot, collect pets and more! Take your hero through multiple difficulty modes and challenge/survival missions to earn more experience & even better treasure. Join your friends with 4-player online and local (splitscreen) co-op to plan your strategies together or compete in PvP Deathmatch.\nIncluded DLCs\nAdvanced Technology Pack\nAnniversary Pack\nAssault Mission Pack\nBarbarian Hero DLC\nBeta Test DLC\nBoss Rush II\nCity in the Cliffs Mission Pack\nDLC 1\nDLC 2\nDLC 3\nDLC 4\nDLC 7\nDLC 8\nElite Gear Pack\nEtheria’s Primordial Palm\nEtherian Festival of Love\nEtherian Holiday Extravaganza\nGuardian Hero DLC\nGunwitch Hero DLC\nHalloween Costume Pack\nHalloween Mission Pack\nHalloween Spooktacular 3\nHermit Hero DLC\nJester Hero\nKarathiki Jungle Mission Pack\nLucky Community Costume Pack\nMagical Academy Adept Skin\nNew Heroes Pack 1\nPenny Arcade Costume Pack\nPresident’s Day Surprise\nPresidents Day Surprise 2024\nQuest for the Lost Eternia Shards Part 1\nQuest for the Lost Eternia Shards Part 2\nQuest for the Lost Eternia Shards Part 3\nQuest for the Lost Eternia Shards Part 4\nReturnia\nSeries EV Hero DLC\nSummoner Hero DLC\nTalay Mining Complex Mission Pack\nThe Great Turkey Hunt! Mission & Costumes\nTinkerer’s Lab Mission Pack\nValentine Citadel\nWarden Hero DLC\nWarping Core Challenge Mission Pack\nWarping Core Pack 2",
+        "game_features": [],
+        "repack_features": [
+          "Based on Dungeon.Defenders.Etherias.Primordial.Palm-TENOKE ISO release: tenoke-dungeon.defenders.etherias.primordial.palm.iso (15,178,070,016 bytes)",
+          "Game version: v10.8.0; 45 DLCs and expansions are included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of optional videos (Tutorial + Credits)",
+          "Significantly smaller archive size (compressed from 14.1 to 3.2/3.9 GB)",
+          "Installation takes 3-8 minutes (depending on your system and selected components)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 13.9 GB",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack",
+          "If the game crashes on launch, set compatibility to “Windows 7” for “Binaries\\Win64\\DunDefGame.exe” file"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
+    },
     {
       "id": "taeneras-offer",
       "title": "Taenera’s Offer – v1.0.0.7",
@@ -46723,75 +46792,6 @@
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
           "At least 3 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
-    },
-    {
-      "id": "dungeon-defenders",
-      "title": "Dungeon Defenders: Ultimate Collection – v10.8.0 + 45 DLCs",
-      "source_url": "https://fitgirl-repacks.site/dungeon-defenders/",
-      "image_url": "https://i4.imageban.ru/out/2023/07/04/e0604e107aa53a6d79ee4f09e894324c.jpg",
-      "post_date": "2026-07-17T12:40:41+03:00",
-      "genres": [
-        "Action",
-        "Shooter",
-        "Tower defense",
-        "First-person",
-        "Third-person",
-        "3D"
-      ],
-      "repack_size": "N/A",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/85/89/85894207-0e43-4ec0-a8c3-2ae9b38ee460.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/85/89/85894207-0e43-4ec0-a8c3-2ae9b38ee460.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/30/4b/304bf5b9-4849-48a7-800f-052d0ebd0f9d.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/30/4b/304bf5b9-4849-48a7-800f-052d0ebd0f9d.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/c7/37/c7371ce7-32f3-46d8-906c-102040ad8b9b.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/c7/37/c7371ce7-32f3-46d8-906c-102040ad8b9b.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/fb/24/fb24701c-3a64-41ef-99ad-b3227253f11d.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/fb/24/fb24701c-3a64-41ef-99ad-b3227253f11d.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/e3/3c/e33cabcf-c8d6-4407-9f67-37aa99c1cec2.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/e3/3c/e33cabcf-c8d6-4407-9f67-37aa99c1cec2.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/c3/32/c3325a0c-bfed-409f-a170-f5a69f4d6f16.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/c3/32/c3325a0c-bfed-409f-a170-f5a69f4d6f16.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
-      "details": {
-        "description": "Dungeon Defenders is a Tower Defense Action-RPG where you must save the land of Etheria from an Ancient Evil! Create a hero from one of four distinct classes to fight back wave after wave of enemies by summoning defenses and directly participating in the action-packed combat!\nCustomize and level your character, forge equipment, gather loot, collect pets and more! Take your hero through multiple difficulty modes and challenge/survival missions to earn more experience & even better treasure. Join your friends with 4-player online and local (splitscreen) co-op to plan your strategies together or compete in PvP Deathmatch.\nIncluded DLCs\nAdvanced Technology Pack\nAnniversary Pack\nAssault Mission Pack\nBarbarian Hero DLC\nBeta Test DLC\nBoss Rush II\nCity in the Cliffs Mission Pack\nDLC 1\nDLC 2\nDLC 3\nDLC 4\nDLC 7\nDLC 8\nElite Gear Pack\nEtheria’s Primordial Palm\nEtherian Festival of Love\nEtherian Holiday Extravaganza\nGuardian Hero DLC\nGunwitch Hero DLC\nHalloween Costume Pack\nHalloween Mission Pack\nHalloween Spooktacular 3\nHermit Hero DLC\nJester Hero\nKarathiki Jungle Mission Pack\nLucky Community Costume Pack\nMagical Academy Adept Skin\nNew Heroes Pack 1\nPenny Arcade Costume Pack\nPresident’s Day Surprise\nPresidents Day Surprise 2024\nQuest for the Lost Eternia Shards Part 1\nQuest for the Lost Eternia Shards Part 2\nQuest for the Lost Eternia Shards Part 3\nQuest for the Lost Eternia Shards Part 4\nReturnia\nSeries EV Hero DLC\nSummoner Hero DLC\nTalay Mining Complex Mission Pack\nThe Great Turkey Hunt! Mission & Costumes\nTinkerer’s Lab Mission Pack\nValentine Citadel\nWarden Hero DLC\nWarping Core Challenge Mission Pack\nWarping Core Pack 2",
-        "game_features": [],
-        "repack_features": [
-          "Based on Dungeon.Defenders.Etherias.Primordial.Palm-TENOKE ISO release: tenoke-dungeon.defenders.etherias.primordial.palm.iso (15,178,070,016 bytes)",
-          "Game version: v10.8.0; 45 DLCs and expansions are included and activated",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Selective Download feature: you may skip downloading and installing of optional videos (Tutorial + Credits)",
-          "Significantly smaller archive size (compressed from 14.1 to 3.2/3.9 GB)",
-          "Installation takes 3-8 minutes (depending on your system and selected components)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: up to 13.9 GB",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack",
-          "If the game crashes on launch, set compatibility to “Windows 7” for “Binaries\\Win64\\DunDefGame.exe” file"
         ]
       },
       "details_version": 1,

@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-01T01:04:30.302627+00:00",
+  "generated_at": "2026-12-01T01:05:30.284600+00:00",
   "source_pages": 827,
   "last_full_scan_at": "2026-11-30T15:13:55.992354+00:00",
   "games": [
@@ -16,7 +16,61 @@
         "Third-person",
         "3D"
       ],
-      "repack_size": "26.3 GB"
+      "repack_size": "26.3 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/31/c3/31c3942f-7e89-4b50-bac4-3ebad87c0058.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/31/c3/31c3942f-7e89-4b50-bac4-3ebad87c0058.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/25/40/2540d323-fde8-4e6c-8318-3bedb58b2949.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/25/40/2540d323-fde8-4e6c-8318-3bedb58b2949.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/59/0f/590f4b58-5e15-4f61-9756-238076692478.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/59/0f/590f4b58-5e15-4f61-9756-238076692478.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/d1/e3/d1e32f49-50ee-4761-9157-cde6b5be3f74.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d1/e3/d1e32f49-50ee-4761-9157-cde6b5be3f74.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/4a/7d/4a7dba47-c7dd-4505-9646-009dbe776332.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/4a/7d/4a7dba47-c7dd-4505-9646-009dbe776332.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/0b/af/0baf14e4-3e07-4876-afde-a23fd913ee4d.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/0b/af/0baf14e4-3e07-4876-afde-a23fd913ee4d.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-01T01:05:30.282479+00:00",
+      "details": {
+        "description": "JOIN ASTRO IN A BRAND-NEW, SUPERSIZED SPACE ADVENTURE\nThe PS5® mothership has been wrecked, leaving ASTRO and the bot crew scattered all over the galaxies. Time to ride your trusty Dual Speeder across more than 50 planets full of fun, danger and surprises. On your journey, make the most of ASTRO’s new powers and reunite with many iconic heroes from the PlayStation universe!",
+        "game_features": [],
+        "repack_features": [
+          "Based on PS5 PPSA21567 MULTi28 release with v1.019.000 patch: 148.9 GB",
+          "“AstroHybrid” Recompiled Native PC v1.2.33 by imnotsharingmyname installed over",
+          "Check this page for newer builds if you have issues: https://github.com/imnotsharingmyname/pcportastrobot",
+          "When you run the game the first time, open the “Installation” tab in the left menu and press “Rebuild Installation” button. After it finishes in a few minutes, adjust game settings in different menus and then you can play",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from cumulative 149.5 to 26.3 GB)",
+          "Installation takes 8-50 minutes (depending on your drive speed)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 149.5 GB",
+          "Language can be changed in the AstroHybrid’s advanced settings",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-01T01:05:30.282479+00:00"
     },
     {
       "id": "the-boss-gangster-criminal-empire",

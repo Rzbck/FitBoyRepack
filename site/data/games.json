@@ -1,9 +1,24 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-01T19:19:07.184832+00:00",
-  "source_pages": 827,
+  "generated_at": "2026-12-01T20:41:32.979143+00:00",
+  "source_pages": 828,
   "last_full_scan_at": "2026-12-01T15:21:57.150894+00:00",
   "games": [
+    {
+      "id": "annihilated",
+      "title": "Annihilated + Bonus OST",
+      "source_url": "https://fitgirl-repacks.site/annihilated/",
+      "image_url": "https://i4.imageban.ru/out/2026/12/01/a4febdb09ee848db3a47a3d149a833fb.jpg",
+      "post_date": "2026-12-01T23:36:56+03:00",
+      "genres": [
+        "RPG",
+        "Deck-building",
+        "First-person",
+        "2D",
+        "Turn-based"
+      ],
+      "repack_size": "N/A"
+    },
     {
       "id": "eastern-era",
       "title": "Eastern Era – v1.3.8 + Bonus OST",

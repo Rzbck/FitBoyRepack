@@ -1,9 +1,85 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-01T20:42:21.047823+00:00",
+  "generated_at": "2026-12-01T22:08:46.991707+00:00",
   "source_pages": 828,
   "last_full_scan_at": "2026-12-01T15:21:57.150894+00:00",
   "games": [
+    {
+      "id": "forbidden-solitaire",
+      "title": "Forbidden Solitaire: Deluxe Edition – v1.08 + 2 DLCs/Bonuses",
+      "source_url": "https://fitgirl-repacks.site/forbidden-solitaire/",
+      "image_url": "https://i3.imageban.ru/out/2026/06/03/465969d2d8a86780ad517bf4b9194d0d.jpg",
+      "post_date": "2026-12-02T00:30:39+03:00",
+      "genres": [
+        "Card game",
+        "2D",
+        "Horror",
+        "Turn-based"
+      ],
+      "repack_size": "1.1 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/d2/7f/d27fca96-00ba-48a9-882d-b4893cba5913.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d2/7f/d27fca96-00ba-48a9-882d-b4893cba5913.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/4d/1b/4d1b7ad7-1879-49d7-b38c-bdfe83e0ef41.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/4d/1b/4d1b7ad7-1879-49d7-b38c-bdfe83e0ef41.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/43/1c/431ccb83-94d9-4db2-8645-4a5874340943.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/43/1c/431ccb83-94d9-4db2-8645-4a5874340943.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/f8/c3/f8c3ffef-5b43-4eb0-8da7-a5c8918380ff.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/f8/c3/f8c3ffef-5b43-4eb0-8da7-a5c8918380ff.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a9/fa/a9fa97d9-c168-4d55-a0f6-32ba72aabef9.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a9/fa/a9fa97d9-c168-4d55-a0f6-32ba72aabef9.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/c0/ac/c0ac59e3-c2d3-4aa7-9e81-333878d9ab5a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c0/ac/c0ac59e3-c2d3-4aa7-9e81-333878d9ab5a.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
+      "details": {
+        "description": "Forbidden Solitaire is a card-slashing horror game about unearthing the contents of a cryptic 1995 CD-ROM that should have never existed. From the creators of Ancient Enemy and Home Safety Hotline.",
+        "game_features": [
+          "Delve into a 90’s FMV-inspired digital hellscape of dungeons and death with visuals, story and music from the creators of",
+          "Home Safety Hotline",
+          ".",
+          "Survive the horrors with bloodletting solitaire gameplay from the veteran indie team behind",
+          "Shadowhand",
+          "and",
+          "Regency Solitaire",
+          "Purchase upgrades from the friendly eye that watches you from the walls.",
+          "Uncover a variety of game-changing Jokers – some helpful, some malignant.",
+          "Uninstall the game before it’s too late."
+        ],
+        "repack_features": [
+          "Based on Forbidden.Solitaire-TENOKE ISO release: tenoke-forbidden.solitaire.iso (1,114,806,272 bytes)",
+          "Bonus OST is included by default",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Slightly smaller archive size (compressed from 1 GB to 902 MB)",
+          "Installation takes one minute",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 1 GB",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
+    },
     {
       "id": "annihilated",
       "title": "Annihilated + Bonus OST",
@@ -60884,82 +60960,6 @@
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
           "At least 4 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
-    },
-    {
-      "id": "forbidden-solitaire",
-      "title": "Forbidden Solitaire: Deluxe Edition + Bonus OST",
-      "source_url": "https://fitgirl-repacks.site/forbidden-solitaire/",
-      "image_url": "https://i3.imageban.ru/out/2026/06/03/465969d2d8a86780ad517bf4b9194d0d.jpg",
-      "post_date": "2026-06-03T18:50:39+03:00",
-      "genres": [
-        "Card game",
-        "2D",
-        "Horror",
-        "Turn-based"
-      ],
-      "repack_size": "902 MB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/d2/7f/d27fca96-00ba-48a9-882d-b4893cba5913.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/d2/7f/d27fca96-00ba-48a9-882d-b4893cba5913.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/4d/1b/4d1b7ad7-1879-49d7-b38c-bdfe83e0ef41.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/4d/1b/4d1b7ad7-1879-49d7-b38c-bdfe83e0ef41.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/43/1c/431ccb83-94d9-4db2-8645-4a5874340943.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/43/1c/431ccb83-94d9-4db2-8645-4a5874340943.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/f8/c3/f8c3ffef-5b43-4eb0-8da7-a5c8918380ff.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/f8/c3/f8c3ffef-5b43-4eb0-8da7-a5c8918380ff.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/a9/fa/a9fa97d9-c168-4d55-a0f6-32ba72aabef9.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/a9/fa/a9fa97d9-c168-4d55-a0f6-32ba72aabef9.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/c0/ac/c0ac59e3-c2d3-4aa7-9e81-333878d9ab5a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/c0/ac/c0ac59e3-c2d3-4aa7-9e81-333878d9ab5a.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
-      "details": {
-        "description": "Forbidden Solitaire is a card-slashing horror game about unearthing the contents of a cryptic 1995 CD-ROM that should have never existed. From the creators of Ancient Enemy and Home Safety Hotline.",
-        "game_features": [
-          "Delve into a 90’s FMV-inspired digital hellscape of dungeons and death with visuals, story and music from the creators of",
-          "Home Safety Hotline",
-          ".",
-          "Survive the horrors with bloodletting solitaire gameplay from the veteran indie team behind",
-          "Shadowhand",
-          "and",
-          "Regency Solitaire",
-          "Purchase upgrades from the friendly eye that watches you from the walls.",
-          "Uncover a variety of game-changing Jokers – some helpful, some malignant.",
-          "Uninstall the game before it’s too late."
-        ],
-        "repack_features": [
-          "Based on Forbidden.Solitaire-TENOKE ISO release: tenoke-forbidden.solitaire.iso (1,114,806,272 bytes)",
-          "Bonus OST is included by default",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Slightly smaller archive size (compressed from 1 GB to 902 MB)",
-          "Installation takes one minute",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 1 GB",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },
       "details_version": 1,

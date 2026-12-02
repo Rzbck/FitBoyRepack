@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-02T00:50:08.561977+00:00",
+  "generated_at": "2026-12-02T00:50:54.664136+00:00",
   "source_pages": 828,
   "last_full_scan_at": "2026-12-01T15:21:57.150894+00:00",
   "games": [
@@ -19,7 +19,59 @@
         "3D",
         "Real-time"
       ],
-      "repack_size": "37 GB"
+      "repack_size": "37 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/85/96/85969006-af60-4dd1-b5a9-945f18b497a8.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/85/96/85969006-af60-4dd1-b5a9-945f18b497a8.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/1a/7c/1a7c18a4-4838-418a-afd8-b9a5cad1b28d.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/1a/7c/1a7c18a4-4838-418a-afd8-b9a5cad1b28d.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/28/93/28934c02-6f37-4e8f-ac8b-69677b9b027e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/28/93/28934c02-6f37-4e8f-ac8b-69677b9b027e.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/e3/56/e3561f87-7927-475a-8309-9e55bb0dbe8a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e3/56/e3561f87-7927-475a-8309-9e55bb0dbe8a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ef/67/ef67563a-f9db-4408-b5f6-8c604ae18fb6.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ef/67/ef67563a-f9db-4408-b5f6-8c604ae18fb6.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b0/0b/b00b32a5-77f4-408d-a7c6-da9c0855df2f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b0/0b/b00b32a5-77f4-408d-a7c6-da9c0855df2f.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-02T00:50:54.663503+00:00",
+      "details": {
+        "description": "Warhammer 40,000: Dawn of War IV is a [Highlight start] real-time strategy (RTS) game developed by King Art Games and published by Deep Silver. Set on the planet Kronus 200 years after Dark Crusade, the story follows four distinct factionsвЂ”Space Marines (Blood Ravens and Dark Angels), Orks, Necrons, and the Adeptus MechanicusвЂ”across more than 70 missions written by John French. Each faction features its own campaign that intertwines into a single overarching narrative, with player choices shaping the conflict.\nThe gameplay returns to the series’ classic RTS roots, bringing back base building, territory control, and resource management using requisition and power generated from map points. It blends squad customization and hero attachments with large-scale army combat, a synced melee combat system, and quality-of-life updates like automatic squad reinforcement and tactical pause.\nAlongside the solo and co-op campaigns, Dawn of War IV offers single-player and multiplayer skirmishes, competitive online matches, and the returning co-op survival mode, The Last Stand",
+        "game_features": [],
+        "repack_features": [
+          "Based on Warhammer.40000.Dawn.of.War.IV-RUNE ISO release: rune-warhammer.40000.dawn.of.war.iv.iso (70,209,896,448 bytes)",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 65.4 to 37 GB)",
+          "Installation takes 8-40 minutes (depending on your drive speed)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 97.7 GB (up to 113.7 GB during installation)",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-02T00:50:54.663503+00:00"
     },
     {
       "id": "dungeon-defenders",

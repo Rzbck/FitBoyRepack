@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-02T21:41:04.337837+00:00",
+  "generated_at": "2026-12-02T21:42:04.667118+00:00",
   "source_pages": 828,
   "last_full_scan_at": "2026-12-02T15:31:21.973060+00:00",
   "games": [
@@ -18,7 +18,60 @@
         "Third-person",
         "3D"
       ],
-      "repack_size": "147.4 GB"
+      "repack_size": "147.4 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/81/4f/814f662e-bcc0-4881-84b8-b0564fd113bf.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/81/4f/814f662e-bcc0-4881-84b8-b0564fd113bf.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/1a/3a/1a3a1efb-ae11-49eb-a80a-b6ca86216a23.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/1a/3a/1a3a1efb-ae11-49eb-a80a-b6ca86216a23.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ab/13/ab134f56-ba75-475b-810a-ea8d81d06ace.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ab/13/ab134f56-ba75-475b-810a-ea8d81d06ace.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/cb/62/cb62cdd9-d684-49f8-92cc-e5effa48d9da.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/cb/62/cb62cdd9-d684-49f8-92cc-e5effa48d9da.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/8c/73/8c731b59-20cf-41a7-abcb-25d44b356135.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/8c/73/8c731b59-20cf-41a7-abcb-25d44b356135.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/56/1f/561fe275-8652-42f8-a1fe-6b57b337abec.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/56/1f/561fe275-8652-42f8-a1fe-6b57b337abec.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-02T21:42:04.666131+00:00",
+      "details": {
+        "description": "Grand Theft Auto VI is a 2026 open-world action-adventure game developed and published by Rockstar Games. Released on November 19, 2026, the game follows playable protagonists Jason Duval and Lucia Caminos—a Bonnie and Clyde-inspired duo—as a botched score pulls them into a state-wide criminal conspiracy. Set in the modern-day fictional state of Leonida, based on Florida, the story spans Vice City along with regions like the Leonida Keys, Grassrivers, and Port Gellhorn.\nPlayers can switch between Jason and Lucia to tackle main missions, major heists, and open-world robberies while shaping their relationship through choices and time spent together. Gameplay blends high-speed driving, combat, and exploration with simulation mechanics such as vehicle fuel and security systems, limited weapon carry capacity, and a five-tier “Criminal Profile” that reacts to how the player handles crime.\nAs the eighth main entry in the Grand Theft Auto series, the game arrived thirteen years after Grand Theft Auto V to widespread critical acclaim and historic launch sales. Its satirical take on modern American and Floridian culture pairs with an expansive world filled with accessible interiors, side activities, and a large campaign.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Xbox Series S/X v1.0.2.1 dump: 208.6 GB",
+          "Americas Launcher v2.1.0 applied over",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from cumulative 208.8 to 147.4 GB)",
+          "Installation takes 1-2.5 hours (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 208.8 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 8 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-02T21:42:04.666131+00:00"
     },
     {
       "id": "warhammer-40000-dawn-of-war-4",

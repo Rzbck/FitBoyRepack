@@ -1,9 +1,26 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-01T23:47:36.427048+00:00",
+  "generated_at": "2026-12-02T00:50:08.561977+00:00",
   "source_pages": 828,
   "last_full_scan_at": "2026-12-01T15:21:57.150894+00:00",
   "games": [
+    {
+      "id": "warhammer-40000-dawn-of-war-4",
+      "title": "Warhammer 40,000: Dawn of War IV",
+      "source_url": "https://fitgirl-repacks.site/warhammer-40000-dawn-of-war-4/",
+      "image_url": "https://i3.imageban.ru/out/2026/12/02/513d1c7be13ea586752954ff30ad863b.jpg",
+      "post_date": "2026-12-02T03:45:23+03:00",
+      "genres": [
+        "Strategy",
+        "RTS",
+        "Warhammer 40",
+        "000",
+        "Isometric",
+        "3D",
+        "Real-time"
+      ],
+      "repack_size": "37 GB"
+    },
     {
       "id": "dungeon-defenders",
       "title": "Dungeon Defenders: Ultimate Collection – v10.10.0 + 51 DLCs",

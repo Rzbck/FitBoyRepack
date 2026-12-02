@@ -1,9 +1,25 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-02T15:31:21.973060+00:00",
+  "generated_at": "2026-12-02T21:41:04.337837+00:00",
   "source_pages": 828,
   "last_full_scan_at": "2026-12-02T15:31:21.973060+00:00",
   "games": [
+    {
+      "id": "grand-theft-auto-6-xbox-recompile",
+      "title": "Grand Theft Auto VI – v1.0.2.1 Xbox Series Recompile + Americas Launcher",
+      "source_url": "https://fitgirl-repacks.site/grand-theft-auto-6-xbox-recompile/",
+      "image_url": "https://i6.imageban.ru/out/2026/12/02/100bfca4e00e8b0092ec1df98ba4b66f.jpg",
+      "post_date": "2026-12-03T00:28:42+03:00",
+      "genres": [
+        "Action",
+        "Shooter",
+        "Driving",
+        "Open world",
+        "Third-person",
+        "3D"
+      ],
+      "repack_size": "147.4 GB"
+    },
     {
       "id": "warhammer-40000-dawn-of-war-4",
       "title": "Warhammer 40,000: Dawn of War IV",

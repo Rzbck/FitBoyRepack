@@ -1,9 +1,91 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-03T15:31:48.857993+00:00",
+  "generated_at": "2026-12-03T17:49:36.142298+00:00",
   "source_pages": 828,
   "last_full_scan_at": "2026-12-03T15:31:48.857993+00:00",
   "games": [
+    {
+      "id": "aeterna-noctis",
+      "title": "Aeterna Noctis: Ultimate Edition – v3.11.0 + 6 DLCs/Bonuses",
+      "source_url": "https://fitgirl-repacks.site/aeterna-noctis/",
+      "image_url": "https://i7.imageban.ru/out/2021/12/15/583ad5a9d870188bca82b619b76d70ce.jpg",
+      "post_date": "2026-12-03T20:00:28+03:00",
+      "genres": [
+        "Arcade",
+        "Jump and run",
+        "Side",
+        "2D"
+      ],
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/81/ee/81ee2f1d-7c72-4bb6-ab50-5dd308788c9e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/81/ee/81ee2f1d-7c72-4bb6-ab50-5dd308788c9e.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/9a/7e/9a7e3fa6-0daf-4288-8496-ca57ec8ce0da.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/9a/7e/9a7e3fa6-0daf-4288-8496-ca57ec8ce0da.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ed/33/ed33dafe-8575-460c-b663-b8ba128e24d8.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ed/33/ed33dafe-8575-460c-b663-b8ba128e24d8.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/40/11/40117b3a-6f3a-476b-94b9-e97a5d4ed022.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/40/11/40117b3a-6f3a-476b-94b9-e97a5d4ed022.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/1e/7b/1e7bd5a3-85d3-4f53-88fe-78be13fafa96.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/1e/7b/1e7bd5a3-85d3-4f53-88fe-78be13fafa96.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/dc/e4/dce4edab-3361-4e83-b59f-264ecc8227ba.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/dc/e4/dce4edab-3361-4e83-b59f-264ecc8227ba.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T10:30:32.291967+00:00",
+      "details": {
+        "description": "AN ETERNAL NIGHT:\nAeterna Noctis is a challenging 2D hand-drawn action platformer, a Metroidvania with thrilling combat that will keep you on the edge of your seat and heart-stopping platform sections that will put your skills to the test. Play as the King of Darkness and explore 16 connected areas in an epic journey to regain your powers.\nEMBRACE DARKNESS:\nUnnumbered years ago, the supreme god Chaos created the Universe and the world of Aeterna. After populating it with different races and creatures, he appointed powerful rulers to govern them and show them the way. But soon they turned against their Creator, seeking to take the world for themselves; and gathered their subjects in two groups that fought each other — and thus gave rise to war, death and hatred.\nThe all-powerful Chaos was angered, and in His terrible wrath He cast a terrible curse upon the rebellious leaders. He named them King of Darkness and Queen of Light, and condemned them to keep fighting each other forever, until the end of time. Not even death would free them from this doom, for Chaos granted them the Gift of Immortality — so that even if one managed to defeat the other, they would be reborn, and regain their powers to continue their eternal war.",
+        "game_features": [
+          "Difficulty level:",
+          "The world of Aeterna Noctis features a challenging difficulty system that scales progressively as you the player go through the game and get more experienced with the controls and unlock new skills. It keeps you on the edge of your seat, always offering a challenge with each encounter, but also resulting in a great sense of pride after completing each challenge.",
+          "Fluid gameplay mechanics:",
+          "In a game with such a difficulty curve that scales with progression, Aeterna Noctis features extremely responsive controls, allowing for precise movement and combat.",
+          "High mobility:",
+          "Intuitive world design allowing the players to exploit the precise movement controls of the character, allowing you to overcome each challenge in a multitude of ways. As you become more skilled in the game, it allows you to get even faster completion times.",
+          "Deep, beautiful plot:",
+          "Featuring an immersive and emotional story with incredible moments, filled with unexpected twists that will immerse the players into the rich world of Aeterna Noctis.",
+          "Traditional 2D Art:",
+          "Worldbuilding in Aeterna Noctis is completed by handcrafting each asset, animation and environmental detail in the game using traditional illustration methods by the art team, giving rise to a vibrant and beautifully assembled world.",
+          "Freedom of choice:",
+          "Aeterna Noctis features a defined path for the storyline, but allows the player to take whatever path and pacing to navigate the expansive non-linear map featuring 16 different zones, interconnected in a classic metroidvania style.",
+          "More than 40 music tracks:",
+          "Aeterna Noctis features over 40 unique tracks each with its own theme. Once the game is made available, the OST will be released with special covers of the main songs as a piano collection"
+        ],
+        "repack_features": [
+          "Based on Aeterna.Noctis.Virtuoso-RUNE ISO release: rune-aeterna.noctis.virtuoso.iso (3,835,723,776 bytes)",
+          "Game version: v3.0.000; Virtuoso DLC is included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 3.6 to 2.6 GB)",
+          "Installation takes 2-8 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 4.7 GB",
+          "Language can be changed in game settings",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack",
+          "Repack uses XTool library by Razor12911"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T10:30:32.291967+00:00"
+    },
     {
       "id": "grand-theft-auto-6-xbox-recompile",
       "title": "Grand Theft Auto VI – v1.0.2.1 Xbox Series Recompile + Americas Launcher",
@@ -295772,88 +295854,6 @@
           "HDD space after installation: up to 7 GB (13.3 GB during installation)",
           "Language can be changed in game settings",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T10:30:32.291967+00:00"
-    },
-    {
-      "id": "aeterna-noctis",
-      "title": "Aeterna Noctis – v3.0.000 + Virtuoso DLC",
-      "source_url": "https://fitgirl-repacks.site/aeterna-noctis/",
-      "image_url": "https://i7.imageban.ru/out/2021/12/15/583ad5a9d870188bca82b619b76d70ce.jpg",
-      "post_date": "2023-11-16T01:10:28+03:00",
-      "genres": [
-        "Arcade",
-        "Jump and run",
-        "Side",
-        "2D"
-      ],
-      "repack_size": "2.6 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/81/ee/81ee2f1d-7c72-4bb6-ab50-5dd308788c9e.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/81/ee/81ee2f1d-7c72-4bb6-ab50-5dd308788c9e.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/9a/7e/9a7e3fa6-0daf-4288-8496-ca57ec8ce0da.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/9a/7e/9a7e3fa6-0daf-4288-8496-ca57ec8ce0da.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/ed/33/ed33dafe-8575-460c-b663-b8ba128e24d8.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/ed/33/ed33dafe-8575-460c-b663-b8ba128e24d8.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/40/11/40117b3a-6f3a-476b-94b9-e97a5d4ed022.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/40/11/40117b3a-6f3a-476b-94b9-e97a5d4ed022.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/1e/7b/1e7bd5a3-85d3-4f53-88fe-78be13fafa96.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/1e/7b/1e7bd5a3-85d3-4f53-88fe-78be13fafa96.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/dc/e4/dce4edab-3361-4e83-b59f-264ecc8227ba.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/dc/e4/dce4edab-3361-4e83-b59f-264ecc8227ba.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T10:30:32.291967+00:00",
-      "details": {
-        "description": "AN ETERNAL NIGHT:\nAeterna Noctis is a challenging 2D hand-drawn action platformer, a Metroidvania with thrilling combat that will keep you on the edge of your seat and heart-stopping platform sections that will put your skills to the test. Play as the King of Darkness and explore 16 connected areas in an epic journey to regain your powers.\nEMBRACE DARKNESS:\nUnnumbered years ago, the supreme god Chaos created the Universe and the world of Aeterna. After populating it with different races and creatures, he appointed powerful rulers to govern them and show them the way. But soon they turned against their Creator, seeking to take the world for themselves; and gathered their subjects in two groups that fought each other — and thus gave rise to war, death and hatred.\nThe all-powerful Chaos was angered, and in His terrible wrath He cast a terrible curse upon the rebellious leaders. He named them King of Darkness and Queen of Light, and condemned them to keep fighting each other forever, until the end of time. Not even death would free them from this doom, for Chaos granted them the Gift of Immortality — so that even if one managed to defeat the other, they would be reborn, and regain their powers to continue their eternal war.",
-        "game_features": [
-          "Difficulty level:",
-          "The world of Aeterna Noctis features a challenging difficulty system that scales progressively as you the player go through the game and get more experienced with the controls and unlock new skills. It keeps you on the edge of your seat, always offering a challenge with each encounter, but also resulting in a great sense of pride after completing each challenge.",
-          "Fluid gameplay mechanics:",
-          "In a game with such a difficulty curve that scales with progression, Aeterna Noctis features extremely responsive controls, allowing for precise movement and combat.",
-          "High mobility:",
-          "Intuitive world design allowing the players to exploit the precise movement controls of the character, allowing you to overcome each challenge in a multitude of ways. As you become more skilled in the game, it allows you to get even faster completion times.",
-          "Deep, beautiful plot:",
-          "Featuring an immersive and emotional story with incredible moments, filled with unexpected twists that will immerse the players into the rich world of Aeterna Noctis.",
-          "Traditional 2D Art:",
-          "Worldbuilding in Aeterna Noctis is completed by handcrafting each asset, animation and environmental detail in the game using traditional illustration methods by the art team, giving rise to a vibrant and beautifully assembled world.",
-          "Freedom of choice:",
-          "Aeterna Noctis features a defined path for the storyline, but allows the player to take whatever path and pacing to navigate the expansive non-linear map featuring 16 different zones, interconnected in a classic metroidvania style.",
-          "More than 40 music tracks:",
-          "Aeterna Noctis features over 40 unique tracks each with its own theme. Once the game is made available, the OST will be released with special covers of the main songs as a piano collection"
-        ],
-        "repack_features": [
-          "Based on Aeterna.Noctis.Virtuoso-RUNE ISO release: rune-aeterna.noctis.virtuoso.iso (3,835,723,776 bytes)",
-          "Game version: v3.0.000; Virtuoso DLC is included and activated",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Significantly smaller archive size (compressed from 3.6 to 2.6 GB)",
-          "Installation takes 2-8 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 4.7 GB",
-          "Language can be changed in game settings",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack",
-          "Repack uses XTool library by Razor12911"
         ]
       },
       "details_version": 1,

@@ -1,9 +1,80 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-03T20:05:11.651828+00:00",
+  "generated_at": "2026-12-03T23:57:46.091526+00:00",
   "source_pages": 828,
   "last_full_scan_at": "2026-12-03T15:31:48.857993+00:00",
   "games": [
+    {
+      "id": "the-talos-principle-2",
+      "title": "The Talos Principle 2: Deluxe Edition, v791437 + 4 DLCs/Bonuses",
+      "source_url": "https://fitgirl-repacks.site/the-talos-principle-2/",
+      "image_url": "https://i4.imageban.ru/out/2023/11/03/2dee15f432e16ce4f7f23063e057d5dc.jpg",
+      "post_date": "2026-12-04T02:00:18+03:00",
+      "genres": [
+        "Exploration",
+        "Logic",
+        "Physics-based",
+        "First-person",
+        "3D"
+      ],
+      "repack_size": "86.5 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/3a/bf/3abfb992-73b6-45b2-902b-acc92a25188a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/3a/bf/3abfb992-73b6-45b2-902b-acc92a25188a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/78/d7/78d7cd74-addb-49a5-aa19-f0a14871c2c0.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/78/d7/78d7cd74-addb-49a5-aa19-f0a14871c2c0.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/7c/88/7c882f74-4bac-481a-a16e-67b3ce244957.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/7c/88/7c882f74-4bac-481a-a16e-67b3ce244957.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/05/61/0561a8a6-80fc-4fd0-830f-793ad97f11b7.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/05/61/0561a8a6-80fc-4fd0-830f-793ad97f11b7.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/c0/77/c0770e56-07d2-4415-ba19-0da6a06192c4.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c0/77/c0770e56-07d2-4415-ba19-0da6a06192c4.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/84/bc/84bccce1-494b-4ad5-b1c2-836f68e047ae.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/84/bc/84bccce1-494b-4ad5-b1c2-836f68e047ae.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:20:19.939330+00:00",
+      "details": {
+        "description": "Born into a new world where biological humanity is extinct but human culture lives on in a city of robots, you find yourself swept up in a mind-bending adventure involving a mysterious megastructure hiding enormous powers.\nThe more you discover, the more you will be confronted with questions about the nature of the cosmos and the purpose of civilization. The broken promise of a better tomorrow, the fear of repeating humankind’s mistakes, faith in reason or renouncing humanity altogether – the choices you make and the sides you take will determine the course of events.\nA New Generation of Puzzles\nSolve a wide array of puzzles with varying difficulty levels, including clever metapuzzles and highly challenging Gold puzzles. Finish the game without solving every puzzle, or pursue the rewards of complete mastery. A variety of new abilities, such as gravity manipulation and mind transference, join the established mechanics of the original Talos Principle, creating a fresh but familiar experience.\nA Philosophical Odyssey\nTake the next step forward in the story of The Talos Principle in a thought-provoking, character-driven interactive story with multiple endings penned by returning writers Jonas Kyratzes (The Eternal Cylinder, Clash: Artifacts of Chaos) and Tom Jubert (The Swapper, Subnautica), joined by Verena Kyratzes (The Hand of Merlin, Serious Sam 4).\nBrave New World\nExplore more than a dozen all-new environments, from a city on the brink of a paradigm shift to the varied landscapes of a mysterious island that holds the keys to the future. Take a break from puzzle-solving to discover long-buried secrets and strands of forgotten history.\nThe Melodies of Creation\nImmerse yourself in the rich, bittersweet world of The Talos Principle with a stunning soundtrack by master composer Damjan Mravunac (Serious Sam, The Talos Principle), with a guest appearance by Chris Christodoulou (Risk of Rain 1 and 2).",
+        "game_features": [],
+        "repack_features": [
+          "Based on The.Talos.Principle.2.Road.to.Elysium-RUNE scene ISO release: rune-the.talos.principle.2.road.to.elysium.iso (108,989,874,176 bytes)",
+          "Missing bonus soundtrack in MP3 format (295 MB) added, thanks to ClaimWinner!",
+          "Game version: v692680; Road to Elysium DLC is included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of bonus content (Artbook + Soundtrack) and main menu animated background videos",
+          "Smaller archive size (compressed from cumulative 101.8 to 67.6~70.2 GB, depending on selected components)",
+          "Installation IS SLOW and takes from one hour (on 24-threads CPU) up to 4 hours (on 4-threads CPU)",
+          "Installation timing shown in the beginning is pretty innacurate, it will become proper after ~30%",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 103.5 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:20:19.939330+00:00"
+    },
     {
       "id": "curse-of-resthaven",
       "title": "Curse of Resthaven – v1.0.2354 + Bonus Content",
@@ -254107,77 +254178,6 @@
           "Installation takes 1-2 minutes",
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: 2 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:20:19.939330+00:00"
-    },
-    {
-      "id": "the-talos-principle-2",
-      "title": "The Talos Principle 2: Deluxe Edition, v692680 + Road to Elysium DLC + Bonus Content",
-      "source_url": "https://fitgirl-repacks.site/the-talos-principle-2/",
-      "image_url": "https://i4.imageban.ru/out/2023/11/03/2dee15f432e16ce4f7f23063e057d5dc.jpg",
-      "post_date": "2024-06-18T09:00:18+03:00",
-      "genres": [
-        "Exploration",
-        "Logic",
-        "Physics-based",
-        "First-person",
-        "3D"
-      ],
-      "repack_size": "67.6 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/3a/bf/3abfb992-73b6-45b2-902b-acc92a25188a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/3a/bf/3abfb992-73b6-45b2-902b-acc92a25188a.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/78/d7/78d7cd74-addb-49a5-aa19-f0a14871c2c0.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/78/d7/78d7cd74-addb-49a5-aa19-f0a14871c2c0.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/7c/88/7c882f74-4bac-481a-a16e-67b3ce244957.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/7c/88/7c882f74-4bac-481a-a16e-67b3ce244957.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/05/61/0561a8a6-80fc-4fd0-830f-793ad97f11b7.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/05/61/0561a8a6-80fc-4fd0-830f-793ad97f11b7.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/c0/77/c0770e56-07d2-4415-ba19-0da6a06192c4.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/c0/77/c0770e56-07d2-4415-ba19-0da6a06192c4.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/84/bc/84bccce1-494b-4ad5-b1c2-836f68e047ae.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/84/bc/84bccce1-494b-4ad5-b1c2-836f68e047ae.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:20:19.939330+00:00",
-      "details": {
-        "description": "Born into a new world where biological humanity is extinct but human culture lives on in a city of robots, you find yourself swept up in a mind-bending adventure involving a mysterious megastructure hiding enormous powers.\nThe more you discover, the more you will be confronted with questions about the nature of the cosmos and the purpose of civilization. The broken promise of a better tomorrow, the fear of repeating humankind’s mistakes, faith in reason or renouncing humanity altogether – the choices you make and the sides you take will determine the course of events.\nA New Generation of Puzzles\nSolve a wide array of puzzles with varying difficulty levels, including clever metapuzzles and highly challenging Gold puzzles. Finish the game without solving every puzzle, or pursue the rewards of complete mastery. A variety of new abilities, such as gravity manipulation and mind transference, join the established mechanics of the original Talos Principle, creating a fresh but familiar experience.\nA Philosophical Odyssey\nTake the next step forward in the story of The Talos Principle in a thought-provoking, character-driven interactive story with multiple endings penned by returning writers Jonas Kyratzes (The Eternal Cylinder, Clash: Artifacts of Chaos) and Tom Jubert (The Swapper, Subnautica), joined by Verena Kyratzes (The Hand of Merlin, Serious Sam 4).\nBrave New World\nExplore more than a dozen all-new environments, from a city on the brink of a paradigm shift to the varied landscapes of a mysterious island that holds the keys to the future. Take a break from puzzle-solving to discover long-buried secrets and strands of forgotten history.\nThe Melodies of Creation\nImmerse yourself in the rich, bittersweet world of The Talos Principle with a stunning soundtrack by master composer Damjan Mravunac (Serious Sam, The Talos Principle), with a guest appearance by Chris Christodoulou (Risk of Rain 1 and 2).",
-        "game_features": [],
-        "repack_features": [
-          "Based on The.Talos.Principle.2.Road.to.Elysium-RUNE scene ISO release: rune-the.talos.principle.2.road.to.elysium.iso (108,989,874,176 bytes)",
-          "Missing bonus soundtrack in MP3 format (295 MB) added, thanks to ClaimWinner!",
-          "Game version: v692680; Road to Elysium DLC is included and activated",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Selective Download feature: you may skip downloading and installing of bonus content (Artbook + Soundtrack) and main menu animated background videos",
-          "Smaller archive size (compressed from cumulative 101.8 to 67.6~70.2 GB, depending on selected components)",
-          "Installation IS SLOW and takes from one hour (on 24-threads CPU) up to 4 hours (on 4-threads CPU)",
-          "Installation timing shown in the beginning is pretty innacurate, it will become proper after ~30%",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: up to 103.5 GB",
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"

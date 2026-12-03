@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-03T20:04:19.319067+00:00",
+  "generated_at": "2026-12-03T20:05:11.651828+00:00",
   "source_pages": 828,
   "last_full_scan_at": "2026-12-03T15:31:48.857993+00:00",
   "games": [
@@ -16,7 +16,61 @@
         "2D",
         "Horror"
       ],
-      "repack_size": "N/A"
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/a5/c6/a5c6051c-36b1-4b76-b506-8179357445af.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a5/c6/a5c6051c-36b1-4b76-b506-8179357445af.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b9/3b/b93b9a52-4124-419c-b159-4264eb74e47a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b9/3b/b93b9a52-4124-419c-b159-4264eb74e47a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/e5/97/e597f946-1f4c-49c8-8ea1-d82967fbc215.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e5/97/e597f946-1f4c-49c8-8ea1-d82967fbc215.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/1b/70/1b70cdd0-5ad9-4009-99e9-e449a5bd48ef.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/1b/70/1b70cdd0-5ad9-4009-99e9-e449a5bd48ef.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/2e/b4/2eb42ea7-8552-4f39-a8d0-054b5a287dbb.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/2e/b4/2eb42ea7-8552-4f39-a8d0-054b5a287dbb.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/c5/8d/c58d9dc3-8cdd-4440-9c60-a23408de0244.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c5/8d/c58d9dc3-8cdd-4440-9c60-a23408de0244.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-03T20:05:11.649250+00:00",
+      "details": {
+        "description": "Take command of the cursed island colony of Resthaven after your niece disappears on the eve of a catastrophe. You must govern the town, allocate resources wisely, and decide who… or what… to trust.\nTrade and haggle with visiting merchants, upgrade businesses, and interrogate townsfolk who guard their secrets closely. Every decision will impact the colony’s prosperity and unlock new leads, opportunities, and risks.\nWhen interrogation and investigation alone aren’t enough, venture beyond the safety of Resthaven’s walls into the island’s wilds through branching card-driven expeditions. Build a deck of resource and companion cards to face unpredictable encounters and confront eldritch horrors.\nYour deck reflects your strategy: who you bring, what you carry, and how you prepare shape how expeditions unfold.\nThe cataclysm is just six days away. At the moment of destruction, the island’s fading guardian intervenes, sending you back to the moment of your arrival with all of your memories and experiences intact.\nEach time loop carries forward hard-earned advantages. Invest in permanent skill upgrades, and accept temporary boons from the island’s goddess, each offering powerful benefits balanced by grave consequences.\nEvery loop reveals new truths about Resthaven, the forces seeking to control the island’s power, and your niece’s true role in what’s unfolding. Interrogate over 25 fully voiced characters, each with their own motives, secrets, and shifting allegiances.\nMultiple major narrative paths and randomized expeditions ensure that each playthrough exposes different pieces of the puzzle. Only by mastering the game’s systems and winning over the people of Resthaven can you hope to break the curse.\nFeatures:\nA unique genre mashup: Curse of Resthaven combines investigation and interrogation with trading, town management, deck building, and roguelite elements.\nStrategic resource management: upgrade the town’s businesses and trade with visiting merchants to restore prosperity to the colony.\nThe hand you’re dealt: build your deck of resource and companion cards to undertake expeditions beyond the town’s walls to retrace Amalia’s steps and go toe-to-toe with the island’s horrors.\nExploit the timeloop: invest in skill upgrades, and accept the goddess’s blessing (buff/debuff) to advantage your next run.\nEldritch horror meets gothic intrigue: Unravel a darkly woven tale inspired by mythology, history, and cosmic dread.\nIt takes a village: interrogate 25+ fully voiced NPCs, each with their own motives and agendas.\nA metaphysical fork in the road: three main paths and randomly shuffled island expeditions mean that every playthrough will be different.\nRelentless beauty and creeping dread: a hand-drawn, graphic novel art style that brings Resthaven’s dark fantasy world to life.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Curse.of.Resthaven-RUNE ISO release: rune-curse.of.resthaven.iso (2,253,553,664 bytes)",
+          "Game version: v1.0.2354",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of bonus content (ArtBook, OST, ect.)",
+          "Significantly smaller archive size (compressed from 2.1 GB to 1.6/1.8 GB)",
+          "Installation takes 1-3 minutes (depending on your system and selected components)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 2.4 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-03T20:05:11.649250+00:00"
     },
     {
       "id": "aeterna-noctis",

@@ -1,9 +1,23 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-03T17:49:36.142298+00:00",
+  "generated_at": "2026-12-03T20:04:19.319067+00:00",
   "source_pages": 828,
   "last_full_scan_at": "2026-12-03T15:31:48.857993+00:00",
   "games": [
+    {
+      "id": "curse-of-resthaven",
+      "title": "Curse of Resthaven – v1.0.2354 + Bonus Content",
+      "source_url": "https://fitgirl-repacks.site/curse-of-resthaven/",
+      "image_url": "https://i6.imageban.ru/out/2026/12/03/48da97a8abf917ceec72f859271d6cee.jpg",
+      "post_date": "2026-12-03T23:01:50+03:00",
+      "genres": [
+        "Adventure",
+        "Side",
+        "2D",
+        "Horror"
+      ],
+      "repack_size": "N/A"
+    },
     {
       "id": "aeterna-noctis",
       "title": "Aeterna Noctis: Ultimate Edition – v3.11.0 + 6 DLCs/Bonuses",

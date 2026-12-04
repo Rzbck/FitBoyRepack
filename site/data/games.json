@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-04T02:01:49.970371+00:00",
+  "generated_at": "2026-12-04T02:02:31.259705+00:00",
   "source_pages": 828,
   "last_full_scan_at": "2026-12-03T15:31:48.857993+00:00",
   "games": [
@@ -17,7 +17,60 @@
         "3D",
         "Zombies"
       ],
-      "repack_size": "44.6 GB"
+      "repack_size": "44.6 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/e6/5f/e65f2037-a62c-4f13-94d7-0e07da65415e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e6/5f/e65f2037-a62c-4f13-94d7-0e07da65415e.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ab/1d/ab1d102d-92d4-4b2a-9ab6-0b6cc2adf671.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ab/1d/ab1d102d-92d4-4b2a-9ab6-0b6cc2adf671.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/2f/30/2f3001f0-a123-402b-ae0e-8687bf879b88.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/2f/30/2f3001f0-a123-402b-ae0e-8687bf879b88.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/70/ee/70ee2447-1e08-4b87-b9d1-9e952f444704.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/70/ee/70ee2447-1e08-4b87-b9d1-9e952f444704.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/15/90/15900ea8-b171-4744-9c25-1ca508104433.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/15/90/15900ea8-b171-4744-9c25-1ca508104433.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/0f/20/0f20687a-4b2b-46d4-9069-24200d7dc201.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/0f/20/0f20687a-4b2b-46d4-9069-24200d7dc201.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-04T02:02:31.258908+00:00",
+      "details": {
+        "description": "Load up your gun, Toxic Commando, and team up in a 4-player squad to send the Sludge God and its undead horde back to hell!\nGather a 4-player squad or jump in with fellow commandos online for pure co-op chaos. Revive fallen teammates, share ammo, cover each other’s backs, and laugh through the madness. When infected swarm from every angle, teamwork isn’t optional—it’s survival.\nUnleash hell with an arsenal of guns, grenades, and devastating powers as thousands of infected pour toward you in relentless waves. Powered by Saber’s Swarm Engine (World War Z, Warhammer 40,000: Space Marine 2), the horde never stops—and neither should your trigger finger.\nSearch for vehicles scattered across semi-open maps and tear through the wasteland. Each ride feels unique: some pack serious firepower or special abilities; others come with handy tools like winches. Find what fits your squad, then floor it through the hordes for that pure rush of power and satisfaction—nothing beats turning zombies into roadkill.",
+        "game_features": [],
+        "repack_features": [
+          "Based on John.Carpenters.Toxic.Commando-RUNE ISO release: rune-john.carpenters.toxic.commando.iso (62,588,485,632 bytes)",
+          "Game version: v4.0; 3 DLCs (Leon’s Secret Stash, Cosmetic Pack 1, Cosmetic Pack 2) are included and activated. Pass DLCs are not real DLCs hence not listed",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Smaller archive size (compressed from 58.3 to 44.6 GB)",
+          "Installation takes 13-45 minutes (depending on your system, mostly on your drive speed)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 62.4 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-04T02:02:31.258908+00:00"
     },
     {
       "id": "the-talos-principle-2",

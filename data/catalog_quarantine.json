@@ -2575,6 +2575,16 @@
       "action": "excluded-new"
     },
     {
+      "id": "session-skate-sim-repack-updated-5",
+      "title": "Session: Skate Sim Repack Updated",
+      "source_url": "https://fitgirl-repacks.site/session-skate-sim-repack-updated-5/",
+      "classification": "non_game",
+      "reason": "repack-update-post",
+      "score": 0,
+      "signals": [],
+      "action": "excluded-new"
+    },
+    {
       "id": "shadow-warrior-2-patch-v1-1-2-0",
       "title": "Shadow Warrior 2 Patch to v1.1.2.0",
       "source_url": "https://fitgirl-repacks.site/shadow-warrior-2-patch-v1-1-2-0/",
@@ -9351,8 +9361,10 @@
       "source_url": "https://fitgirl-repacks.site/updates-digest-for-november-29-2026/",
       "classification": "non_game",
       "reason": "updates-digest",
-      "score": 1,
+      "score": 7,
       "signals": [
+        "genres",
+        "repack-size",
         "image"
       ],
       "action": "excluded-new"

@@ -1,9 +1,24 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-03T23:57:46.091526+00:00",
+  "generated_at": "2026-12-04T02:01:49.970371+00:00",
   "source_pages": 828,
   "last_full_scan_at": "2026-12-03T15:31:48.857993+00:00",
   "games": [
+    {
+      "id": "john-carpenters-toxic-commando",
+      "title": "John Carpenter’s Toxic Commando – Blood Edition, v4.0 + 3 DLCs",
+      "source_url": "https://fitgirl-repacks.site/john-carpenters-toxic-commando/",
+      "image_url": "https://i8.imageban.ru/out/2026/12/04/f0bd346a654733717ab7367c606b8047.jpg",
+      "post_date": "2026-12-04T05:00:25+03:00",
+      "genres": [
+        "Action",
+        "Shooter",
+        "First-person",
+        "3D",
+        "Zombies"
+      ],
+      "repack_size": "44.6 GB"
+    },
     {
       "id": "the-talos-principle-2",
       "title": "The Talos Principle 2: Deluxe Edition, v791437 + 4 DLCs/Bonuses",

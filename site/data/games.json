@@ -1,9 +1,24 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-04T20:26:04.050152+00:00",
+  "generated_at": "2026-12-04T21:59:29.704061+00:00",
   "source_pages": 828,
   "last_full_scan_at": "2026-12-04T15:43:09.460257+00:00",
   "games": [
+    {
+      "id": "winx-club-moonlight-quest",
+      "title": "Winx Club: Moonlight Quest – v1.0.2.16 + DLC",
+      "source_url": "https://fitgirl-repacks.site/winx-club-moonlight-quest/",
+      "image_url": "https://i3.imageban.ru/out/2026/12/04/c7e7e623eb13f2235c8975257a172576.jpg",
+      "post_date": "2026-12-05T00:58:38+03:00",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Open world",
+        "Third-person",
+        "3D"
+      ],
+      "repack_size": "2.2 GB"
+    },
     {
       "id": "session-skate-sim",
       "title": "Session: Skate Sim – Year One & Two Edition, v1.0.6.49 + 10 DLCs",

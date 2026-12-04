@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-04T21:59:29.704061+00:00",
+  "generated_at": "2026-12-04T22:00:25.351478+00:00",
   "source_pages": 828,
   "last_full_scan_at": "2026-12-04T15:43:09.460257+00:00",
   "games": [
@@ -17,7 +17,60 @@
         "Third-person",
         "3D"
       ],
-      "repack_size": "2.2 GB"
+      "repack_size": "2.2 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/16/0f/160fdc74-938e-4bf3-b2eb-ed3437cee78a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/16/0f/160fdc74-938e-4bf3-b2eb-ed3437cee78a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/0e/cf/0ecf37df-ab6b-4dc9-a456-9aa129a1a5ea.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/0e/cf/0ecf37df-ab6b-4dc9-a456-9aa129a1a5ea.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/de/69/de69a7fb-a90c-4294-99bb-f64991fa395c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/de/69/de69a7fb-a90c-4294-99bb-f64991fa395c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a5/5a/a55a4802-5af4-49e6-85c1-157f38740f0f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a5/5a/a55a4802-5af4-49e6-85c1-157f38740f0f.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/83/55/835504e7-b20d-45f9-bf92-04f3e7cabea9.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/83/55/835504e7-b20d-45f9-bf92-04f3e7cabea9.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/73/c9/73c98e0a-6640-4b18-85df-20d42ecb1cb6.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/73/c9/73c98e0a-6640-4b18-85df-20d42ecb1cb6.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-04T22:00:25.350081+00:00",
+      "details": {
+        "description": "SPREAD YOUR WINGS AND ENTER THE MAGIC DIMENSION!\nFly into a brand-new adventure in the Winx Club universe! Play as Bloom and dive into a magical world inspired by the series, full of iconic locations, mysteries, and secrets to discover.TRANSFORM. TAKE FLIGHT. EXPLORE.\nTransform at will, spread your wings, and fly freely across the open world.\nRediscover iconic locations from the series, such as Alfea, Cloud Tower, Red Fountain, and Magix City.\nOn the ground and in the air, search for the secrets of the Magic Dimension.\nEXPERIENCE AN ALL-NEW WINX STORY\nThe spectacular Festival of the 100 Moons was meant to be an unforgettable celebration… until everything goes wrong. A mysterious threat looms over the Magic Dimension.\nExplore the world, master your magical powers, fight epic battles, and reunite with iconic Winx Club characters in an adventure created especially for the game.\nTAKE ON 32 CHALLENGES WITH YOUR FAVORITE CHARACTERS\nExtend the adventure beyond the main quest with 32 challenges across 4 game modes to enjoy with family and friends.\nUnlock up to 24 playable characters from the Winx Club universe and play as your favorite heroines and heroes in a host of magical challenges.\nThe Magic Dimension awaits. Transform, take flight, and write a brand-new Winx adventure!",
+        "game_features": [],
+        "repack_features": [
+          "Based on Winx.Club.Moonlight.Quest-RUNE ISO release: rune-winx.club.moonlight.quest.iso (3,473,375,232 bytes)",
+          "Game version: v1.0.2.16; Bloom Cardix Transformation Skin DLC is included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 3.2 to 2.2 GB)",
+          "Installation takes 1-3 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 7.1 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-04T22:00:25.350081+00:00"
     },
     {
       "id": "session-skate-sim",

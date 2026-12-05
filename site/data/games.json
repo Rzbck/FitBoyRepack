@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-05T23:53:20.885656+00:00",
+  "generated_at": "2026-12-05T23:54:21.085893+00:00",
   "source_pages": 829,
   "last_full_scan_at": "2026-12-05T15:51:17.161844+00:00",
   "games": [
@@ -16,7 +16,61 @@
         "Third-person",
         "3D"
       ],
-      "repack_size": "13.1 GB"
+      "repack_size": "13.1 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/de/37/de37ec52-5b43-4ca2-b5f7-f1c9fbab43d6.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/de/37/de37ec52-5b43-4ca2-b5f7-f1c9fbab43d6.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/fd/03/fd03ffde-a1bd-4ed6-be32-42889dfca2d1.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/fd/03/fd03ffde-a1bd-4ed6-be32-42889dfca2d1.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/e8/eb/e8ebdd64-5965-45d4-8a6b-e66f7cc3c498.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e8/eb/e8ebdd64-5965-45d4-8a6b-e66f7cc3c498.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/1a/eb/1aebb782-f589-4aea-9d77-74e4a2842951.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/1a/eb/1aebb782-f589-4aea-9d77-74e4a2842951.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/3b/91/3b91b3df-336e-40f2-ae07-bb8c40e8c357.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/3b/91/3b91b3df-336e-40f2-ae07-bb8c40e8c357.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/8f/29/8f29bed4-cdb2-4b62-81f2-3fbc5b745a40.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/8f/29/8f29bed4-cdb2-4b62-81f2-3fbc5b745a40.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-05T23:54:21.083903+00:00",
+      "details": {
+        "description": "The Corrosion, a plague of unparalleled proportions, has already ravaged the Astryan continent. On the other side of the world, the continent of Avaris and its nomadic peoples, so far spared from this abomination, now stand on the brink of extinction.\nEline, an itinerant Soul Whisperer, travels through the nomadic camps of Avaris to bring spiritual peace to the survivors while relentlessly fighting the horrors that are devouring their once-lush lands. Following a strange encounter, a dire power awakens within her, one that could well end this apocalypse: controlling the Corrosion in her own body.\nBut saving a world already condemned is no easy task. With the help of Ysoris, her unlikely mentor, and Kanta, shaman-prince of a tribe decimated by the Corrosion, Eline must overcome the terrible adversaries who oppose her.\nUnleash spectacular combos\nby alternating between rapid strikes and devastating techniques to dominate your opponents\nYour allies are the key to victory:\nuse their skills wisely to weaken your opponents, inflict elemental damage at tactical moments, and destroy body parts of certain enemies\nLet rage consume you and transform into a Black Beast\nto deliver overwhelming blows and chain together merciless executions\nUnlock new combos, techniques, and passive skills\nas you progress\nExplore the continent of Avaris in the grip of the Corrosion –\nDiscover rich environments with vibrant colors and watch the plague ravage these enchanting landscapes, transforming places you have previously visited into new areas to explore\nRide a Nekaroo –\nMount this faithful feline creature to travel the expanses of the world before you and take advantage of its agility to access out-of-reach areas\nEnjoy stunning visuals inspired by Japanese animation –\nDiscover or rediscover the world of Heryon through Avaris, a colorful and shimmering continent brought to life with Unreal Engine 5.\nA gripping epic with no fillers –\nExperience an original narrative where every quest is meaningful and brings new elements to the story, the characters, or their relationships.\nDive into an emotional journey –\nTravel across a continent of nomadic civilizations forced to migrate to escape the Corrosion and build relationships with inhabitants who have chosen to await death by celebrating life.\nA story written in collaboration with Sawako Natori\n, writer of games such as Tales of Eternia™, NieR Replicant™, Drakengard™, and Drakengard 3™\nWhether you’re exploring the vast expanses of the Avaris continent or facing relentless corroded adversaries, let yourself be carried away by a dynamic and adaptive original soundtrack composed by the talented\nCédric Menendez\n.\nThis musical odyssey is enriched by exceptional collaborations, featuring:\nThe enchanting voices of\nEmi Evans\n(NieR Automata™) and\nMarion Schneider\n(Edge of Eternity™)\nFour compositions by\nMariam Abounnasr\n(Xenoblade Chronicles 3™)\nA final theme composed by\nYasunori Mitsuda\n(Chrono Trigger®, Xenoblade Chronicles™, Sea of Stars)\nAn immersive soundtrack that accompanies every moment of your adventure, right up to its climax.\nIncluded DLCs:\nFrench History Costume Pack\nLegacy Costume Pack\nNekaroo Costume Pack\nDigital Soundtrack\nDigital Artbook",
+        "game_features": [],
+        "repack_features": [
+          "Based on Edge.of.Memories-RUNE ISO release: rune-edge.of.memories.iso (27,636,957,184 bytes)",
+          "5 DLCs are included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "Bonus OST in FLAC format ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of Japanese voiceovers, useless PDB debugging files and bonus content (ArtBook + OST in MP3 format)",
+          "Significantly smaller archive size (compressed from 25.7 to 13.1~14.3 GB, depending on selected components)",
+          "Installation takes 9-30 minutes (depending on your system and selected components)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 50.8 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-05T23:54:21.083903+00:00"
     },
     {
       "id": "dreadful-river",

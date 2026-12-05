@@ -1,9 +1,76 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-05T18:24:42.833905+00:00",
+  "generated_at": "2026-12-05T19:40:22.882783+00:00",
   "source_pages": 829,
   "last_full_scan_at": "2026-12-05T15:51:17.161844+00:00",
   "games": [
+    {
+      "id": "minecraft-dungeons-2",
+      "title": "Minecraft Dungeons II – v1.2.2.0 + 3 DLCs",
+      "source_url": "https://fitgirl-repacks.site/minecraft-dungeons-2/",
+      "image_url": "https://i2.imageban.ru/out/2026/10/03/f5402ee5e09a038294a1823a223b0f8e.jpg",
+      "post_date": "2026-12-05T22:10:03+03:00",
+      "genres": [
+        "RPG",
+        "Action RPG",
+        "Content randomization",
+        "3D"
+      ],
+      "repack_size": "8.1 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/a4/a6/a4a67439-7d92-4026-9ca2-700e06f0b41e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a4/a6/a4a67439-7d92-4026-9ca2-700e06f0b41e.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/0e/d7/0ed7d7bb-2a95-4b2c-b93f-cbb129848b93.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/0e/d7/0ed7d7bb-2a95-4b2c-b93f-cbb129848b93.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/79/47/79477e52-0ba0-420f-9bcf-017a9e576ae6.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/79/47/79477e52-0ba0-420f-9bcf-017a9e576ae6.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/d5/44/d544bc71-2a3d-4c96-8817-d466d1a273a1.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d5/44/d544bc71-2a3d-4c96-8817-d466d1a273a1.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a7/91/a791e353-a52a-4f9c-b9cf-86950923b459.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a7/91/a791e353-a52a-4f9c-b9cf-86950923b459.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/02/81/0281fdf5-42ef-4861-ba22-733bf94992d2.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/02/81/0281fdf5-42ef-4861-ba22-733bf94992d2.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-03T19:52:19.003057+00:00",
+      "details": {
+        "description": "Minecraft Dungeons II is here with more action, more loot, and more adventure. Step through the rift and fight where no hero has been before: the Sift, an uncharted dimension teeming with threats, mysteries, and breathtaking beauty. Gear up and customize your playstyle to face your toughest enemies yet in explosive battles. Brave the unknown as a lone hero, team up with friends in couch, online and mixed co-op, or find allies through matchmaking. The illagers’ plot is already underway, and their cruelty is only matched by their power. Stop them – or lose the Overworld to their corruption.\nFight against a new, challenging threat that puts your combat skills to the test like never before\nExplore the Sift, a new dimension in the Minecraft universe, for the first time\nExperience an all-new chapter in the Minecraft Dungeons saga that takes you across the Overworld… and beyond\nCraft the perfect hero with legendary gear, including a wide range of weapons, armour, and artifacts\nTeam up with new and old friends in a party of up to four players and smash your foes with the power of teamwork",
+        "game_features": [],
+        "repack_features": [
+          "Based on Minecraft.Dungeons.II-RUNE ISO release: rune-minecraft.dungeons.ii.iso (9,279,799,296 bytes)",
+          "Game version: MS Store v1.1.1.0; Soul Pack & Hero Pack DLCs are included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Slightly smaller archive size (compressed from 8.6 to 8.2 GB)",
+          "Installation takes 1-2 minutes",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 8.9 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-03T19:52:19.003057+00:00"
+    },
     {
       "id": "after-the-wane",
       "title": "After the Wane + Bonus OST",
@@ -21568,73 +21635,6 @@
       },
       "details_version": 1,
       "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
-    },
-    {
-      "id": "minecraft-dungeons-2",
-      "title": "Minecraft Dungeons II – v1.1.1.0 + 2 DLCs [Monkey Repack]",
-      "source_url": "https://fitgirl-repacks.site/minecraft-dungeons-2/",
-      "image_url": "https://i2.imageban.ru/out/2026/10/03/f5402ee5e09a038294a1823a223b0f8e.jpg",
-      "post_date": "2026-10-03T21:52:03+03:00",
-      "genres": [
-        "RPG",
-        "Action RPG",
-        "Content randomization",
-        "3D"
-      ],
-      "repack_size": "8.2 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/a4/a6/a4a67439-7d92-4026-9ca2-700e06f0b41e.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/a4/a6/a4a67439-7d92-4026-9ca2-700e06f0b41e.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/0e/d7/0ed7d7bb-2a95-4b2c-b93f-cbb129848b93.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/0e/d7/0ed7d7bb-2a95-4b2c-b93f-cbb129848b93.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/79/47/79477e52-0ba0-420f-9bcf-017a9e576ae6.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/79/47/79477e52-0ba0-420f-9bcf-017a9e576ae6.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/d5/44/d544bc71-2a3d-4c96-8817-d466d1a273a1.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/d5/44/d544bc71-2a3d-4c96-8817-d466d1a273a1.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/a7/91/a791e353-a52a-4f9c-b9cf-86950923b459.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/a7/91/a791e353-a52a-4f9c-b9cf-86950923b459.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/02/81/0281fdf5-42ef-4861-ba22-733bf94992d2.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/02/81/0281fdf5-42ef-4861-ba22-733bf94992d2.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-03T19:52:19.003057+00:00",
-      "details": {
-        "description": "Minecraft Dungeons II is here with more action, more loot, and more adventure. Step through the rift and fight where no hero has been before: the Sift, an uncharted dimension teeming with threats, mysteries, and breathtaking beauty. Gear up and customize your playstyle to face your toughest enemies yet in explosive battles. Brave the unknown as a lone hero, team up with friends in couch, online and mixed co-op, or find allies through matchmaking. The illagers’ plot is already underway, and their cruelty is only matched by their power. Stop them – or lose the Overworld to their corruption.\nFight against a new, challenging threat that puts your combat skills to the test like never before\nExplore the Sift, a new dimension in the Minecraft universe, for the first time\nExperience an all-new chapter in the Minecraft Dungeons saga that takes you across the Overworld… and beyond\nCraft the perfect hero with legendary gear, including a wide range of weapons, armour, and artifacts\nTeam up with new and old friends in a party of up to four players and smash your foes with the power of teamwork",
-        "game_features": [],
-        "repack_features": [
-          "Based on Minecraft.Dungeons.II-RUNE ISO release: rune-minecraft.dungeons.ii.iso (9,279,799,296 bytes)",
-          "Game version: MS Store v1.1.1.0; Soul Pack & Hero Pack DLCs are included and activated",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Slightly smaller archive size (compressed from 8.6 to 8.2 GB)",
-          "Installation takes 1-2 minutes",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 8.9 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-03T19:52:19.003057+00:00"
     },
     {
       "id": "reus-2",

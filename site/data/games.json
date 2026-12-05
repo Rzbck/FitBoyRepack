@@ -1,9 +1,22 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-05T15:51:17.161844+00:00",
+  "generated_at": "2026-12-05T18:23:54.883369+00:00",
   "source_pages": 829,
   "last_full_scan_at": "2026-12-05T15:51:17.161844+00:00",
   "games": [
+    {
+      "id": "after-the-wane",
+      "title": "After the Wane + Bonus OST",
+      "source_url": "https://fitgirl-repacks.site/after-the-wane/",
+      "image_url": "https://i8.imageban.ru/out/2026/12/05/3f7a1ccb7496415b076dbfbf07d957c2.jpg",
+      "post_date": "2026-12-05T21:21:12+03:00",
+      "genres": [
+        "Adventure",
+        "Side",
+        "2D"
+      ],
+      "repack_size": "N/A"
+    },
     {
       "id": "the-adventures-of-elliot-the-millennium-tales",
       "title": "The Adventures of Elliot: The Millennium Tales – Digital Deluxe Edition, Build 24233709 (Denuvoless) + 9 DLCs/Unlocks",

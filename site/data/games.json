@@ -1,9 +1,23 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-05T23:17:11.397393+00:00",
+  "generated_at": "2026-12-05T23:53:20.885656+00:00",
   "source_pages": 829,
   "last_full_scan_at": "2026-12-05T15:51:17.161844+00:00",
   "games": [
+    {
+      "id": "edge-of-memories",
+      "title": "Edge of Memories: Deluxe Edition + 5 DLCs/Bonuses",
+      "source_url": "https://fitgirl-repacks.site/edge-of-memories/",
+      "image_url": "https://i5.imageban.ru/out/2026/12/06/b56a4b098068ffbe52d9704020066349.jpg",
+      "post_date": "2026-12-06T02:49:16+03:00",
+      "genres": [
+        "RPG",
+        "Action RPG",
+        "Third-person",
+        "3D"
+      ],
+      "repack_size": "13.1 GB"
+    },
     {
       "id": "dreadful-river",
       "title": "Dreadful River – v1.1.1.0 + Bonus OST",

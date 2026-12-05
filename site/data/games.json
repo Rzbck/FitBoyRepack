@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-05T21:59:34.440491+00:00",
+  "generated_at": "2026-12-05T22:00:32.572384+00:00",
   "source_pages": 829,
   "last_full_scan_at": "2026-12-05T15:51:17.161844+00:00",
   "games": [
@@ -16,7 +16,65 @@
         "Side",
         "3D"
       ],
-      "repack_size": "14.3 GB"
+      "repack_size": "14.3 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/91/81/91814bb9-c2d1-4eea-bfba-2f04fec66848.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/91/81/91814bb9-c2d1-4eea-bfba-2f04fec66848.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/7f/f2/7ff20229-6ded-4a8c-950c-670f4d0d0a5f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/7f/f2/7ff20229-6ded-4a8c-950c-670f4d0d0a5f.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/6f/2b/6f2b2d8f-fd74-4b30-8722-fa7033ce7b54.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/6f/2b/6f2b2d8f-fd74-4b30-8722-fa7033ce7b54.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a8/50/a850b569-318a-4872-9764-ea637f9782c5.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a8/50/a850b569-318a-4872-9764-ea637f9782c5.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/2f/d4/2fd4ce00-0e0e-4d07-bf3d-da6bfc7426b8.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/2f/d4/2fd4ce00-0e0e-4d07-bf3d-da6bfc7426b8.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/3b/38/3b38845a-35ef-49ff-bad2-6afe56d254df.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/3b/38/3b38845a-35ef-49ff-bad2-6afe56d254df.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-05T22:00:32.570534+00:00",
+      "details": {
+        "description": "Embark on a bold reimagining of the acclaimed platformer, filled with new content and narrative twists. When a shadowy villain spreads corruption across the Glade of Dreams, journey through its charming worlds solo or in up to 4‑player couch co‑op in a fast‑paced, side‑scrolling adventure where every stumble and surprise adds to the delightful chaos.\nLeap, glide, and punch your way through worlds bursting with charm and delightful surprises. Craving a change of pace? Dive into unforgettable musical stages, where every move must sync with the beat for a rhythm‑powered thrill.\nImmerse yourself in a world brimming with life, reimagined with stunning visuals. A rich selection of iconic levels returns alongside a mysterious sixth realm and 4 new musical stages. Saddle up for epic dragon rides and test your skills in the Cave of Trials.\nJoin Rayman and his friends on their most ambitious adventure yet, facing a new foe stirring trouble from the underworld. Voiced cinematics and an expanded soundtrack by Christophe Héral and Grant Kirkhope bring the journey to life, blending original themes with new compositions.\nPlay the entire adventure in up to 4-player couch co-op, racing for Lums or knocking each other off to claim every last Teensy. Kung Foot also returns with improved controls, power-ups, and customizable rules for hours of frantic competition.\n(Re)discover the platforming classic, now featuring 4K visuals, new collectibles and rewards, plus a range of quality-of-life improvements.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Ubisoft release: 29.1 GB",
+          "Hypervisor Bypass (INTEL & AMD) by ARTIFACT + demde’s Uplay r2 emu applied over",
+          "CrackFix by Lumi_ & SaveFix by csthrowaway added",
+          "Many antiviruses, including Windows Defender are now marking HV files as rootkits, rendering games unplayable. To avoid it either turn off AV completely, or add source/target installation folders to exclusions",
+          "VBS.cmd script v1.9 added",
+          "Custom launcher added for easier HV steps processing",
+          "If you have “Initialization error 5” error in launch, copy “version.dll” from “_CrackFix” folder to the game root",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 29.1 to 14.3 GB)",
+          "Installation takes 10-35 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 29.1 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 4 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-05T22:00:32.570534+00:00"
     },
     {
       "id": "minecraft-dungeons-2",

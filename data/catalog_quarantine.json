@@ -744,6 +744,16 @@
       "action": "excluded-new"
     },
     {
+      "id": "dreadful-river-repack-updated",
+      "title": "Dreadful River Repack Updated",
+      "source_url": "https://fitgirl-repacks.site/dreadful-river-repack-updated/",
+      "classification": "non_game",
+      "reason": "repack-update-post",
+      "score": 0,
+      "signals": [],
+      "action": "excluded-new"
+    },
+    {
       "id": "dungeon-defenders-repack-updated-10",
       "title": "Dungeon Defenders Repack Updated",
       "source_url": "https://fitgirl-repacks.site/dungeon-defenders-repack-updated-10/",

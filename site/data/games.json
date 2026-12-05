@@ -1,9 +1,88 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-05T22:00:32.572384+00:00",
+  "generated_at": "2026-12-05T23:17:11.397393+00:00",
   "source_pages": 829,
   "last_full_scan_at": "2026-12-05T15:51:17.161844+00:00",
   "games": [
+    {
+      "id": "dreadful-river",
+      "title": "Dreadful River – v1.1.1.0 + Bonus OST",
+      "source_url": "https://fitgirl-repacks.site/dreadful-river/",
+      "image_url": "https://i7.imageban.ru/out/2026/03/02/f48f6d6d42802e5002849040cec09af7.jpg",
+      "post_date": "2026-12-06T01:30:58+03:00",
+      "genres": [
+        "Action",
+        "Content randomization",
+        "Item crafting",
+        "3D"
+      ],
+      "repack_size": "6.6 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/16/12/1612f387-727e-4709-9767-b7d6d857fc9a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/16/12/1612f387-727e-4709-9767-b7d6d857fc9a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b6/19/b619fe8a-8d5b-4fbd-bf14-26af1fab933b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b6/19/b619fe8a-8d5b-4fbd-bf14-26af1fab933b.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/8c/d5/8cd50c07-537a-4d09-b8f4-59a5d1c912e1.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/8c/d5/8cd50c07-537a-4d09-b8f4-59a5d1c912e1.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/c3/b6/c3b63fa2-a1e9-4361-9e8c-5a0927d6625a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c3/b6/c3b63fa2-a1e9-4361-9e8c-5a0927d6625a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/6a/18/6a1851e9-2340-4dd2-94ca-dfdad10b8176.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/6a/18/6a1851e9-2340-4dd2-94ca-dfdad10b8176.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ac/16/ac16bb26-d72c-45d0-9a45-c327cc303268.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ac/16/ac16bb26-d72c-45d0-9a45-c327cc303268.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
+      "details": {
+        "description": "An unknown sickness spreading throughout the realm, you set sail down the river to find a cure. When word about the existence of old and otherworldly stones reach your ear, collecting every last one of them becomes a great shimmer of hope.\nDefend your party and survive against your adversaries who are prepared to ambush you at any moment to destroy all hopes of salvation. All sorts of creatures’ prey upon you in dark dungeons while wild animal or dreads hunt you in bright daylight. To face this many challenges the bravest soldiers your pouch has to offer stand by your side.\nImprove your chance of survival by improving their abilities and gear, find powerful allies and explore mysteries along the shores. Gather important resources and trade with townsfolk.\nUncover the truth behind the legends surrounding the ‘Tales of the fallen Stars’. On the search for a cure, you maybe even find the course for the strange smell above the water. Utilize everything in your grasps and save your Kingdom.",
+        "game_features": [
+          "Explore the vast winding river",
+          "Steer the raft along the river and its ever changing scenery. Watch your supplies and keep your guard while the weather and the cycle of day and night will affect your view. With each run of the game, the river will have a new course and lead you through different landscapes.",
+          "Fight enemies and protect the crown",
+          "Your raft will be attacked from the shores and on the water. Defend your vessel and its crew against archers, javelin throwers, spellcasters and many more threats. Choose the right tactics and decide if you want to charge enemies or quietly evade them by floating ahead while they’re sleeping.",
+          "Acquire items and improve your equipment",
+          "Pick up flotsam, collect drops from defeated enemies or purchase items in settlements along the river. Merchants will have different selections, prices, trading choices and unique items.",
+          "Upgrade your vessel",
+          "Increase crew capacity and add siege engines to your raft.",
+          "Manage and hire new crew members",
+          "Manage your crew members and improve their strength. Stop your raft at settlements and mercenary camps. Hire crew members such as Archers, Mages, Spearman and more. Also discover new crew member classes on your journey.",
+          "Earn battle experience",
+          "By conquering forts, clearing dungeons and mines, sinking ships or fighting on land, you earn fight experience you can use to improve your crew abilities."
+        ],
+        "repack_features": [
+          "Based on Dreadful.River-RUNE ISO release: rune-dreadful.river.iso (11,469,225,984 bytes)",
+          "Game version: v1.0.0",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 10.7 to 6.9 GB)",
+          "Installation takes 5-17 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 10.9 GB",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
+    },
     {
       "id": "rayman-legends-retold",
       "title": "Rayman Legends Retold + CrackFix + SaveFix",
@@ -89744,85 +89823,6 @@
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: 4.6 GB",
           "Language can be changed in game settings",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
-    },
-    {
-      "id": "dreadful-river",
-      "title": "Dreadful River – v1.0.0",
-      "source_url": "https://fitgirl-repacks.site/dreadful-river/",
-      "image_url": "https://i7.imageban.ru/out/2026/03/02/f48f6d6d42802e5002849040cec09af7.jpg",
-      "post_date": "2026-03-02T22:12:58+03:00",
-      "genres": [
-        "Action",
-        "Content randomization",
-        "Item crafting",
-        "3D"
-      ],
-      "repack_size": "6.9 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/16/12/1612f387-727e-4709-9767-b7d6d857fc9a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/16/12/1612f387-727e-4709-9767-b7d6d857fc9a.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/b6/19/b619fe8a-8d5b-4fbd-bf14-26af1fab933b.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/b6/19/b619fe8a-8d5b-4fbd-bf14-26af1fab933b.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/8c/d5/8cd50c07-537a-4d09-b8f4-59a5d1c912e1.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/8c/d5/8cd50c07-537a-4d09-b8f4-59a5d1c912e1.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/c3/b6/c3b63fa2-a1e9-4361-9e8c-5a0927d6625a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/c3/b6/c3b63fa2-a1e9-4361-9e8c-5a0927d6625a.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/6a/18/6a1851e9-2340-4dd2-94ca-dfdad10b8176.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/6a/18/6a1851e9-2340-4dd2-94ca-dfdad10b8176.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/ac/16/ac16bb26-d72c-45d0-9a45-c327cc303268.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/ac/16/ac16bb26-d72c-45d0-9a45-c327cc303268.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
-      "details": {
-        "description": "An unknown sickness spreading throughout the realm, you set sail down the river to find a cure. When word about the existence of old and otherworldly stones reach your ear, collecting every last one of them becomes a great shimmer of hope.\nDefend your party and survive against your adversaries who are prepared to ambush you at any moment to destroy all hopes of salvation. All sorts of creatures’ prey upon you in dark dungeons while wild animal or dreads hunt you in bright daylight. To face this many challenges the bravest soldiers your pouch has to offer stand by your side.\nImprove your chance of survival by improving their abilities and gear, find powerful allies and explore mysteries along the shores. Gather important resources and trade with townsfolk.\nUncover the truth behind the legends surrounding the ‘Tales of the fallen Stars’. On the search for a cure, you maybe even find the course for the strange smell above the water. Utilize everything in your grasps and save your Kingdom.",
-        "game_features": [
-          "Explore the vast winding river",
-          "Steer the raft along the river and its ever changing scenery. Watch your supplies and keep your guard while the weather and the cycle of day and night will affect your view. With each run of the game, the river will have a new course and lead you through different landscapes.",
-          "Fight enemies and protect the crown",
-          "Your raft will be attacked from the shores and on the water. Defend your vessel and its crew against archers, javelin throwers, spellcasters and many more threats. Choose the right tactics and decide if you want to charge enemies or quietly evade them by floating ahead while they’re sleeping.",
-          "Acquire items and improve your equipment",
-          "Pick up flotsam, collect drops from defeated enemies or purchase items in settlements along the river. Merchants will have different selections, prices, trading choices and unique items.",
-          "Upgrade your vessel",
-          "Increase crew capacity and add siege engines to your raft.",
-          "Manage and hire new crew members",
-          "Manage your crew members and improve their strength. Stop your raft at settlements and mercenary camps. Hire crew members such as Archers, Mages, Spearman and more. Also discover new crew member classes on your journey.",
-          "Earn battle experience",
-          "By conquering forts, clearing dungeons and mines, sinking ships or fighting on land, you earn fight experience you can use to improve your crew abilities."
-        ],
-        "repack_features": [
-          "Based on Dreadful.River-RUNE ISO release: rune-dreadful.river.iso (11,469,225,984 bytes)",
-          "Game version: v1.0.0",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Significantly smaller archive size (compressed from 10.7 to 6.9 GB)",
-          "Installation takes 5-17 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 10.9 GB",
-          "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },

@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-05T18:23:54.883369+00:00",
+  "generated_at": "2026-12-05T18:24:42.833905+00:00",
   "source_pages": 829,
   "last_full_scan_at": "2026-12-05T15:51:17.161844+00:00",
   "games": [
@@ -15,7 +15,60 @@
         "Side",
         "2D"
       ],
-      "repack_size": "N/A"
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/5b/fe/5bfe6c31-1079-4c6d-9ea3-36c122ce7a61.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/5b/fe/5bfe6c31-1079-4c6d-9ea3-36c122ce7a61.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/14/08/14087a0d-848e-41bf-ad31-9fe9dd1d3815.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/14/08/14087a0d-848e-41bf-ad31-9fe9dd1d3815.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/6e/a3/6ea3372c-7435-49d0-bfe9-d3e8690104ff.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/6e/a3/6ea3372c-7435-49d0-bfe9-d3e8690104ff.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/e6/06/e606ca2a-3353-4ee4-87e3-a4355e5bb951.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e6/06/e606ca2a-3353-4ee4-87e3-a4355e5bb951.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/22/f6/22f6baeb-214c-461c-810f-fdd2a83cdac4.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/22/f6/22f6baeb-214c-461c-810f-fdd2a83cdac4.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/77/3f/773f3f4a-7e4f-4db3-959f-421c1e51f6c5.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/77/3f/773f3f4a-7e4f-4db3-959f-421c1e51f6c5.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-05T18:24:42.831379+00:00",
+      "details": {
+        "description": "The new interactive graphic novel by the creators of\nAlong the Edge\nand\nAcross the Grooves\n.\nWhen Lena arrives in the capital, her objectives are clear: to take her place in the ruthless world of dance and to understand why her mother, also a dancer, abandoned her at birth. However, her arrival pitches her into a rivalry between two opposing worlds: on one side, Deborah and her elitist dance company entrenched within a theater with an uncanny atmosphere. On the other, Fernand, an enigmatic figure who watches over the fiercely independent local scene.\nAs Lena digs into the silence around her heritage, cracks begin to form in her reality. Coincidences become troubling, the strange becomes a part of daily life… and on the top of everything, there’s this voice. A presence lodged in her mind, that only Lena can hear. A presence that’s no longer content to simply observe.\nIn\nAfter the Wane\n, each dialog offers choices that redefine Lena’s trajectory, her personality, and even the nature of her story itself:\nThree paths, three realities\n: submit to the ferocious discipline of a prestigious dance company, find your tribe in the heart of a wholesome collective, or follow your own path by diving into the occult.\nCooperate with or resist the mysterious voice\n: is this presence in Lena’s mind a protective ally, a buried secret, or an ancient and dangerous entity? The way you interact with them will change your perspective on the plot.\nLove, passion, and sacrifice\n: between the pressure of auditions, fragile friendships, and several possible romantic interests, everything has a price. Will you sacrifice your loved ones on the altar of your art or will you let your feelings redefine your priorities?\nA story with deep branching paths\n: with multiple narrative routes and radically different endings, one game won’t be enough to reveal all the mysteries of the story. Try again to unlock all the achievements and see all the endings of the game.\nThe art of rotoscoping\n: feel the physical and emotional intensity of the choreographies thanks to animated scenes, entirely drawn frame by frame.\nA comic book that comes alive\n: dive into hundreds of original illustrations, painted without any generative AI prompt, where every setting and every character expression tells a story.\nAn ever-evolving orchestral soundtrack\n: composed and recorded specially for the game with real instruments, the music reacts dynamically to your decisions.",
+        "game_features": [],
+        "repack_features": [
+          "Based on After.the.Wane-TENOKE ISO release: tenoke-after.the.wane.iso (2,729,613,312 bytes)",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of bonus OST",
+          "Significantly smaller archive size (compressed from 2.5 to 1.6/2 GB)",
+          "Installation takes 2-5 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 2.5 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-05T18:24:42.831379+00:00"
     },
     {
       "id": "the-adventures-of-elliot-the-millennium-tales",

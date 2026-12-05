@@ -1,9 +1,83 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-04T22:00:25.351478+00:00",
-  "source_pages": 828,
+  "generated_at": "2026-12-05T03:00:18.905389+00:00",
+  "source_pages": 829,
   "last_full_scan_at": "2026-12-04T15:43:09.460257+00:00",
   "games": [
+    {
+      "id": "the-adventures-of-elliot-the-millennium-tales",
+      "title": "The Adventures of Elliot: The Millennium Tales – Digital Deluxe Edition, Build 24233709 (Denuvoless) + 9 DLCs/Unlocks",
+      "source_url": "https://fitgirl-repacks.site/the-adventures-of-elliot-the-millennium-tales/",
+      "image_url": "https://i1.imageban.ru/out/2026/10/09/d397b1169270b522436b795dc8f6b0c3.jpg",
+      "post_date": "2026-12-05T05:00:12+03:00",
+      "genres": [
+        "RPG",
+        "Action RPG",
+        "Side",
+        "Top-down",
+        "3D",
+        "Japanese",
+        "Retro look"
+      ],
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/a5/f0/a5f00ef0-c517-49c9-8537-2dbeb047b6ca.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a5/f0/a5f00ef0-c517-49c9-8537-2dbeb047b6ca.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/7a/cb/7acbd7d4-22fb-49cd-a75e-80e232847f94.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/7a/cb/7acbd7d4-22fb-49cd-a75e-80e232847f94.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/96/7f/967f10fa-c89d-446d-bf56-fe2e995a855c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/96/7f/967f10fa-c89d-446d-bf56-fe2e995a855c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/d9/32/d932decb-6a6c-494e-824a-f96a3309829d.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d9/32/d932decb-6a6c-494e-824a-f96a3309829d.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/bc/00/bc00a906-4ff8-4cb4-bad8-3bbafbe9e17a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/bc/00/bc00a906-4ff8-4cb4-bad8-3bbafbe9e17a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/64/3b/643bc574-bb51-4d7a-8625-7adcbf6657cf.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/64/3b/643bc574-bb51-4d7a-8625-7adcbf6657cf.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
+      "details": {
+        "description": "A brand-new action RPG from the creators of OCTOPATH TRAVELER and BRAVELY DEFAULT – The Adventures of Elliot: The Millennium Tales combines stunning HD-2D visuals and exciting action-adventure gameplay for the first time!\nThe adventurer Elliot and his fairy sidekick Faie set off on a journey across four ages to fulfill a thousand-year mission.\nEnjoy intuitive and rewarding action-based battles with strategic support abilities from a fairy as you reveal this world’s mysterious history.\nSeven Weapon Types and Fairy Magic\nArm yourself with up to two weapons at a time to do battle with the beast tribes that overrun the continent. Faie’s fairy magic will prove handy in clearing both the fiends and puzzles that stand in your way.\nThe Four Ages of a Millennium\nTo lift the curse on Princess Heuria of Huther, Elliot and Faie will cross through the Doorway of Time to visit different periods in history.\nElliot’s home time, the Age of Safekeeping…\nThe Age of Reconstruction, in which humans eke out a meager existence…\nHumanity’s height of prosperity in the Age of Magic…\nAnd the Age of Budding, the birth of human civilization.\nAcross every age, a terrible threat looms over Elliot and Faie’s adventure.\nPersonalized Adventuring with Magicite\nCustomize Elliot’s weapons by equipping different combinations of magicite found during the journey. Try out all sorts of variations and confront obstacles using your own methods.\nIncluded DLCs/Unlocks:\nDigital Deluxe Upgrade\nElliot’s Departure Pack\nDRAGON QUEST I & II HD-2D Remake – Save Bonus Unlock\nOCTOPATH TRAVELER 0 – Save Bonus Unlock\nBRAVELY DEFAULT FLYING FAIRY HD Remaster – Save Bonus Unlock\nVARIOUS DAYLIFE – Save Bonus Unlock\nTRIANGLE STRATEGY – Save Bonus Unlock\nTrials of Manav – Save Bonus Unlock",
+        "game_features": [],
+        "repack_features": [
+          "Based on Steam BuildID 22415024 release: 17.3 GB",
+          "Hypervisor Bypass (INTEL & AMD) by DenuvOwO + Goldberg emu applied over",
+          "Many antiviruses, including Windows Defender are now marking HV files as rootkits, rendering games unplayable. To avoid it either turn off AV completely, or add source/target installation folders to exclusions",
+          "VBS.cmd script v1.7.2 added",
+          "Custom launcher added for easier HV steps processing",
+          "8 DLCs/Unlocks are included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 17.3 to 11.2 GB)",
+          "Installation takes 7-25 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 17.3 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
+    },
     {
       "id": "winx-club-moonlight-quest",
       "title": "Winx Club: Moonlight Quest – v1.0.2.16 + DLC",
@@ -19779,80 +19853,6 @@
       },
       "details_version": 1,
       "details_checked_at": "2026-10-09T02:29:22.585913+00:00"
-    },
-    {
-      "id": "the-adventures-of-elliot-the-millennium-tales",
-      "title": "The Adventures of Elliot: The Millennium Tales – Digital Deluxe Edition, Build 24232671 + 8 DLCs/Unlocks",
-      "source_url": "https://fitgirl-repacks.site/the-adventures-of-elliot-the-millennium-tales/",
-      "image_url": "https://i1.imageban.ru/out/2026/10/09/d397b1169270b522436b795dc8f6b0c3.jpg",
-      "post_date": "2026-10-09T04:00:12+03:00",
-      "genres": [
-        "RPG",
-        "Action RPG",
-        "Side",
-        "Top-down",
-        "3D",
-        "Japanese",
-        "Retro look"
-      ],
-      "repack_size": "11.2 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/a5/f0/a5f00ef0-c517-49c9-8537-2dbeb047b6ca.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/a5/f0/a5f00ef0-c517-49c9-8537-2dbeb047b6ca.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/7a/cb/7acbd7d4-22fb-49cd-a75e-80e232847f94.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/7a/cb/7acbd7d4-22fb-49cd-a75e-80e232847f94.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/96/7f/967f10fa-c89d-446d-bf56-fe2e995a855c.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/96/7f/967f10fa-c89d-446d-bf56-fe2e995a855c.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/d9/32/d932decb-6a6c-494e-824a-f96a3309829d.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/d9/32/d932decb-6a6c-494e-824a-f96a3309829d.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/bc/00/bc00a906-4ff8-4cb4-bad8-3bbafbe9e17a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/bc/00/bc00a906-4ff8-4cb4-bad8-3bbafbe9e17a.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/64/3b/643bc574-bb51-4d7a-8625-7adcbf6657cf.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/64/3b/643bc574-bb51-4d7a-8625-7adcbf6657cf.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
-      "details": {
-        "description": "A brand-new action RPG from the creators of OCTOPATH TRAVELER and BRAVELY DEFAULT – The Adventures of Elliot: The Millennium Tales combines stunning HD-2D visuals and exciting action-adventure gameplay for the first time!\nThe adventurer Elliot and his fairy sidekick Faie set off on a journey across four ages to fulfill a thousand-year mission.\nEnjoy intuitive and rewarding action-based battles with strategic support abilities from a fairy as you reveal this world’s mysterious history.\nSeven Weapon Types and Fairy Magic\nArm yourself with up to two weapons at a time to do battle with the beast tribes that overrun the continent. Faie’s fairy magic will prove handy in clearing both the fiends and puzzles that stand in your way.\nThe Four Ages of a Millennium\nTo lift the curse on Princess Heuria of Huther, Elliot and Faie will cross through the Doorway of Time to visit different periods in history.\nElliot’s home time, the Age of Safekeeping…\nThe Age of Reconstruction, in which humans eke out a meager existence…\nHumanity’s height of prosperity in the Age of Magic…\nAnd the Age of Budding, the birth of human civilization.\nAcross every age, a terrible threat looms over Elliot and Faie’s adventure.\nPersonalized Adventuring with Magicite\nCustomize Elliot’s weapons by equipping different combinations of magicite found during the journey. Try out all sorts of variations and confront obstacles using your own methods.\nIncluded DLCs/Unlocks:\nDigital Deluxe Upgrade\nElliot’s Departure Pack\nDRAGON QUEST I & II HD-2D Remake – Save Bonus Unlock\nOCTOPATH TRAVELER 0 – Save Bonus Unlock\nBRAVELY DEFAULT FLYING FAIRY HD Remaster – Save Bonus Unlock\nVARIOUS DAYLIFE – Save Bonus Unlock\nTRIANGLE STRATEGY – Save Bonus Unlock\nTrials of Manav – Save Bonus Unlock",
-        "game_features": [],
-        "repack_features": [
-          "Based on Steam BuildID 22415024 release: 17.3 GB",
-          "Hypervisor Bypass (INTEL & AMD) by DenuvOwO + Goldberg emu applied over",
-          "Many antiviruses, including Windows Defender are now marking HV files as rootkits, rendering games unplayable. To avoid it either turn off AV completely, or add source/target installation folders to exclusions",
-          "VBS.cmd script v1.7.2 added",
-          "Custom launcher added for easier HV steps processing",
-          "8 DLCs/Unlocks are included and activated",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Significantly smaller archive size (compressed from 17.3 to 11.2 GB)",
-          "Installation takes 7-25 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 17.3 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
     },
     {
       "id": "neon-abyss-2",

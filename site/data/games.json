@@ -1,9 +1,26 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-06T17:03:34.686700+00:00",
+  "generated_at": "2026-12-06T19:23:26.199636+00:00",
   "source_pages": 829,
   "last_full_scan_at": "2026-12-06T15:52:40.797730+00:00",
   "games": [
+    {
+      "id": "flashpoint-campaigns-cold-war",
+      "title": "Flashpoint Campaigns: Cold War – v3.1.0.10962s + DLC",
+      "source_url": "https://fitgirl-repacks.site/flashpoint-campaigns-cold-war/",
+      "image_url": "https://i6.imageban.ru/out/2026/12/06/1f173a91edfe8220562c78ecb4101c7c.jpg",
+      "post_date": "2026-12-06T22:16:50+03:00",
+      "genres": [
+        "Strategy",
+        "Wargame",
+        "Cold War",
+        "Top-down",
+        "2D",
+        "Alternative history",
+        "Turn-based"
+      ],
+      "repack_size": "671 MB"
+    },
     {
       "id": "forever-skies",
       "title": "Forever Skies: Deluxe Edition – v1.3.1 Build #46682 + 9 DLCs/Bonuses",

@@ -918,6 +918,16 @@
       "action": "excluded-new"
     },
     {
+      "id": "forever-skies-repack-updated-2",
+      "title": "Forever Skies Repack Updated",
+      "source_url": "https://fitgirl-repacks.site/forever-skies-repack-updated-2/",
+      "classification": "non_game",
+      "reason": "repack-update-post",
+      "score": 0,
+      "signals": [],
+      "action": "excluded-new"
+    },
+    {
       "id": "forza-motorsport-7-repack-updated",
       "title": "Forza Motorsport 7 Repack Updated",
       "source_url": "https://fitgirl-repacks.site/forza-motorsport-7-repack-updated/",
@@ -4609,10 +4619,8 @@
       "source_url": "https://fitgirl-repacks.site/updates-digest-for-december-2-2026/",
       "classification": "non_game",
       "reason": "updates-digest",
-      "score": 7,
+      "score": 1,
       "signals": [
-        "genres",
-        "repack-size",
         "image"
       ],
       "action": "excluded-new"
@@ -4855,8 +4863,10 @@
       "source_url": "https://fitgirl-repacks.site/updates-digest-for-december-4-2026/",
       "classification": "non_game",
       "reason": "updates-digest",
-      "score": 1,
+      "score": 7,
       "signals": [
+        "genres",
+        "repack-size",
         "image"
       ],
       "action": "excluded-new"

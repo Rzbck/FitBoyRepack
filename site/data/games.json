@@ -1,9 +1,102 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-06T15:52:40.797730+00:00",
+  "generated_at": "2026-12-06T17:03:34.686700+00:00",
   "source_pages": 829,
   "last_full_scan_at": "2026-12-06T15:52:40.797730+00:00",
   "games": [
+    {
+      "id": "forever-skies",
+      "title": "Forever Skies: Deluxe Edition – v1.3.1 Build #46682 + 9 DLCs/Bonuses",
+      "source_url": "https://fitgirl-repacks.site/forever-skies/",
+      "image_url": "https://i6.imageban.ru/out/2025/04/15/75d46193338e6bf53952a51d034a3ad6.jpg",
+      "post_date": "2026-12-06T19:30:27+03:00",
+      "genres": [
+        "Action",
+        "Shooter",
+        "Survival",
+        "First-person",
+        "3D",
+        "Post-apocalypse"
+      ],
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1641960/extras/1.BUILD_AND_PILOT.gif",
+          "type": "gif"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a6/da/a6dab39c-808f-4621-995a-fb7d98c1cb98.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a6/da/a6dab39c-808f-4621-995a-fb7d98c1cb98.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/42/91/4291bda5-08d2-4f9c-b330-cd6fb923cf7a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/42/91/4291bda5-08d2-4f9c-b330-cd6fb923cf7a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/1e/35/1e353eae-5f77-4a03-9d9c-c0446fd7f3cf.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/1e/35/1e353eae-5f77-4a03-9d9c-c0446fd7f3cf.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/64/bf/64bfa45e-0860-44f8-b893-522a61d8bea3.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/64/bf/64bfa45e-0860-44f8-b893-522a61d8bea3.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/01/48/0148e4d3-4285-4aa9-825d-67e3eda4a764.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/01/48/0148e4d3-4285-4aa9-825d-67e3eda4a764.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/aa/d4/aad407c9-3ad0-4f01-b460-7944129c886a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/aa/d4/aad407c9-3ad0-4f01-b460-7944129c886a.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
+      "details": {
+        "description": "A first-person survival game set on a post-apocalyptic, ecologically ruined Earth. Play solo or with up to 3 friends as you build, upgrade, and fly a high-tech airship. Scavenge resources, craft tools, and face dangers on the surface as you hunt for a cure to save humanity.",
+        "game_features": [
+          "BUILD & CONTROL YOUR AIRSHIP – You will build and customize a high-tech airship. It will be your home, workshop, laboratory and more while flying above the surface of Earth. Control and steer it towards the ruins of our civilization and mysterious anomalies.",
+          "Manage your airship hull and its integrity. Extract and gather resources to improve your airship and make it uniquely yours.",
+          "UTILIZE SCIENCE TO SURVIVE – Your scientific know-how will allow you to build and operate different machines. Analyze scanned items and reverse engineer lost technology.",
+          "Research new ways of obtaining food and resources, discover new tools, and increase the chance of your survival.",
+          "SCAVENGE RUINED SKIES – Explore and extract resources from the ruins that were built up high to escape the dust. Surrounded by drifting debris caused by a strange anomaly, harvest it into raw materials to help you survive. Explore and discover the remains of our civilization.",
+          "Find out what happened and why Earth evolved to a place where we lost control of our previous position at the top. Discover secrets of our past.",
+          "DESCEND BELOW THE DUST – After descending below the dust, you will discover a strange new world, the planet’s surface that changed in our absence.",
+          "Face evolved fauna and flora and hunt for viral pathogens to cure a mysterious illness threatening your family.",
+          "RETURN TO EARTH – Forever Skies is an action-survival game taking place on Earth, which was devastated by a global ecological disaster. This event caused the surface of the planet to be covered in a colossal layer of toxic dust.",
+          "You’re returning to our planet hundreds of years later – will you recognize our world?",
+          "Included DLCs:",
+          "Whale and Dolphin Conservation Artifact",
+          "Kickstarter – Founder Pack – Tier 1",
+          "Kickstarter – Founder Pack – Tier 2",
+          "Kickstarter – Founder Pack – Tier 3",
+          "Kickstarter – Founder Pack – Tier 4",
+          "Original Soundtrack",
+          "Supporter Pack",
+          "War Child Charity Artifact"
+        ],
+        "repack_features": [
+          "Based on Forever.Skies.Echoes-RUNE ISO release: rune-forever.skies.echoes.iso (13,930,987,520 bytes)",
+          "Game version: v1.2.0 #43440; 8 DLCs/Bonuses are included",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "Bonus OST in WAV format ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of useless files (two trailers and PDB debugging files) and bonus OST in MP3 format",
+          "Significantly smaller archive size (compressed from 13 to 7~7.4 GB)",
+          "Installation takes 2-6 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 23.2 GB",
+          "Language can be changed in game settings",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
+    },
     {
       "id": "dragon-quest-monsters-the-withered-world",
       "title": "DRAGON QUEST MONSTERS: The Withered World – Digital Deluxe Edition, v1.0.1.0 + 19 DLCs",
@@ -103948,99 +104041,6 @@
           "Installation takes less than a minute",
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: 3.4 GB",
-          "Language can be changed in game settings",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
-    },
-    {
-      "id": "forever-skies",
-      "title": "Forever Skies: Deluxe Edition – v1.2.0 #43440 + 8 DLCs/Bonuses",
-      "source_url": "https://fitgirl-repacks.site/forever-skies/",
-      "image_url": "https://i6.imageban.ru/out/2025/04/15/75d46193338e6bf53952a51d034a3ad6.jpg",
-      "post_date": "2026-01-15T01:00:27+03:00",
-      "genres": [
-        "Action",
-        "Shooter",
-        "Survival",
-        "First-person",
-        "3D",
-        "Post-apocalypse"
-      ],
-      "repack_size": "N/A",
-      "media": [
-        {
-          "url": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/1641960/extras/1.BUILD_AND_PILOT.gif",
-          "type": "gif"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/a6/da/a6dab39c-808f-4621-995a-fb7d98c1cb98.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/a6/da/a6dab39c-808f-4621-995a-fb7d98c1cb98.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/42/91/4291bda5-08d2-4f9c-b330-cd6fb923cf7a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/42/91/4291bda5-08d2-4f9c-b330-cd6fb923cf7a.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/1e/35/1e353eae-5f77-4a03-9d9c-c0446fd7f3cf.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/1e/35/1e353eae-5f77-4a03-9d9c-c0446fd7f3cf.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/64/bf/64bfa45e-0860-44f8-b893-522a61d8bea3.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/64/bf/64bfa45e-0860-44f8-b893-522a61d8bea3.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/01/48/0148e4d3-4285-4aa9-825d-67e3eda4a764.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/01/48/0148e4d3-4285-4aa9-825d-67e3eda4a764.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/aa/d4/aad407c9-3ad0-4f01-b460-7944129c886a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/aa/d4/aad407c9-3ad0-4f01-b460-7944129c886a.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
-      "details": {
-        "description": "A first-person survival game set on a post-apocalyptic, ecologically ruined Earth. Play solo or with up to 3 friends as you build, upgrade, and fly a high-tech airship. Scavenge resources, craft tools, and face dangers on the surface as you hunt for a cure to save humanity.",
-        "game_features": [
-          "BUILD & CONTROL YOUR AIRSHIP – You will build and customize a high-tech airship. It will be your home, workshop, laboratory and more while flying above the surface of Earth. Control and steer it towards the ruins of our civilization and mysterious anomalies.",
-          "Manage your airship hull and its integrity. Extract and gather resources to improve your airship and make it uniquely yours.",
-          "UTILIZE SCIENCE TO SURVIVE – Your scientific know-how will allow you to build and operate different machines. Analyze scanned items and reverse engineer lost technology.",
-          "Research new ways of obtaining food and resources, discover new tools, and increase the chance of your survival.",
-          "SCAVENGE RUINED SKIES – Explore and extract resources from the ruins that were built up high to escape the dust. Surrounded by drifting debris caused by a strange anomaly, harvest it into raw materials to help you survive. Explore and discover the remains of our civilization.",
-          "Find out what happened and why Earth evolved to a place where we lost control of our previous position at the top. Discover secrets of our past.",
-          "DESCEND BELOW THE DUST – After descending below the dust, you will discover a strange new world, the planet’s surface that changed in our absence.",
-          "Face evolved fauna and flora and hunt for viral pathogens to cure a mysterious illness threatening your family.",
-          "RETURN TO EARTH – Forever Skies is an action-survival game taking place on Earth, which was devastated by a global ecological disaster. This event caused the surface of the planet to be covered in a colossal layer of toxic dust.",
-          "You’re returning to our planet hundreds of years later – will you recognize our world?",
-          "Included DLCs:",
-          "Whale and Dolphin Conservation Artifact",
-          "Kickstarter – Founder Pack – Tier 1",
-          "Kickstarter – Founder Pack – Tier 2",
-          "Kickstarter – Founder Pack – Tier 3",
-          "Kickstarter – Founder Pack – Tier 4",
-          "Original Soundtrack",
-          "Supporter Pack",
-          "War Child Charity Artifact"
-        ],
-        "repack_features": [
-          "Based on Forever.Skies.Echoes-RUNE ISO release: rune-forever.skies.echoes.iso (13,930,987,520 bytes)",
-          "Game version: v1.2.0 #43440; 8 DLCs/Bonuses are included",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "Bonus OST in WAV format ripped, NOTHING re-encoded",
-          "Selective Download feature: you may skip downloading and installing of useless files (two trailers and PDB debugging files) and bonus OST in MP3 format",
-          "Significantly smaller archive size (compressed from 13 to 7~7.4 GB)",
-          "Installation takes 2-6 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: up to 23.2 GB",
           "Language can be changed in game settings",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
         ]

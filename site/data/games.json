@@ -1,9 +1,82 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-06T19:24:20.028537+00:00",
+  "generated_at": "2026-12-06T21:38:33.564983+00:00",
   "source_pages": 829,
   "last_full_scan_at": "2026-12-06T15:52:40.797730+00:00",
   "games": [
+    {
+      "id": "cities-skylines-2",
+      "title": "Cities: Skylines II – Ultimate Edition, v1.7.0f1 + 32 DLCs + Bonus OSTs",
+      "source_url": "https://fitgirl-repacks.site/cities-skylines-2/",
+      "image_url": "https://i7.imageban.ru/out/2023/10/26/fdc5933d4e9c0bd013b2612ef7804156.jpg",
+      "post_date": "2026-12-07T00:01:35+03:00",
+      "genres": [
+        "Managerial",
+        "Strategy",
+        "Isometric",
+        "3D",
+        "Real-time"
+      ],
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/949230/extras/CSII-Steam-08-Dynamic_World-V4.gif",
+          "type": "gif"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/80/30/8030d05f-788f-4445-9e0f-f03ac26f6d4f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/80/30/8030d05f-788f-4445-9e0f-f03ac26f6d4f.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/2e/d2/2ed26655-7fdf-4309-81c6-a55a64c407c0.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/2e/d2/2ed26655-7fdf-4309-81c6-a55a64c407c0.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ad/58/ad58d559-0949-426b-9226-cff32c93a758.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ad/58/ad58d559-0949-426b-9226-cff32c93a758.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/e9/a1/e9a162c8-9887-4af1-854a-e46c3f1997a9.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e9/a1/e9a162c8-9887-4af1-854a-e46c3f1997a9.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/07/9a/079a29bb-fe54-47b4-b665-7cf06bc16333.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/07/9a/079a29bb-fe54-47b4-b665-7cf06bc16333.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/f4/bb/f4bbeb50-dff4-4547-82c5-39da8fde8954.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/f4/bb/f4bbeb50-dff4-4547-82c5-39da8fde8954.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
+      "details": {
+        "description": "Raise a city from the ground up and transform it into the thriving metropolis only you can imagine. You’ve never experienced building on this scale. With deep simulation and a living economy, Cities: Skylines II delivers world-building without limits.\nLay the foundations for your city to begin. Create the roads, infrastructure, and systems that make life possible day to day. It’s up to you – all of it.\nHow your city grows is your call too, but plan strategically. Every decision has an impact. Can you energize local industries while also using trade to boost the economy? What will make residential districts flourish without killing the buzz downtown? How will you meet the needs and desires of citizens while balancing the city’s budget?\nYour city never rests. Like any living, breathing world, it changes over time. Some changes will be slow and gradual, while others will be sudden and unexpected. So while seasons turn and night follows day, be ready to act when life doesn’t go to plan.\nAn ever-expanding community of Builders means more opportunities to build a truly groundbreaking city with mods. They’re now more easily available in Cities: Skylines II.\nThe most realistic and detailed city builder ever, Cities: Skylines II pushes your creativity and problem-solving to another level. With beautifully rendered high-resolution graphics, it also inspires you to build the city of your dreams.\nAI and intricate economics mean your choices ripple through the fabric of the city. Remember that as you strategize, problem-solve, and react to change, challenges, and opportunities.\nCities: Skylines II lets you create without compromise. Now you can build sky-high and sprawl across the map like never before. Why not? Your city is you.\nYour decisions shape each citizen’s life path, a chain of events that defines who they are. From love and loss to wealth and wellbeing, follow their life’s ups and downs.\nPick a map to set the climate of your city. These are the natural forces you’ll negotiate to expand your city amid rising pollution, changeable weather, and seasonal challenges.\nIncluded DLCs:\nSan Francisco Set\nLandmark Buildings\nBeach Properties\nCreator Pack: Modern Architecture\nCreator Pack: Urban Promenades\nBridges & Ports\nDeluxe Relax Station\nSoft Rock Radio\nCold Wave Channel\nBeach Properties Bundle\nCreator Pack: Mediterranean Heritage\nCreator Pack: Leisure Venues\nCreator Pack: Dragon Gate\nJade Road Radio\nFeelgood Funk Radio\nAtmospheric Piano Channel\nModern City Bundle\nLeisure & Legacy Bundle\nBridges & Ports Bundle\nIncluded Soundtracks\nThemes (Original Game Soundtrack)\nThe Smooth Beat Radio Station (Official Game Soundtrack)\nThe Second Moon Channel Radio Station (Official Game Soundtrack)\nThe Vibe Radio Station (Official Game Soundtrack)",
+        "game_features": [],
+        "repack_features": [
+          "Based on Cities.Skylines.II.Bridges.and.Ports-RUNE ISO release: rune-cities.skylines.ii.bridges.and.ports.iso (81,017,995,264 bytes)",
+          "Game version: v1.3.6f1; 19 DLCs are included and activated",
+          "4 Bonus Soundtracks added (MP3 LAME Extreme Preset, 359 MB), thanks to NoeRIη!",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from cumulative 75.8 to 41.7/42 GB)",
+          "Installation takes from 30 minutes (on 16-threads CPU) up to 1 hour (on 8-threads CPU)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 82.5 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 4 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
+    },
     {
       "id": "flashpoint-campaigns-cold-war",
       "title": "Flashpoint Campaigns: Cold War – v3.1.0.10962s + DLC",
@@ -123699,79 +123772,6 @@
           "Language can be changed in “EngineBinariesThirdPartySteamworksSteamv151Win64tenoke.ini” file",
           "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
-    },
-    {
-      "id": "cities-skylines-2",
-      "title": "Cities: Skylines II – Ultimate Edition, v1.3.6f1 + 19 DLCs + Bonus OSTs",
-      "source_url": "https://fitgirl-repacks.site/cities-skylines-2/",
-      "image_url": "https://i7.imageban.ru/out/2023/10/26/fdc5933d4e9c0bd013b2612ef7804156.jpg",
-      "post_date": "2025-11-01T01:00:35+03:00",
-      "genres": [
-        "Managerial",
-        "Strategy",
-        "Isometric",
-        "3D",
-        "Real-time"
-      ],
-      "repack_size": "N/A",
-      "media": [
-        {
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/949230/extras/CSII-Steam-08-Dynamic_World-V4.gif",
-          "type": "gif"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/80/30/8030d05f-788f-4445-9e0f-f03ac26f6d4f.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/80/30/8030d05f-788f-4445-9e0f-f03ac26f6d4f.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/2e/d2/2ed26655-7fdf-4309-81c6-a55a64c407c0.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/2e/d2/2ed26655-7fdf-4309-81c6-a55a64c407c0.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/ad/58/ad58d559-0949-426b-9226-cff32c93a758.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/ad/58/ad58d559-0949-426b-9226-cff32c93a758.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/e9/a1/e9a162c8-9887-4af1-854a-e46c3f1997a9.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/e9/a1/e9a162c8-9887-4af1-854a-e46c3f1997a9.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/07/9a/079a29bb-fe54-47b4-b665-7cf06bc16333.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/07/9a/079a29bb-fe54-47b4-b665-7cf06bc16333.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/f4/bb/f4bbeb50-dff4-4547-82c5-39da8fde8954.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/f4/bb/f4bbeb50-dff4-4547-82c5-39da8fde8954.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
-      "details": {
-        "description": "Raise a city from the ground up and transform it into the thriving metropolis only you can imagine. You’ve never experienced building on this scale. With deep simulation and a living economy, Cities: Skylines II delivers world-building without limits.\nLay the foundations for your city to begin. Create the roads, infrastructure, and systems that make life possible day to day. It’s up to you – all of it.\nHow your city grows is your call too, but plan strategically. Every decision has an impact. Can you energize local industries while also using trade to boost the economy? What will make residential districts flourish without killing the buzz downtown? How will you meet the needs and desires of citizens while balancing the city’s budget?\nYour city never rests. Like any living, breathing world, it changes over time. Some changes will be slow and gradual, while others will be sudden and unexpected. So while seasons turn and night follows day, be ready to act when life doesn’t go to plan.\nAn ever-expanding community of Builders means more opportunities to build a truly groundbreaking city with mods. They’re now more easily available in Cities: Skylines II.\nThe most realistic and detailed city builder ever, Cities: Skylines II pushes your creativity and problem-solving to another level. With beautifully rendered high-resolution graphics, it also inspires you to build the city of your dreams.\nAI and intricate economics mean your choices ripple through the fabric of the city. Remember that as you strategize, problem-solve, and react to change, challenges, and opportunities.\nCities: Skylines II lets you create without compromise. Now you can build sky-high and sprawl across the map like never before. Why not? Your city is you.\nYour decisions shape each citizen’s life path, a chain of events that defines who they are. From love and loss to wealth and wellbeing, follow their life’s ups and downs.\nPick a map to set the climate of your city. These are the natural forces you’ll negotiate to expand your city amid rising pollution, changeable weather, and seasonal challenges.\nIncluded DLCs:\nSan Francisco Set\nLandmark Buildings\nBeach Properties\nCreator Pack: Modern Architecture\nCreator Pack: Urban Promenades\nBridges & Ports\nDeluxe Relax Station\nSoft Rock Radio\nCold Wave Channel\nBeach Properties Bundle\nCreator Pack: Mediterranean Heritage\nCreator Pack: Leisure Venues\nCreator Pack: Dragon Gate\nJade Road Radio\nFeelgood Funk Radio\nAtmospheric Piano Channel\nModern City Bundle\nLeisure & Legacy Bundle\nBridges & Ports Bundle\nIncluded Soundtracks\nThemes (Original Game Soundtrack)\nThe Smooth Beat Radio Station (Official Game Soundtrack)\nThe Second Moon Channel Radio Station (Official Game Soundtrack)\nThe Vibe Radio Station (Official Game Soundtrack)",
-        "game_features": [],
-        "repack_features": [
-          "Based on Cities.Skylines.II.Bridges.and.Ports-RUNE ISO release: rune-cities.skylines.ii.bridges.and.ports.iso (81,017,995,264 bytes)",
-          "Game version: v1.3.6f1; 19 DLCs are included and activated",
-          "4 Bonus Soundtracks added (MP3 LAME Extreme Preset, 359 MB), thanks to NoeRIη!",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Significantly smaller archive size (compressed from cumulative 75.8 to 41.7/42 GB)",
-          "Installation takes from 30 minutes (on 16-threads CPU) up to 1 hour (on 8-threads CPU)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: up to 82.5 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 4 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },
       "details_version": 1,

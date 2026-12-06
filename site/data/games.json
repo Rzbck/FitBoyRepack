@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-06T01:36:59.452193+00:00",
+  "generated_at": "2026-12-06T01:37:52.346991+00:00",
   "source_pages": 829,
   "last_full_scan_at": "2026-12-05T15:51:17.161844+00:00",
   "games": [
@@ -17,7 +17,64 @@
         "3D",
         "Turn-based"
       ],
-      "repack_size": "20.6 GB"
+      "repack_size": "20.6 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/68/18/68188810-f64c-4269-a853-de6e32425165.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/68/18/68188810-f64c-4269-a853-de6e32425165.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/4b/5a/4b5a5fb9-4bf1-4b0a-a5ea-0d7d0adffa99.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/4b/5a/4b5a5fb9-4bf1-4b0a-a5ea-0d7d0adffa99.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/2e/a2/2ea2884e-4502-4776-8f20-3713e945fb16.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/2e/a2/2ea2884e-4502-4776-8f20-3713e945fb16.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/c3/75/c375a874-9f33-4e9a-80af-85def5b56a2b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c3/75/c375a874-9f33-4e9a-80af-85def5b56a2b.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/27/0e/270e07b3-7319-4dc9-9055-67b563719b24.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/27/0e/270e07b3-7319-4dc9-9055-67b563719b24.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/24/f1/24f1cc53-7bc4-443d-96d0-b72a42bc99a0.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/24/f1/24f1cc53-7bc4-443d-96d0-b72a42bc99a0.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-06T01:37:52.345482+00:00",
+      "details": {
+        "description": "In this RPG, you befriend monsters from the DRAGON QUEST series, raise them up, synthesize new creatures, and pit them against other monsters in battle.\nJoin fledgling monster wranglers Bianca and Nera as they set off on the adventure of a lifetime.\nBefriend a Medley of Monsters\nThere’s a whole host of monsters to befriend, including many familiar favorites from across the DRAGON QUEST series.\nWhile each monster has its own traits and attributes, they can also learn a variety of talents, allowing you to fine tune your party to match your playstyle.\nCombine two monsters via synthesis to create an even stronger creature, maybe even one you’ve never seen before.\nCreate a party of your favorite monsters that fights exactly the way you want. The possibilities are mind-boggling!A World Full of Wonder\nWith the game’s unique visual style, you never quite know what lies beyond the curve of the horizon.\nEach step forward reveals more about your surroundings, where new discoveries and fresh surprises await.Monsters by Your Side\nYour monsters will follow you as you explore the world so you can enjoy every adventure together.\nYou can take any monster along with you, regardless of its type or size.Stay Competitive with Extra Content\nWith a variety of modes to enjoy, from serious tournaments to friendly matches, there’s plenty to try.\nSend your strongest party into battle and be in with a shot at earning fantastic prizes!\nIncluded DLCs:\nV. Great Drackyma Egg\nWrangler’s Bundle\nFamily Knight Egg\nFledgling Fighter Set\nSmirking Serpent Egg\nKing Guzzle Slime Egg\nPrince’s Present\nEggsoskeleton-Man Egg\nSoda Fiend Egg\nParty Power-Up Pack\nFizzy Fuzzball Egg\nAdventure Starter Set\nDLC 4-ITEM SET\nHearty Meat Set\nMetallic Ring\nMonster Marathons\nScout Run VIP Card\nThe Mega Mole Hole\nWay of the Wrangler",
+        "game_features": [],
+        "repack_features": [
+          "Based on Steam BuildID 26482399 release: 34.7 GB",
+          "Hypervisor Bypass (INTEL & AMD) by ARTIFACT + Goldberg emu applied over",
+          "Many antiviruses, including Windows Defender are now marking HV files as rootkits, rendering games unplayable. To avoid it either turn off AV completely, or add source/target installation folders to exclusions",
+          "VBS.cmd script v1.9 added",
+          "Custom launcher added for easier HV steps processing",
+          "Game version: v1.0.1.0; 19 DLCs are included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 34.7 to 20.6 GB)",
+          "Installation takes 7-21 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 34.7 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-06T01:37:52.345482+00:00"
     },
     {
       "id": "edge-of-memories",

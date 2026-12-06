@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-06T23:43:11.246522+00:00",
+  "generated_at": "2026-12-06T23:44:02.814872+00:00",
   "source_pages": 829,
   "last_full_scan_at": "2026-12-06T15:52:40.797730+00:00",
   "games": [
@@ -16,7 +16,60 @@
         "3D",
         "Horror"
       ],
-      "repack_size": "3.9 GB"
+      "repack_size": "3.9 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/33/61/3361ee47-cd89-492a-a6e1-68b4ab696265.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/33/61/3361ee47-cd89-492a-a6e1-68b4ab696265.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/65/2c/652c0b67-e965-4316-a2bd-1376763aff44.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/65/2c/652c0b67-e965-4316-a2bd-1376763aff44.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ab/33/ab33a063-8b72-4d97-9995-10b4adbbd020.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ab/33/ab33a063-8b72-4d97-9995-10b4adbbd020.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/32/1d/321dc4f9-9071-4e11-85d4-d358dee8c282.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/32/1d/321dc4f9-9071-4e11-85d4-d358dee8c282.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/92/74/927473b0-ec01-4d8a-8f94-0ebcd96be004.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/92/74/927473b0-ec01-4d8a-8f94-0ebcd96be004.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/3a/d6/3ad6d402-2dac-4641-b63f-cd048dd993a7.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/3a/d6/3ad6d402-2dac-4641-b63f-cd048dd993a7.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-06T23:44:02.813192+00:00",
+      "details": {
+        "description": "A road trip. Two stoners. One legendary fart. And the Poop Killer is back!\nPoop Killer – The Golden Fart\nis a\ncomedy horror game inspired by low-budget cult movies, trash cinema, and the VHS aesthetic of the 80s and 90s.\nExpect ridiculous situations, bizarre characters, crude humor, gore, and a story that takes absolutely nothing seriously.\nTHE STORY\nJason and Derek are two stoners on a road trip in search of the legendary\nHoly Weed\n.\nNow they must travel through strange places, meet even stranger people, and somehow find the legendary Golden Fart before the Poop Killer finds them.\nWhat could possibly go wrong?\nGAMEPLAY\nExperience the madness from a\nfirst-person perspective\n, exploring locations, interacting with objects and characters, solving simple challenges, and uncovering the ridiculous story behind the Golden Fart.\nFEATURES\nFirst-person exploration\nDialogues with bizarre characters\nStory-driven cutscenes\nInteractive environments\nSimple puzzles and objectives\nCinematic moments\nDark humor and absurd comedy\nGore and trash-horror violence\nVHS-style visual effects\nAn original soundtrack inspired by 80s/90s cult cinema\nRoll one, hit the road, and try to find the Golden Fart before it’s too late.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Poop.Killer.The.Golden.Fart-TENOKE ISO release: tenoke-poop.killer.the.golden.fart.iso (7,538,165,760 bytes)",
+          "Bonus OST is included by default",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 7 to 3.9 GB)",
+          "Installation takes 2-5 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 7 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-06T23:44:02.813192+00:00"
     },
     {
       "id": "cities-skylines-2",

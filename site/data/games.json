@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-06T19:23:26.199636+00:00",
+  "generated_at": "2026-12-06T19:24:20.028537+00:00",
   "source_pages": 829,
   "last_full_scan_at": "2026-12-06T15:52:40.797730+00:00",
   "games": [
@@ -19,7 +19,58 @@
         "Alternative history",
         "Turn-based"
       ],
-      "repack_size": "671 MB"
+      "repack_size": "671 MB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/eb/c2/ebc26da6-0fdf-445b-bda9-639758057f08.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/eb/c2/ebc26da6-0fdf-445b-bda9-639758057f08.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/99/c2/99c2ceb5-447a-4d44-8c12-a670f3e60c42.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/99/c2/99c2ceb5-447a-4d44-8c12-a670f3e60c42.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/57/fc/57fc112b-48ce-42f0-8fe4-79f02818461e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/57/fc/57fc112b-48ce-42f0-8fe4-79f02818461e.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/38/e3/38e36748-cd21-4d3c-9226-4535404d951f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/38/e3/38e36748-cd21-4d3c-9226-4535404d951f.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/1c/2b/1c2b72f8-371e-41c0-9b7a-f96d945d62fb.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/1c/2b/1c2b72f8-371e-41c0-9b7a-f96d945d62fb.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ad/f8/adf8f850-1471-4d15-88b0-5a2cbb536734.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ad/f8/adf8f850-1471-4d15-88b0-5a2cbb536734.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-06T19:24:20.026603+00:00",
+      "details": {
+        "description": "Flashpoint Campaigns: Cold War\nis a grand tactical combat simulation on the Cold War battlefield. As the force Commander, you will plan and then issue orders and Standard Operating Procedures to your battalion, brigade, or regimental forces, shaping the fight by maneuver and your intent. Your forces will engage the enemy in rendered real-world map locations. Each hex is 500m of militarily significant terrain on maps covering 20km x 15km or greater locations across the German area of battle. Each battle can last 4 to 24 hours of in-game time. Your troops will meet their foes at any time of day and in any realistic weather conditions.\nThis latest entry into the iconic Flashpoint Campaigns series features the largest number of Cold War scenarios and campaigns, encompassing the highest number of nations ever included in a single new game release.  In addition, for the first time in this series, it includes Air Assault as well as other new features described below.\nThe game’s engine is based on asynchronous WEGO turns. Players issue orders and then watch a variable amount of time unfold on the battlefield. They then issue or adjust orders to react to what has happened as they execute their battle plan to outmaneuver and outthink their enemy’s battle plan.\nFlashpoint Campaigns: Cold War\nis a deep simulation of combat operations where forces are arranged in maneuver units of companies, platoons, and sections of tanks, infantry fighting vehicles, infantry squads and teams, recon forces, engineers, air-defense and anti-tank systems, helicopters, and more. As the Commander, the player must use available off-map assets like long-range artillery, rockets, or airstrikes as force multipliers in the battle space. The Commander may be faced with the specter of using chemical or nuclear weapons to support their forces on the map and win the day.\nIn this complex battlespace, the player’s efforts are constantly tested by modeled features such as Electronic Warfare, Air Superiority, and Realistic Weather. You’ll also need to consider Line of Sight and Fire, Terrain and Elevation, Smoke and Mines, and human factors like training, morale, and readiness. To help you master the situation and understand your force’s capabilities, the game provides a variety of information dialogs, map overlays, and range rings.\nFlashpoint Campaigns: Cold War\nis a data-rich simulation where each nation has information on National Characteristics, Command Parameters, and Orders of Battle. Data Tables are packed with era-specific equipment and troops. Weapon Systems of the time, such as guns, missiles, precision munitions, small arms, and much more, are comprehensively modeled.\nThe game allows players to create their own scenarios and campaigns, modify game data, artwork, and sound effects as they see fit. All these modding capabilities are supported by detailed documentation.\nOver 100 Cold War scenarios in total.  60+ independent scenarios and 10 campaigns, both in solo national efforts or with allied nations.\nCovers Germany on 80 plus maps and an extensive selection of military equipment from 1980 to 1989: United States, Great Britain, France, Canada, Belgium, West Germany, Russia (Soviet Union), East Germany, Poland, and Czechoslovakia.\nSeveral Tutorials (scenarios and documentation) that look at the basic, intermediate, and advanced features of the game system, so players can learn at their own pace.\nNew Tactical Transport feature (includes Air Assaults) for moving forces with helicopters or trucks around the battlefield in a coordinated and planned way.\nEvery scenario has multiple computer player battle plans for replayability, which, coupled with the game’s base computer player, which reacts and deviates as needed from those plans, means every battle is dynamic and different.\nRefined unit SOPs (Standard Operating Procedures) and order queuing with an improved user interface for both new and experienced players.\nIllumination rounds light up the night skies and help see enemies.\nImproved AI and UI for formation moves and unit behaviors like withdrawal and target selections.\nRefined control and improved UI for resupply of ammunition and setting of critical munitions to resupply.\nImproved spotting and combat models\nNew and refined information dialogs and overlays provide important details to the players.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Flashpoint.Campaigns.Cold.War.Lowland.Lions-TENOKE ISO release: tenoke-flashpoint.campaigns.cold.war.lowland.lions.iso (1,664,030,720 bytes)",
+          "Game version: v3.1.0.10962s; Lowland Lions DLC is included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 1.5 GB to 671 MB)",
+          "Installation takes two minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 1.4 GB",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-06T19:24:20.026603+00:00"
     },
     {
       "id": "forever-skies",

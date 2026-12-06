@@ -1,9 +1,24 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-05T23:54:21.085893+00:00",
+  "generated_at": "2026-12-06T01:36:59.452193+00:00",
   "source_pages": 829,
   "last_full_scan_at": "2026-12-05T15:51:17.161844+00:00",
   "games": [
+    {
+      "id": "dragon-quest-monsters-the-withered-world",
+      "title": "DRAGON QUEST MONSTERS: The Withered World – Digital Deluxe Edition, v1.0.1.0 + 19 DLCs",
+      "source_url": "https://fitgirl-repacks.site/dragon-quest-monsters-the-withered-world/",
+      "image_url": "https://i4.imageban.ru/out/2026/12/06/9846e5e75da6593f312d3cbf9e6ceb92.jpg",
+      "post_date": "2026-12-06T04:36:32+03:00",
+      "genres": [
+        "Digital pets",
+        "RPG",
+        "Third-person",
+        "3D",
+        "Turn-based"
+      ],
+      "repack_size": "20.6 GB"
+    },
     {
       "id": "edge-of-memories",
       "title": "Edge of Memories: Deluxe Edition + 5 DLCs/Bonuses",

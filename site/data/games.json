@@ -1,9 +1,92 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-07T01:07:25.479380+00:00",
+  "generated_at": "2026-12-07T02:08:58.627620+00:00",
   "source_pages": 829,
   "last_full_scan_at": "2026-12-06T15:52:40.797730+00:00",
   "games": [
+    {
+      "id": "the-outer-worlds-2",
+      "title": "The Outer Worlds 2 – v2.1.0.0 + 7 DLCs/Bonuses",
+      "source_url": "https://fitgirl-repacks.site/the-outer-worlds-2/",
+      "image_url": "https://i1.imageban.ru/out/2025/10/26/6f609ce46b2596803671813850a4190e.jpg",
+      "post_date": "2026-12-07T04:20:09+03:00",
+      "genres": [
+        "Action",
+        "Shooter",
+        "RPG",
+        "First-person",
+        "3D"
+      ],
+      "repack_size": "62.9 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/03/5c/035c7b45-58c8-4bb8-9e39-49e7365eb56d.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/03/5c/035c7b45-58c8-4bb8-9e39-49e7365eb56d.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/f2/9d/f29de48a-5b9b-48a3-9b52-01107da4b280.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/f2/9d/f29de48a-5b9b-48a3-9b52-01107da4b280.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/94/89/9489de0c-d712-4f00-86b9-23c7ee4a64a0.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/94/89/9489de0c-d712-4f00-86b9-23c7ee4a64a0.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/47/7f/477f08ad-e0b5-436f-b77e-3f931f1631ba.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/47/7f/477f08ad-e0b5-436f-b77e-3f931f1631ba.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/f3/70/f370d4bb-5fe4-437a-97b2-3feeee23f6b9.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/f3/70/f370d4bb-5fe4-437a-97b2-3feeee23f6b9.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/db/ad/dbad8b24-2bc7-4a6a-9463-45f55c30098a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/db/ad/dbad8b24-2bc7-4a6a-9463-45f55c30098a.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
+      "details": {
+        "description": "The Outer Worlds 2 is the eagerly-awaited sequel to the award-winning first-person sci-fi RPG from Obsidian Entertainment (just look at the exciting number of dashes in this sentence!). Time to clear your calendar – get ready for an action-packed adventure with a new crew, new weapons, and new enemies in a new colony! So much newness!\nAs a daring and most likely good-looking Earth Directorate agent, you must uncover the source of devastating rifts threatening to destroy all of humanity. Your investigation leads to Arcadia, home of skip drive technology, where the fate of the colony, and ultimately the entire galaxy, rests on your decisions – your strengths, your flaws, your crew, and the factions you choose to trust.\nHigh Fidelity Graphics\n– Explore Arcadia with stunning visual detail. The Outer Worlds 2 supports true 4K resolution on compatible devices and unlocked framerates on PC, delivering smooth performance across sprawling alien landscapes, neon-lit cities, and fractured space environments.\nRay Tracing\n– Ray tracing adds depth and realism across Arcadia. From glowing rift anomalies to the reflections of neon signs on rain-soaked streets, advanced lighting, shadows, and reflections create a more dynamic and immersive experience.\nDLSS, FSR, and XeSS Support\n– Play with optimized performance across the board. The Outer Worlds 2 supports NVIDIA DLSS, AMD FSR, and Intel XeSS upscaling, ensuring sharp visuals and higher frame rates no matter your GPU.\nHDR\n– Step into Arcadia with high dynamic range support. HDR enhances contrast and color depth across compatible displays, making every neon light, alien sky, and weapon blast more vivid and lifelike.\nUltra-wide Support\n– See more of Arcadia with ultra-wide 21:9 display support. From massive corporate facilities to the vastness of space, a wider field of view delivers a more cinematic perspective on the colony’s fractured future.",
+        "game_features": [
+          "EXPLORE A NEW FRONTIER",
+          "The Arcadia colony is engulfed in a factional war, as the Protectorate’s so-called benevolent rule is challenged by the rebellion of their religious order and a corporate invasion. As destructive rifts spread across the colony, each faction fights to control or close them for their own ends. Navigate diverse zones, uncover hidden lore, and shape the fate of a system on the brink!",
+          "YOUR COMMANDER, YOUR WAY",
+          "Build your character with the abilities and choices that reflect your playstyle. The colony reacts to your every move, crafting a narrative that’s yours to own – whether you’re a disciple of diplomacy, an astute strategist, a crusader for chaos, or something different altogether. And yes, you can dumb!",
+          "ENLIST YOUR COMPANIONS",
+          "Recruit companions with unique traits, backgrounds and goals. Whether you choose to help them achieve their ambitions or steer them toward your own objectives, your influence shapes their growth (or death), making them an integral part of the immersive story you create together.",
+          "Included DLCs:",
+          "Commander Zane’s Battle Pack",
+          "Pet Tie-in",
+          "Pet Tie-in 2",
+          "Premium Content (Corporate Appreciation Prize Pack)",
+          "Digital Artbook & Soundtrack"
+        ],
+        "repack_features": [
+          "Based on The.Outer.Worlds.2.v1.2.0.1-TENOKE ISO release: tenoke-the.outer.worlds.2.v1.2.0.1.iso (90,770,802,688 bytes)",
+          "Game version: v1.2.0.1; 5 DLCs/Bonuses are included. Just like every single release of this game out there, this is NOT Premium Edition, because no DLCs of DLC Pass has been released yet",
+          "Additional OST in OGG format (direct lossless convert from bonus resources) added",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of bonus content (application + extracted soundtrack)",
+          "Significantly smaller archive size (compressed from 84.5 to 57.5/62.8 GB)",
+          "Installation takes from 50 minutes (on 24-threads CPU) up to 2 hours (on 8-threads CPU)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 84.4 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
+    },
     {
       "id": "thief-the-dark-project-remastered",
       "title": "Thief: The Dark Project Remastered",
@@ -45798,89 +45881,6 @@
           "Installation takes 1-2 minutes (depending on your system)",
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: 2.7 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
-    },
-    {
-      "id": "the-outer-worlds-2",
-      "title": "The Outer Worlds 2 – v1.2.0.1 + 5 DLCs/Bonuses",
-      "source_url": "https://fitgirl-repacks.site/the-outer-worlds-2/",
-      "image_url": "https://i1.imageban.ru/out/2025/10/26/6f609ce46b2596803671813850a4190e.jpg",
-      "post_date": "2026-07-24T03:00:09+03:00",
-      "genres": [
-        "Action",
-        "Shooter",
-        "RPG",
-        "First-person",
-        "3D"
-      ],
-      "repack_size": "57.5 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/03/5c/035c7b45-58c8-4bb8-9e39-49e7365eb56d.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/03/5c/035c7b45-58c8-4bb8-9e39-49e7365eb56d.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/f2/9d/f29de48a-5b9b-48a3-9b52-01107da4b280.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/f2/9d/f29de48a-5b9b-48a3-9b52-01107da4b280.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/94/89/9489de0c-d712-4f00-86b9-23c7ee4a64a0.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/94/89/9489de0c-d712-4f00-86b9-23c7ee4a64a0.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/47/7f/477f08ad-e0b5-436f-b77e-3f931f1631ba.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/47/7f/477f08ad-e0b5-436f-b77e-3f931f1631ba.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/f3/70/f370d4bb-5fe4-437a-97b2-3feeee23f6b9.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/f3/70/f370d4bb-5fe4-437a-97b2-3feeee23f6b9.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/db/ad/dbad8b24-2bc7-4a6a-9463-45f55c30098a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/db/ad/dbad8b24-2bc7-4a6a-9463-45f55c30098a.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
-      "details": {
-        "description": "The Outer Worlds 2 is the eagerly-awaited sequel to the award-winning first-person sci-fi RPG from Obsidian Entertainment (just look at the exciting number of dashes in this sentence!). Time to clear your calendar – get ready for an action-packed adventure with a new crew, new weapons, and new enemies in a new colony! So much newness!\nAs a daring and most likely good-looking Earth Directorate agent, you must uncover the source of devastating rifts threatening to destroy all of humanity. Your investigation leads to Arcadia, home of skip drive technology, where the fate of the colony, and ultimately the entire galaxy, rests on your decisions – your strengths, your flaws, your crew, and the factions you choose to trust.\nHigh Fidelity Graphics\n– Explore Arcadia with stunning visual detail. The Outer Worlds 2 supports true 4K resolution on compatible devices and unlocked framerates on PC, delivering smooth performance across sprawling alien landscapes, neon-lit cities, and fractured space environments.\nRay Tracing\n– Ray tracing adds depth and realism across Arcadia. From glowing rift anomalies to the reflections of neon signs on rain-soaked streets, advanced lighting, shadows, and reflections create a more dynamic and immersive experience.\nDLSS, FSR, and XeSS Support\n– Play with optimized performance across the board. The Outer Worlds 2 supports NVIDIA DLSS, AMD FSR, and Intel XeSS upscaling, ensuring sharp visuals and higher frame rates no matter your GPU.\nHDR\n– Step into Arcadia with high dynamic range support. HDR enhances contrast and color depth across compatible displays, making every neon light, alien sky, and weapon blast more vivid and lifelike.\nUltra-wide Support\n– See more of Arcadia with ultra-wide 21:9 display support. From massive corporate facilities to the vastness of space, a wider field of view delivers a more cinematic perspective on the colony’s fractured future.",
-        "game_features": [
-          "EXPLORE A NEW FRONTIER",
-          "The Arcadia colony is engulfed in a factional war, as the Protectorate’s so-called benevolent rule is challenged by the rebellion of their religious order and a corporate invasion. As destructive rifts spread across the colony, each faction fights to control or close them for their own ends. Navigate diverse zones, uncover hidden lore, and shape the fate of a system on the brink!",
-          "YOUR COMMANDER, YOUR WAY",
-          "Build your character with the abilities and choices that reflect your playstyle. The colony reacts to your every move, crafting a narrative that’s yours to own – whether you’re a disciple of diplomacy, an astute strategist, a crusader for chaos, or something different altogether. And yes, you can dumb!",
-          "ENLIST YOUR COMPANIONS",
-          "Recruit companions with unique traits, backgrounds and goals. Whether you choose to help them achieve their ambitions or steer them toward your own objectives, your influence shapes their growth (or death), making them an integral part of the immersive story you create together.",
-          "Included DLCs:",
-          "Commander Zane’s Battle Pack",
-          "Pet Tie-in",
-          "Pet Tie-in 2",
-          "Premium Content (Corporate Appreciation Prize Pack)",
-          "Digital Artbook & Soundtrack"
-        ],
-        "repack_features": [
-          "Based on The.Outer.Worlds.2.v1.2.0.1-TENOKE ISO release: tenoke-the.outer.worlds.2.v1.2.0.1.iso (90,770,802,688 bytes)",
-          "Game version: v1.2.0.1; 5 DLCs/Bonuses are included. Just like every single release of this game out there, this is NOT Premium Edition, because no DLCs of DLC Pass has been released yet",
-          "Additional OST in OGG format (direct lossless convert from bonus resources) added",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Selective Download feature: you may skip downloading and installing of bonus content (application + extracted soundtrack)",
-          "Significantly smaller archive size (compressed from 84.5 to 57.5/62.8 GB)",
-          "Installation takes from 50 minutes (on 24-threads CPU) up to 2 hours (on 8-threads CPU)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: up to 84.4 GB",
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"

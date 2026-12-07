@@ -1,9 +1,23 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-07T18:31:35.786231+00:00",
+  "generated_at": "2026-12-07T22:45:08.433667+00:00",
   "source_pages": 830,
   "last_full_scan_at": "2026-12-07T16:03:19.795915+00:00",
   "games": [
+    {
+      "id": "warlords-4-heroes-of-etheria-remastered",
+      "title": "Warlords IV: Heroes of Etheria (Remastered) – v1.0.6",
+      "source_url": "https://fitgirl-repacks.site/warlords-4-heroes-of-etheria-remastered/",
+      "image_url": "https://i8.imageban.ru/out/2026/12/07/f4e5cc6ccc453c93fcfa306c17587c3a.jpg",
+      "post_date": "2026-12-08T00:02:16+03:00",
+      "genres": [
+        "Strategy",
+        "Isometric",
+        "2D",
+        "Turn-based"
+      ],
+      "repack_size": "437 MB"
+    },
     {
       "id": "horses-of-hoofprint-bay",
       "title": "Horses of Hoofprint Bay – v1.0.1",

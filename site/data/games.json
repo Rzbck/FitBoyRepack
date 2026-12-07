@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-07T01:06:28.710833+00:00",
+  "generated_at": "2026-12-07T01:07:25.479380+00:00",
   "source_pages": 829,
   "last_full_scan_at": "2026-12-06T15:52:40.797730+00:00",
   "games": [
@@ -16,7 +16,59 @@
         "First-person",
         "3D"
       ],
-      "repack_size": "4.7 GB"
+      "repack_size": "4.7 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/11/a4/11a44377-0a6c-40c7-ae86-c90363582e53.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/11/a4/11a44377-0a6c-40c7-ae86-c90363582e53.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/dc/25/dc25f240-713a-4eca-bd28-cd8fcd4b272c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/dc/25/dc25f240-713a-4eca-bd28-cd8fcd4b272c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/c2/5c/c25c2397-d3c5-43b6-9dbc-a77aaa381900.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c2/5c/c25c2397-d3c5-43b6-9dbc-a77aaa381900.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/3d/57/3d572cb7-6633-42e2-9418-b55e7332208a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/3d/57/3d572cb7-6633-42e2-9418-b55e7332208a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/73/88/738885f8-3088-43c2-b9c1-ce5764bb7c39.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/73/88/738885f8-3088-43c2-b9c1-ce5764bb7c39.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/27/07/2707cd77-de07-4b9c-91f7-0ba0424086ff.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/27/07/2707cd77-de07-4b9c-91f7-0ba0424086ff.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-07T01:07:25.478279+00:00",
+      "details": {
+        "description": "In Thief: The Dark Project Remastered, Nightdive Studios brings back the pioneering 3D stealth game from Looking Glass Studios. Described by its developers as a “first-person sneaker,” the 1998 title challenged norms with its non-confrontational gameplay at a time when most first-person games prioritized combat. Thief was the first stealth game to use light and sound as game mechanics to help you hide from and sneak up on characters, rather than simply attacking them. Remastered with Nightdive’s KEX Engine, the release includes Thief: The Dark Project and the additional missions, content and updates from the 1999 Thief Gold re-release. Explore unscripted, maze-like levels with advanced NPCs, who can hear, speak, and sound alarms if you make a wrong move. Each mission includes 3 difficulty settings with different objectives for maximum replayability.\nPlay as Garrett, an orphan rescued from the streets by the Keepers—a secretive, ancient order dedicated to maintaining balance in the world—and trained to become a Master Thief. Using minimal weapons and maximum stealth, you must keep to the shadows and move quietly to complete missions and collect treasure without too many casualties. Use your blackjack to knock enemies unconscious, your sword when you need to battle, and an assortment of unique arrows that aid in your covert quest. Uncover the hidden agendas of your allies and enemies as you play through an unravelling story of deception and revenge.\nThief: The Dark Project Remastered includes enhancements to graphic textures, models, animations, and more. Also includes quality of life improvements, weapons and items wheel, mission selector, and built-in support for custom campaigns.\nKey Features:\nThe pioneering 3D stealth game, remastered using Nightdive’s proprietary KEX Engine.\nThief: The Dark Project Remastered includes all content from Thief: The Dark Project (12 huge missions with multiple environments) and the Thief: Gold update (3 new missions, which deepen the plot and add five new types of enemies).\nUp to 4K 120FPS visuals.\nModern gamepad support adds a new weapon wheel, rumble, and motion/gyro controls.\nAchievements\nA Vault filled with a treasure trove of behind-the-scenes.\nGraphic enhancements to textures, models, animations and more. Small fixes to the original level design.\nQuality of life improvements include a weapon and item wheel to quickly select tools and gadgets.\nReplay any mission you have previously completed with a mission selector.\nBuilt-in support for custom campaigns, enabling access to thousands of hours of additional content.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Thief.The.Dark.Project.Remastered-RUNE ISO release: rune-thief.the.dark.project.remastered.iso (6,945,308,672 bytes)",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Smaller archive size (compressed from 6.5 to 4.7 GB)",
+          "Installation takes 3-6 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 9.2 GB (14.5 GB during installation)",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-07T01:07:25.478279+00:00"
     },
     {
       "id": "poop-killer-the-golden-fart",

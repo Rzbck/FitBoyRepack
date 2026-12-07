@@ -1,9 +1,24 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-07T16:03:19.795915+00:00",
-  "source_pages": 829,
+  "generated_at": "2026-12-07T18:30:31.942578+00:00",
+  "source_pages": 830,
   "last_full_scan_at": "2026-12-07T16:03:19.795915+00:00",
   "games": [
+    {
+      "id": "horses-of-hoofprint-bay",
+      "title": "Horses of Hoofprint Bay – v1.0.1",
+      "source_url": "https://fitgirl-repacks.site/horses-of-hoofprint-bay/",
+      "image_url": "https://i7.imageban.ru/out/2026/12/07/c136f333a68080747fe3bb13ce23a629.jpg",
+      "post_date": "2026-12-07T21:24:36+03:00",
+      "genres": [
+        "Lifestyle",
+        "Managerial",
+        "Side",
+        "Top-down",
+        "2D"
+      ],
+      "repack_size": "438 MB"
+    },
     {
       "id": "the-outer-worlds-2",
       "title": "The Outer Worlds 2 – v2.1.0.0 + 7 DLCs/Bonuses",

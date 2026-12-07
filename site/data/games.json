@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-07T22:45:08.433667+00:00",
+  "generated_at": "2026-12-07T22:46:09.262797+00:00",
   "source_pages": 830,
   "last_full_scan_at": "2026-12-07T16:03:19.795915+00:00",
   "games": [
@@ -16,7 +16,59 @@
         "2D",
         "Turn-based"
       ],
-      "repack_size": "437 MB"
+      "repack_size": "437 MB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/4c/fc/4cfcab4e-f26d-406a-bab3-8909dd5d3628.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/4c/fc/4cfcab4e-f26d-406a-bab3-8909dd5d3628.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/56/9d/569dc7a7-4449-4889-80ae-7a0099d0d355.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/56/9d/569dc7a7-4449-4889-80ae-7a0099d0d355.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/cd/cc/cdcc3766-6de0-4c12-87b6-735c89fd8b59.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/cd/cc/cdcc3766-6de0-4c12-87b6-735c89fd8b59.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/6b/38/6b382e0f-a7ba-40a6-b921-5f00833ae03e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/6b/38/6b382e0f-a7ba-40a6-b921-5f00833ae03e.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/8d/43/8d431fe7-0d0a-42d8-a3f1-f4bead4333b4.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/8d/43/8d431fe7-0d0a-42d8-a3f1-f4bead4333b4.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/30/60/306090f5-6b40-4fdc-9509-4b02912e9dd6.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/30/60/306090f5-6b40-4fdc-9509-4b02912e9dd6.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-07T22:46:09.261469+00:00",
+      "details": {
+        "description": "FOR THOSE WHO WANT MORE THAN ADVENTURE!\nWarlords IV is a unique blend of role-playing and turn-based strategy gaming. The game centers around your hero, who plays a pivotal role in the success or failure of your military and economic efforts.\nWarlords IV is set in the troubled land of Etheria. Old foes such as Dwarves, Elves and Orcs have resumed their ancient hostilities and the Undead legions of Lord Bane have returned. The Sirians continue their quest for dominance, and the unquiet whispers speak of the Volturnans, a race even more evil than the Undead.\nNow is the time for the races of Etheria to come together and engage in the final battle between Good and Evil. It is a time for Heroes!\nBACK ON MODERN SYSTEMS\nOriginally released in 2003, Warlords IV: Heroes of Etheria is a turn-based fantasy strategy game by Infinite Interactive, designed by series creator Steve Fawkner. The final mainline entry in the long-running Warlords series, it streamlined the formula into fast, tactical battles. Now available for the first time on Steam, it runs smoothly on modern systems and builds on the work of the Warlords community.\nFEATURES\nA tactical combat system that lets you watch the results of your armies in action\nA strategic, non-linear campaign plus random maps and a wide variety of victory conditions deliver a game with great replay value\n10 races and 60 units for epic battle\nFive spheres of magic to master\nThorough and resourceful AI at both strategic and tactical levels\nENHANCEMENTS\nRuns smoothly on modern Windows systems\nPlays in 16:9 borderless widescreen, with improved Alt+Tab behaviour\nSupports modern resolutions, including 4K\nBuilt on top of the community fixes from patch 1.05b\nIncludes the community-made Amthor campaign: ten bonus scenarios, shipped in the Extras folder\nShips with the community-made Warlord & Retinue Editor\nAdded Steam Cloud support and Steam Achievements",
+        "game_features": [],
+        "repack_features": [
+          "Based on Warlords_IV_Heroes_of_Etheria-DINOByTES ISO release: din-wivhoe.iso (766,345,216 bytes)",
+          "Game version: v1.0.6",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 731 to 437 MB)",
+          "Installation takes one minute",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 755 MB",
+          "Language can be changed in “Language.ini”",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-07T22:46:09.261469+00:00"
     },
     {
       "id": "horses-of-hoofprint-bay",

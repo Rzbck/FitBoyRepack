@@ -1,9 +1,23 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-06T23:44:02.814872+00:00",
+  "generated_at": "2026-12-07T01:06:28.710833+00:00",
   "source_pages": 829,
   "last_full_scan_at": "2026-12-06T15:52:40.797730+00:00",
   "games": [
+    {
+      "id": "thief-the-dark-project-remastered",
+      "title": "Thief: The Dark Project Remastered",
+      "source_url": "https://fitgirl-repacks.site/thief-the-dark-project-remastered/",
+      "image_url": "https://i4.imageban.ru/out/2026/12/07/c7bfd70504aea9f765e97d8c6f8b310d.jpg",
+      "post_date": "2026-12-07T03:53:12+03:00",
+      "genres": [
+        "Action",
+        "Stealth",
+        "First-person",
+        "3D"
+      ],
+      "repack_size": "4.7 GB"
+    },
     {
       "id": "poop-killer-the-golden-fart",
       "title": "Poop Killer: The Golden Fart – Deluxe Edition + Bonus OST",

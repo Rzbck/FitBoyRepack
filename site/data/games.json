@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-07T18:30:31.942578+00:00",
+  "generated_at": "2026-12-07T18:31:35.786231+00:00",
   "source_pages": 830,
   "last_full_scan_at": "2026-12-07T16:03:19.795915+00:00",
   "games": [
@@ -17,7 +17,59 @@
         "Top-down",
         "2D"
       ],
-      "repack_size": "438 MB"
+      "repack_size": "438 MB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/4f/bf/4fbfc922-a723-4b3d-9170-3c9ab58226cd.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/4f/bf/4fbfc922-a723-4b3d-9170-3c9ab58226cd.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/7e/9b/7e9b3787-a3eb-42e3-b460-22c43461049d.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/7e/9b/7e9b3787-a3eb-42e3-b460-22c43461049d.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/56/bb/56bb5490-7f3d-4dbd-907b-6f003f32cdf8.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/56/bb/56bb5490-7f3d-4dbd-907b-6f003f32cdf8.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/1a/a3/1aa3bb04-82b0-49bf-ab80-a39c8a298971.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/1a/a3/1aa3bb04-82b0-49bf-ab80-a39c8a298971.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/57/88/57880657-225a-47f0-a882-3f0ab7a8378e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/57/88/57880657-225a-47f0-a882-3f0ab7a8378e.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/d3/3a/d33af8c7-63bc-4ae5-972f-44b49aa0109e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d3/3a/d33af8c7-63bc-4ae5-972f-44b49aa0109e.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-07T18:31:35.784390+00:00",
+      "details": {
+        "description": "Your very own barn\nYou’ve finally saved up the money to get a plot of land with a run-down shack of a stable – It’s not much but it’s yours. Time for you and your trusted mare to start training, so you can participate in tournaments in the nearby town and grow your ramshackle yard into the stud farm of your dreams!\nTake Care of your Horse(s)\nGroom and comb your horses in crisp, satisfying care interactions that are grounded in realism without being tedious. Use your brush and hoofpick to avoid saddle sores and abscesses, and treat scrapes and injuries appropriately when they happen.\nTrain, Compete, Explore\nComplete training exercises and build up your horse’s strength and confidence to qualify for competitions and earn prize money in show jumping and cross country. Take your horses out on trail rides for a change of pace and scenery – Whether it’s in the forest, along the beach or through the mountains, you get to enjoy beautiful vistas and you never know what you might find along the way!\nBreed & Evolve\nBreed adorable foals to improve your stock over time. Foals will inherit a mix of their parents’ coloring, white patterns and even personality traits. Carefully plan your stallion and mare pairings to bring out the best in your offspring, whether you’re going for looks or stats.\nUpgrade & Manage\nSave up for upgrading your buildings to make space for more horses and better meeting their needs. Hire staff to stay on top of care and training for a growing herd. Advanced building stages will unlock new training courses, staff applications and a high tech breeding station lab allows you to preview possible foals and sell more stud services.\nLearn about the game and real horses\nHorses of Hoofprint Bay is made by three horse girls who care a lot about these animals. While not every aspect of the game is completely realistic, we strive to be accurate and educational in every way that doesn’t compromise gameplay fun. An in-game library contains a lot of relevant equestrian knowledge about in-game and real life horses!\nCustomize and Modify\nEdit the appearance of your character and tack items with built-in color picking tools, or even modify the game files to your liking to create custom color palettes. Whether you prefer sticking to a curated selection of available customization items and color combos, or want to start digging into easily accessible textures and text files to alter the appearance of horses and characters is entirely up to you.\nThis game is made entirely by humans without the assistance of generative AI.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Horses.of.Hoofprint.Bay-TENOKE ISO release: tenoke-horses.of.hoofprint.bay.iso (3,522,832,384 bytes)",
+          "Game version: v1.0.1",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 3.3 GB to 438 MB)",
+          "Installation takes one minute",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 3.3 GB",
+          "Language can be changed in game settings",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-07T18:31:35.784390+00:00"
     },
     {
       "id": "the-outer-worlds-2",

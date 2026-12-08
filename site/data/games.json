@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-08T07:54:02.728357+00:00",
+  "generated_at": "2026-12-08T07:55:05.398659+00:00",
   "source_pages": 830,
   "last_full_scan_at": "2026-12-07T16:03:19.795915+00:00",
   "games": [
@@ -17,7 +17,80 @@
         "3D",
         "Japanese"
       ],
-      "repack_size": "59.7 GB"
+      "repack_size": "59.7 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/1d/60/1d60c95a-0bc5-4d28-8287-39968da6b355.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/1d/60/1d60c95a-0bc5-4d28-8287-39968da6b355.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a1/be/a1bee6fa-33ed-4ae5-975e-c0e295d8e5b7.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a1/be/a1bee6fa-33ed-4ae5-975e-c0e295d8e5b7.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/9d/29/9d2985c4-f210-4c3e-8e69-b2b35f513b48.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/9d/29/9d2985c4-f210-4c3e-8e69-b2b35f513b48.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/0b/20/0b201373-d52f-4ac8-895b-c6d3f1a1edac.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/0b/20/0b201373-d52f-4ac8-895b-c6d3f1a1edac.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b3/03/b3035a03-5ad1-4851-91db-97eb2ead861e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b3/03/b3035a03-5ad1-4851-91db-97eb2ead861e.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/f3/3f/f33f3f65-a334-4312-964b-aa0f3b1aca47.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/f3/3f/f33f3f65-a334-4312-964b-aa0f3b1aca47.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-08T07:55:05.396406+00:00",
+      "details": {
+        "description": "Experience the story of Attack on Titan from beginning to end\nThis title is a compilation of the Attack on Titan game series, allowing you to experience the story from its beginning to its conclusion. The",
+        "game_features": [
+          "brand-new story developments in addition to intense new battles against the Nine Titans, who make their first in-game appearance here. Memorable scenes from previous titles have also been rebuilt to offer a fresh experience.",
+          "Omni-directional mobility action—soar through the air and slay Titans",
+          "The omni-directional mobility action has evolved, letting you zip through the air with even greater freedom. Titans now move in more varied and unpredictable ways, posing an even deadlier threat. Together, these upgrades deliver intense battles where you read each Titan’s movements on the fly and take them down with flexible, responsive tactics. You can also turn on simple controls, so even players who aren’t confident with action games can pull off maneuvers worthy of a veteran Scout.",
+          "Assemble your own squad and undertake deadly Exterior Missions",
+          "A new feature, Special Exterior Missions, makes its debut in this title. Together with your squadmates, you will take on life-or-death missions in the vast and perilous world outside the walls. Faced with the overwhelming threat of oncoming Titans, whether you advance or retreat is a decision entrusted to you, the squad leader.",
+          "PC Features",
+          "Support for various gamepads",
+          "Freely customizable mouse and keyboard controls",
+          "4K Ultra HD resolution support",
+          "Ultrawide monitor support",
+          "Support for various upscaling technologies",
+          "HDR & high refresh rate monitor support",
+          "Included DLCs:",
+          "Starter Item Pack",
+          "Original Equipment Pack",
+          "Character Customization Pack",
+          "Character Customization Item: Wings of Freedom Earrings",
+          "Character Customization Item: Wings of Freedom Hoodie",
+          "Digital Deluxe Edition Upgrade Pack"
+        ],
+        "repack_features": [
+          "Based on Attack.on.Titan.3-RUNE ISO release: rune-attack.on.titan.3.iso (101,168,414,720 bytes)",
+          "Game version: v01.02.00; 6 DLCs are included",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 94.2 to 59.7 GB)",
+          "Installation takes 8-45 minutes (depending on your system, mostly on drive speed)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 118.5 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-08T07:55:05.396406+00:00"
     },
     {
       "id": "ready-or-not",

@@ -1,9 +1,23 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-08T07:55:05.398659+00:00",
+  "generated_at": "2026-12-08T19:49:28.098452+00:00",
   "source_pages": 830,
   "last_full_scan_at": "2026-12-07T16:03:19.795915+00:00",
   "games": [
+    {
+      "id": "aeterna-lucis",
+      "title": "Aeterna Lucis – v1.25.0",
+      "source_url": "https://fitgirl-repacks.site/aeterna-lucis/",
+      "image_url": "https://i4.imageban.ru/out/2026/12/08/9dad3aed93868db21c26dd75c6d7102d.jpg",
+      "post_date": "2026-12-08T20:30:54+03:00",
+      "genres": [
+        "Arcade",
+        "Jump and run",
+        "Side",
+        "2D"
+      ],
+      "repack_size": "3.8 GB"
+    },
     {
       "id": "attack-on-titan-3",
       "title": "Attack on Titan 3 / A.O.T. 3 – v01.02.00 + 6 DLCs",

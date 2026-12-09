@@ -1,9 +1,78 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-09T20:23:03.119300+00:00",
-  "source_pages": 830,
+  "generated_at": "2026-12-09T21:20:37.462240+00:00",
+  "source_pages": 831,
   "last_full_scan_at": "2026-12-09T00:44:14.536007+00:00",
   "games": [
+    {
+      "id": "factorio",
+      "title": "Factorio – v2.1.25 (Build 88022) + Space Age DLC + Bonus Soundtracks",
+      "source_url": "https://fitgirl-repacks.site/factorio/",
+      "image_url": "https://i5.imageban.ru/out/2022/08/31/2580b8a3e90e11e9ae2cd9157c222169.jpg",
+      "post_date": "2026-12-10T00:01:40+03:00",
+      "genres": [
+        "Managerial",
+        "Strategy",
+        "Top-down",
+        "2D",
+        "Real-time"
+      ],
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/e0/e1/e0e1935d-9d63-4c1c-97e8-13e982e3300b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e0/e1/e0e1935d-9d63-4c1c-97e8-13e982e3300b.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/4c/cf/4ccf5aea-d4a7-4ac4-b5cc-7ef3b4568c1c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/4c/cf/4ccf5aea-d4a7-4ac4-b5cc-7ef3b4568c1c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/85/8e/858ef4e0-e93b-442e-a946-33c0c99a39d2.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/85/8e/858ef4e0-e93b-442e-a946-33c0c99a39d2.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ed/f2/edf2a879-d5eb-4f69-a12c-b2e8867d5da3.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ed/f2/edf2a879-d5eb-4f69-a12c-b2e8867d5da3.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/75/a2/75a2a3d5-63d9-4e26-bc58-cf54128dd3f0.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/75/a2/75a2a3d5-63d9-4e26-bc58-cf54128dd3f0.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/73/63/7363a408-837a-4649-8a98-fd213a321c9e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/73/63/7363a408-837a-4649-8a98-fd213a321c9e.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
+      "details": {
+        "description": "Factorio is a game in which you build and maintain factories. You will be mining resources, researching technologies, building infrastructure, automating production and fighting enemies. In the beginning you will find yourself chopping trees, mining ores and crafting mechanical arms and transport belts by hand, but in short time you can become an industrial powerhouse, with huge solar fields, oil refining and cracking, manufacture and deployment of construction and logistic robots, all for your resource needs. However this heavy exploitation of the planet’s resources does not sit nicely with the locals, so you will have to be prepared to defend yourself and your machine empire.\nJoin forces with other players in cooperative Multiplayer, create huge factories, collaborate and delegate tasks between you and your friends. Add mods to increase your enjoyment, from small tweak and helper mods to complete game overhauls, Factorio’s ground-up Modding support has allowed content creators from around the world to design interesting and innovative features. While the core gameplay is in the form of the freeplay scenario, there are a range of interesting challenges in the form of Scenarios. If you don’t find any maps or scenarios you enjoy, you can create your own with the in-game Map Editor, place down entities, enemies, and terrain in any way you like, and even add your own custom script to make for interesting gameplay.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Factorio.v2.0.72-TENOKE ISO release: tenoke-factorio.v2.0.72.iso (9,931,778,048 bytes)",
+          "Game version: v2.0.72 (Build 84292); Space Age DLC is included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "Bonus OSTs in FLAC format nullified, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of bonus OSTs in MP3 format",
+          "Smaller archive size (compressed from 9.2 to 3.3/4.6 GB)",
+          "Installation takes 5-24 minutes (depending on your system and selected components)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 9.2 GB",
+          "Language can be changed in game settings (restart required)",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
+    },
     {
       "id": "the-journey-home",
       "title": "The Journey Home",
@@ -120880,75 +120949,6 @@
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: 6.3 GB",
           "Language can be changed in game settings",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
-    },
-    {
-      "id": "factorio",
-      "title": "Factorio – v2.0.72 (Build 84292) + Space Age DLC + Bonus Soundtracks",
-      "source_url": "https://fitgirl-repacks.site/factorio/",
-      "image_url": "https://i5.imageban.ru/out/2022/08/31/2580b8a3e90e11e9ae2cd9157c222169.jpg",
-      "post_date": "2025-11-10T01:00:40+03:00",
-      "genres": [
-        "Managerial",
-        "Strategy",
-        "Top-down",
-        "2D",
-        "Real-time"
-      ],
-      "repack_size": "N/A",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/e0/e1/e0e1935d-9d63-4c1c-97e8-13e982e3300b.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/e0/e1/e0e1935d-9d63-4c1c-97e8-13e982e3300b.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/4c/cf/4ccf5aea-d4a7-4ac4-b5cc-7ef3b4568c1c.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/4c/cf/4ccf5aea-d4a7-4ac4-b5cc-7ef3b4568c1c.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/85/8e/858ef4e0-e93b-442e-a946-33c0c99a39d2.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/85/8e/858ef4e0-e93b-442e-a946-33c0c99a39d2.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/ed/f2/edf2a879-d5eb-4f69-a12c-b2e8867d5da3.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/ed/f2/edf2a879-d5eb-4f69-a12c-b2e8867d5da3.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/75/a2/75a2a3d5-63d9-4e26-bc58-cf54128dd3f0.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/75/a2/75a2a3d5-63d9-4e26-bc58-cf54128dd3f0.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/73/63/7363a408-837a-4649-8a98-fd213a321c9e.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/73/63/7363a408-837a-4649-8a98-fd213a321c9e.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
-      "details": {
-        "description": "Factorio is a game in which you build and maintain factories. You will be mining resources, researching technologies, building infrastructure, automating production and fighting enemies. In the beginning you will find yourself chopping trees, mining ores and crafting mechanical arms and transport belts by hand, but in short time you can become an industrial powerhouse, with huge solar fields, oil refining and cracking, manufacture and deployment of construction and logistic robots, all for your resource needs. However this heavy exploitation of the planet’s resources does not sit nicely with the locals, so you will have to be prepared to defend yourself and your machine empire.\nJoin forces with other players in cooperative Multiplayer, create huge factories, collaborate and delegate tasks between you and your friends. Add mods to increase your enjoyment, from small tweak and helper mods to complete game overhauls, Factorio’s ground-up Modding support has allowed content creators from around the world to design interesting and innovative features. While the core gameplay is in the form of the freeplay scenario, there are a range of interesting challenges in the form of Scenarios. If you don’t find any maps or scenarios you enjoy, you can create your own with the in-game Map Editor, place down entities, enemies, and terrain in any way you like, and even add your own custom script to make for interesting gameplay.",
-        "game_features": [],
-        "repack_features": [
-          "Based on Factorio.v2.0.72-TENOKE ISO release: tenoke-factorio.v2.0.72.iso (9,931,778,048 bytes)",
-          "Game version: v2.0.72 (Build 84292); Space Age DLC is included and activated",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "Bonus OSTs in FLAC format nullified, NOTHING re-encoded",
-          "Selective Download feature: you may skip downloading and installing of bonus OSTs in MP3 format",
-          "Smaller archive size (compressed from 9.2 to 3.3/4.6 GB)",
-          "Installation takes 5-24 minutes (depending on your system and selected components)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: up to 9.2 GB",
-          "Language can be changed in game settings (restart required)",
-          "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },

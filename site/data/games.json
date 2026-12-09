@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-09T17:47:55.610880+00:00",
+  "generated_at": "2026-12-09T17:48:49.844243+00:00",
   "source_pages": 830,
   "last_full_scan_at": "2026-12-09T00:44:14.536007+00:00",
   "games": [
@@ -18,7 +18,60 @@
         "Alternative history",
         "Real-time"
       ],
-      "repack_size": "1.7 GB"
+      "repack_size": "1.7 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/27/81/2781cfac-1b7f-47a0-a6b3-f0c030dbcdc8.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/27/81/2781cfac-1b7f-47a0-a6b3-f0c030dbcdc8.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a8/ee/a8eeef47-7293-4bd8-aee8-b5703a002df2.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a8/ee/a8eeef47-7293-4bd8-aee8-b5703a002df2.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b7/6a/b76a410d-fd87-4918-a761-291e8761d35b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b7/6a/b76a410d-fd87-4918-a761-291e8761d35b.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/69/29/69294693-b91b-4cac-baf8-71d0f21cd93e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/69/29/69294693-b91b-4cac-baf8-71d0f21cd93e.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ea/84/ea84c0e4-0dcc-473d-aa0a-35a0c951f814.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ea/84/ea84c0e4-0dcc-473d-aa0a-35a0c951f814.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/d4/84/d484fbfe-abcd-43b1-825f-159201c79572.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d4/84/d484fbfe-abcd-43b1-825f-159201c79572.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-09T17:48:49.842608+00:00",
+      "details": {
+        "description": "From the team behind\nPharaoh: A New Era\n, a loving tribute to the\nclassic games\nthat established the\nCity Builder genre\n.\nIn\nTheos: Cities of Myth\n, cities are shaped by the\nwill of the people\nas much as that of\nthe Gods watching over them\n. You will rise as the\nfounder of a new, promising Polis\n, in a reimagined\nAncient Greece\nwhere history and myth walk hand in hand.\nAs you progress along your adventure, you will\nbuild and develop a thriving city\nthat meets the\nneeds of its people\nand answers the\ndemands of your patron Deity\n.\nBuild a\nSanctuary\nfor your Deity, and lay the\nfoundations\nof your city. Make sure to\nplease your God\nwhile meeting the\nneeds of your people\n.\nLay down efficient\nroad networks\nto keep your citizens fed and safe, gather\nresources\nto trade and upgrade your buildings, and raise\nmajestic temples\nto your Olympian Patron so your city can grow and prosper under its Gods’ watchful eye.\nManage\nmarkets\n, production and storage\nfacilities\n, philosophy\nschools\n,\ntheaters\n, and\ntemples\nstrategically to weave a\ncomplex supply ecosystem\nthat optimizes your citizens’ access to the goods and services they require to thrive.\nEvolve your land from a modest settlement into a\nmetropolis\nthat can attract\nmythological and historical figures\nalike through\neconomic, cultural, or military power\n.\nExpand beyond your city\n, build\ncolonies\nto support your growth, and unlock\nnew trade opportunities\nwith other city-states of Ancient Greece.\nYour Polis is\nsurrounded by other cities\n, with their own\nambitions\n. They grow, and evolve just like you, reacting to your decisions and influencing the region’s balance of power.\nChoose the\nbest strategy\nto deal with them: build\nalliances\n, develop\ntrades\n, compete for\nresources\n, muster\narmies\nto defend your territory, help your\nallies\n, or conquer your\nrivals\n.\nThe\nGod\nyou choose as\npatron of your Polis\nwill shape your adventure, influencing\nhow you develop\nand\nsustain your city\n. Raise\ntemples\nand\nmonuments\nto earn the favor of your God, attract\nlegendary heroes\n, and send them on\nquests\nmade famous by the myths and stories of\nAncient Greece\n.\nWill you build a majestic metropolis for\nZeus\n, a cultural hub under the auspices of\nAthena\n, a bustling trading center worthy of\nHermes\n’ blessing, or gather a fearsome military power in\nAres\n’ name? Will\nPoseidon\ncarry your fleet to undiscovered colonies? Will\nHera\n’s boons bring plentiness and fertility to your fields and to your citizens, or would you rather have your people live in a party that never ends, just as\nDionysus\nlikes it?\nThe choice is yours, and your decisions will ultimately define how your reign will be remembered in History.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Theos.Cities.Of.Myth-TENOKE ISO release: tenoke-theos.cities.of.myth.iso (6,796,306,432 bytes)",
+          "Game version: v0.2.7296",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 6.3 to 1.7 GB)",
+          "Installation takes 1-4 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 6.2 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-09T17:48:49.842608+00:00"
     },
     {
       "id": "autobahn-police-simulator-4",

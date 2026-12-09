@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-09T23:50:48.673982+00:00",
+  "generated_at": "2026-12-09T23:51:48.465685+00:00",
   "source_pages": 831,
   "last_full_scan_at": "2026-12-09T00:44:14.536007+00:00",
   "games": [
@@ -19,7 +19,60 @@
         "3D",
         "Western"
       ],
-      "repack_size": "29.3 GB"
+      "repack_size": "29.3 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/a7/a8/a7a8e7ac-640f-4535-95a8-cb2bc4140cd6.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a7/a8/a7a8e7ac-640f-4535-95a8-cb2bc4140cd6.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/9a/92/9a92f4ed-c5db-44ec-8bf2-c1e649cd8aa0.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/9a/92/9a92f4ed-c5db-44ec-8bf2-c1e649cd8aa0.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/7e/81/7e812368-7b8d-4fa5-b7bb-e93a2e87c63a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/7e/81/7e812368-7b8d-4fa5-b7bb-e93a2e87c63a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/41/1a/411a164c-a876-4a31-a75d-df0ed3e8f4d8.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/41/1a/411a164c-a876-4a31-a75d-df0ed3e8f4d8.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/6b/e6/6be6afda-50b1-4b2a-9bbf-0c6b03bf1c13.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/6b/e6/6be6afda-50b1-4b2a-9bbf-0c6b03bf1c13.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/de/90/de904968-12f6-43bf-8355-e05a4cc570cd.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/de/90/de904968-12f6-43bf-8355-e05a4cc570cd.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-09T23:51:48.463078+00:00",
+      "details": {
+        "description": "The Old South is burning, but its legends are not quite (un)dead.\nGuns of Eschaton is a first-person soulslike shooter set in an apocalyptic Western by legendary art director Viktor Antonov (Half-Life 2, Dishonored, Prey, Fallout 4, Wolfenstein: The New Order). It is a land of dust, blood, false saints, broken history, and occult horror—a wasteland where the road to salvation is narrow and paved with spent shells and bodies that remember your name.\nYou are almost ordinary: fragile, outmatched, and surrounded by a dying world full of monsters.\nHowever, you have everything you need to survive the horrors of the burning world: a Colt, the instincts of a killer, and the will to make it home, no matter how long the road becomes.\nThis is not a fast-paced shooter where victory comes from reflexes alone. Every bullet matters. Every gun has its own character. Every monster has a weakness.\nYou cannot rely on old shooter instincts—you will have to learn how to shoot all over again.\nStudy your enemies. Identify their weaknesses. Commit to every action with intent. Surviving this frontier takes more than just a steady aim: adapt your tactics with different bullet types, calculated parries and dashes, mystic abilities granted through occult means, and anything else you can find to keep yourself alive.\nAnd when the road becomes too arduous to walk alone—call your posse.\nThis is a personal journey through a world-scale catastrophe.\nYou are a man who has lost almost everything, trying to return home before the last scraps are taken from him. The road ahead runs across the Old South of America – now transformed into a haunted frontier of ruined settlements, mythic roads, impossible machines, monstrous factions, and historical figures caught between legend and damnation.\nThis is not only the end of America.\nIt is the beginning of something far worse.\nWeapons: Wield an arsenal of more than 20 weapons built around the feel, limitations, and brutality of 19th-century firearms. Like a horse, every weapon has a character of its own—and if you fail to master it, some weapons may kill you faster than your enemies.\nBuilds: Forge your own playstyle from active and passive abilities, custom bullets, talismans, armor, consumables, and the powers of three sacramental paths. Learn tricks from legendary gunslingers and iconic figures of the Wild West era. Fight on your own terms!\nBullets: Choose the right bullet for the right monster. Treat your revolver cylinder as a row of consumables—or as the timeline of your battle plan.\nYou’re not alone: Take on the journey alongside allies. Full-fledged single-player and co-op gameplay allows you to experience the story your way or step into PvP and become a threat to others, making their road to salvation far more difficult.\nFactions: The factions you face are rooted in real mythologies – all twisted by the apocalypse.\nAn occult apocalyptic West: The Wild West has fallen into a mystical and spiritual apocalypse known as “The Burning”. Across ruined settlements and forgotten frontiers, reality bends beneath ancient forces, competing faiths, and impossible myths.\nCodex: Use a hand-drawn Cherokee Codex to study enemy behavior, weak points, anatomy, rituals, and hidden rules. Lore is not just decoration; lore is your weapon.\nYou will die.\nInevitably.\nYou will rise.\nInevitably.\nThe Black Rider will still be ahead.\nThe world will still be burning.\nThe revolver will still be in your hand.\nThere is only one way to end it.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Guns.of.Eschaton-RUNE ISO release: rune-guns.of.eschaton.iso (41,100,312,576 bytes)",
+          "Game version: v108142; Pay to Lose DLC is included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Smaller archive size (compressed from 38.3 GB to 29.3 GB)",
+          "Installation takes 15-50 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 42.3 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-09T23:51:48.463078+00:00"
     },
     {
       "id": "factorio",

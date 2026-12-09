@@ -1,9 +1,102 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-08T19:50:30.237243+00:00",
+  "generated_at": "2026-12-09T00:44:14.536007+00:00",
   "source_pages": 830,
-  "last_full_scan_at": "2026-12-07T16:03:19.795915+00:00",
+  "last_full_scan_at": "2026-12-09T00:44:14.536007+00:00",
   "games": [
+    {
+      "id": "aksun",
+      "title": "Aksun",
+      "source_url": "https://fitgirl-repacks.site/aksun/",
+      "image_url": "https://i5.imageban.ru/out/2026/12/09/0fa7c6f848bc8c2af3db3004dce385c2.jpg",
+      "post_date": "2026-12-09T00:55:58+03:00",
+      "genres": [
+        "Action",
+        "Slasher",
+        "Top-down",
+        "3D"
+      ],
+      "repack_size": "1 GB"
+    },
+    {
+      "id": "cronos-the-new-dawn",
+      "title": "Cronos: The New Dawn – Deluxe Edition, v20261126_1550-539748 + 5 DLCs/Bonuses",
+      "source_url": "https://fitgirl-repacks.site/cronos-the-new-dawn/",
+      "image_url": "https://i5.imageban.ru/out/2025/09/04/dca988c2f14946bc230b7b8c54a5cef3.jpg",
+      "post_date": "2026-12-08T23:00:50+03:00",
+      "genres": [
+        "Action",
+        "Shooter",
+        "Survival",
+        "Third-person",
+        "3D",
+        "Horror",
+        "Post-apocalypse"
+      ],
+      "repack_size": "18.4 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/e5/d4/e5d46d28-beac-4369-857b-fff3a42b4b91.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e5/d4/e5d46d28-beac-4369-857b-fff3a42b4b91.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/3e/5d/3e5da294-7646-4c48-98b3-fe96fc1c2476.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/3e/5d/3e5da294-7646-4c48-98b3-fe96fc1c2476.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/5e/66/5e66161e-4e4a-49c6-845b-86a549350a88.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/5e/66/5e66161e-4e4a-49c6-845b-86a549350a88.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/83/a6/83a667df-d618-4d12-8967-3a8f09004b57.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/83/a6/83a667df-d618-4d12-8967-3a8f09004b57.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b5/3f/b53fff9e-24cc-4649-8041-ab62d6215823.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b5/3f/b53fff9e-24cc-4649-8041-ab62d6215823.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a5/17/a5172211-1776-41f7-8524-cbc099c7035d.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a5/17/a5172211-1776-41f7-8524-cbc099c7035d.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:18:05.045422+00:00",
+      "details": {
+        "description": "Cronos: The New Dawn is a brutal third-person survival horror where you fight for the future by salvaging the past. Burn monsters before they merge. Extract souls from the living. Adapt or die.\nSURVIVE THE FUTURE. SALVAGE THE PAST.\nSet in a grim world where Eastern European brutalism meets retro-futurist technology, Cronos: The New Dawn lets you experience a gripping story that straddles the line between past and future.\nIn the past, you will witness a world in the throes of The Change, a cataclysmic event that forever altered humanity. Meanwhile, in the ravaged wastelands of the future, every moment is a fight for survival against dangerous abominations that will test both your reflexes and your tactical thinking.\nYou are a Traveler working for the enigmatic Collective, tasked with scouring the wastelands of the future in search of time rifts that will transport you to 1980s-era Poland.",
+        "game_features": [
+          "ADAPT OR PERISH",
+          "In a desolate world filled with ever-present danger, your survival hinges on your ability to strategize and plan ahead. The enemies you’ll encounter are nightmarish creatures, born from the remnants of humanity – defeating them will require you to make full use of your arsenal. You can manipulate temporal Anomalies to clear a path through the desolate environment, and will have to scavenge for resources to replenish your limited ammo and supplies. Good preparation is key. Once in battle, split-s",
+          "DON’T LET THEM MERGE",
+          "The creatures you kill won’t stay dead for long. Fallen enemies can be absorbed by others — through a grotesque process called Merging — to become faster, tougher, and far deadlier. The only way to stop them? Burn their bodies. And do it fast. If you don’t, you’ll face ever-evolving abominations that will push your combat skills to their limits.",
+          "HARVESTER OF SOULS",
+          "Your mission is to locate key people from the past who perished in the ensuing apocalypse. Using your all-powerful Harvester, you can extract their Essences and have them accompany you into the future. But be wary: these essences have a profound impact on your journey. The more you carry, the more haunted your suit becomes — increasing your prowess on the battlefield but also bringing with them whispers in your ear and flickers into your vision, edging you ever closer to madness."
+        ],
+        "repack_features": [
+          "Based on Cronos.The.New.Dawn-RUNE ISO release: rune-cronos.the.new.dawn.iso (24,071,077,888 bytes)",
+          "Alternative Goldberg crack with DualSense/Achievements support is available in NoDVD folder after installation, thanks to EnekoT2001!",
+          "Missing Bonus OST in MP3 format (88 MB) added, thanks to InsaneRamZes!",
+          "Game version: v20250831_2044-321866; Pre Order Bonus, Deluxe Edition Upgrade, Soundtrack DLCs are included",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from cumulative 22.5 to 17.2 GB)",
+          "Installation takes 12-35 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 22.9 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:18:05.045422+00:00"
+    },
     {
       "id": "aeterna-lucis",
       "title": "Aeterna Lucis – v1.25.0",
@@ -140098,85 +140191,6 @@
           "Installation takes one minutes",
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: 1.7 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:18:05.045422+00:00"
-    },
-    {
-      "id": "cronos-the-new-dawn",
-      "title": "Cronos: The New Dawn – Deluxe Edition, v20250831_2044-321866 + 3 DLCs/Bonuses",
-      "source_url": "https://fitgirl-repacks.site/cronos-the-new-dawn/",
-      "image_url": "https://i5.imageban.ru/out/2025/09/04/dca988c2f14946bc230b7b8c54a5cef3.jpg",
-      "post_date": "2025-09-04T21:12:50+03:00",
-      "genres": [
-        "Action",
-        "Shooter",
-        "Survival",
-        "Third-person",
-        "3D",
-        "Horror",
-        "Post-apocalypse"
-      ],
-      "repack_size": "17.2 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/e5/d4/e5d46d28-beac-4369-857b-fff3a42b4b91.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/e5/d4/e5d46d28-beac-4369-857b-fff3a42b4b91.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/3e/5d/3e5da294-7646-4c48-98b3-fe96fc1c2476.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/3e/5d/3e5da294-7646-4c48-98b3-fe96fc1c2476.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/5e/66/5e66161e-4e4a-49c6-845b-86a549350a88.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/5e/66/5e66161e-4e4a-49c6-845b-86a549350a88.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/83/a6/83a667df-d618-4d12-8967-3a8f09004b57.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/83/a6/83a667df-d618-4d12-8967-3a8f09004b57.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/b5/3f/b53fff9e-24cc-4649-8041-ab62d6215823.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/b5/3f/b53fff9e-24cc-4649-8041-ab62d6215823.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/a5/17/a5172211-1776-41f7-8524-cbc099c7035d.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/a5/17/a5172211-1776-41f7-8524-cbc099c7035d.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:18:05.045422+00:00",
-      "details": {
-        "description": "Cronos: The New Dawn is a brutal third-person survival horror where you fight for the future by salvaging the past. Burn monsters before they merge. Extract souls from the living. Adapt or die.\nSURVIVE THE FUTURE. SALVAGE THE PAST.\nSet in a grim world where Eastern European brutalism meets retro-futurist technology, Cronos: The New Dawn lets you experience a gripping story that straddles the line between past and future.\nIn the past, you will witness a world in the throes of The Change, a cataclysmic event that forever altered humanity. Meanwhile, in the ravaged wastelands of the future, every moment is a fight for survival against dangerous abominations that will test both your reflexes and your tactical thinking.\nYou are a Traveler working for the enigmatic Collective, tasked with scouring the wastelands of the future in search of time rifts that will transport you to 1980s-era Poland.",
-        "game_features": [
-          "ADAPT OR PERISH",
-          "In a desolate world filled with ever-present danger, your survival hinges on your ability to strategize and plan ahead. The enemies you’ll encounter are nightmarish creatures, born from the remnants of humanity – defeating them will require you to make full use of your arsenal. You can manipulate temporal Anomalies to clear a path through the desolate environment, and will have to scavenge for resources to replenish your limited ammo and supplies. Good preparation is key. Once in battle, split-s",
-          "DON’T LET THEM MERGE",
-          "The creatures you kill won’t stay dead for long. Fallen enemies can be absorbed by others — through a grotesque process called Merging — to become faster, tougher, and far deadlier. The only way to stop them? Burn their bodies. And do it fast. If you don’t, you’ll face ever-evolving abominations that will push your combat skills to their limits.",
-          "HARVESTER OF SOULS",
-          "Your mission is to locate key people from the past who perished in the ensuing apocalypse. Using your all-powerful Harvester, you can extract their Essences and have them accompany you into the future. But be wary: these essences have a profound impact on your journey. The more you carry, the more haunted your suit becomes — increasing your prowess on the battlefield but also bringing with them whispers in your ear and flickers into your vision, edging you ever closer to madness."
-        ],
-        "repack_features": [
-          "Based on Cronos.The.New.Dawn-RUNE ISO release: rune-cronos.the.new.dawn.iso (24,071,077,888 bytes)",
-          "Alternative Goldberg crack with DualSense/Achievements support is available in NoDVD folder after installation, thanks to EnekoT2001!",
-          "Missing Bonus OST in MP3 format (88 MB) added, thanks to InsaneRamZes!",
-          "Game version: v20250831_2044-321866; Pre Order Bonus, Deluxe Edition Upgrade, Soundtrack DLCs are included",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Significantly smaller archive size (compressed from cumulative 22.5 to 17.2 GB)",
-          "Installation takes 12-35 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 22.9 GB",
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"

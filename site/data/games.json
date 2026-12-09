@@ -1,9 +1,23 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-09T18:13:47.401334+00:00",
-  "source_pages": 830,
+  "generated_at": "2026-12-09T20:12:48.006238+00:00",
+  "source_pages": 831,
   "last_full_scan_at": "2026-12-09T00:44:14.536007+00:00",
   "games": [
+    {
+      "id": "the-journey-home",
+      "title": "The Journey Home",
+      "source_url": "https://fitgirl-repacks.site/the-journey-home/",
+      "image_url": "https://i6.imageban.ru/out/2026/12/09/a5400a77cc21c35f10e1dab0725e77d9.jpg",
+      "post_date": "2026-12-09T23:06:53+03:00",
+      "genres": [
+        "Arcade",
+        "Jump and run",
+        "Side",
+        "3D"
+      ],
+      "repack_size": "3.5 GB"
+    },
     {
       "id": "final-fantasy-resonance",
       "title": "FINAL FANTASY RESONANCE: Digital Deluxe Edition – v1.0.1.0 + 3 DLCs",

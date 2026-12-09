@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-09T04:04:14.172769+00:00",
+  "generated_at": "2026-12-09T04:05:16.055617+00:00",
   "source_pages": 830,
   "last_full_scan_at": "2026-12-09T00:44:14.536007+00:00",
   "games": [
@@ -18,7 +18,55 @@
         "3D",
         "Cars"
       ],
-      "repack_size": "18.9 GB"
+      "repack_size": "18.9 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/22/81/2281dd9c-a7ad-43b1-b7e6-2ea5bf64ba31.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/22/81/2281dd9c-a7ad-43b1-b7e6-2ea5bf64ba31.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b4/a0/b4a09dcc-ac01-4a7f-a854-5c70926dc3d9.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b4/a0/b4a09dcc-ac01-4a7f-a854-5c70926dc3d9.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/00/b7/00b750cb-8907-4181-b70d-a67d05dbb87b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/00/b7/00b750cb-8907-4181-b70d-a67d05dbb87b.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/f7/75/f775b29f-0b31-4e42-96f3-11e36f99d613.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/f7/75/f775b29f-0b31-4e42-96f3-11e36f99d613.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/e8/f6/e8f64963-fde7-485d-992e-0d002f158877.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e8/f6/e8f64963-fde7-485d-992e-0d002f158877.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-09T04:05:16.054203+00:00",
+      "details": {
+        "description": "Join the German police on the Autobahn and keep the roads safe in a fully drivable open world: unrestricted highways, winding country roads and lively towns. In\nAutobahn Police Simulator 4\nyou’ll experience police duty in more depth than ever before. Conduct traffic stops, secure accident scenes and give chase when a suspect makes a run for it.\nPatrol a fully drivable open world in a range of police vehicles, from the standard patrol car to an unmarked unit. Highways with rest stops and gas stations meet industrial zones, residential neighborhoods and small towns nestled between forests and mountains.\nThe radio calls, and you decide how to respond. Whether it’s a routine stop, accident assistance or a high-speed pursuit with lights and sirens: every call brings new challenges. Act by the book and succeed on duty to earn reputation, climb the ranks and unlock new vehicles, equipment and police stations.\nFeatures\nExperience daily life as a German officer on the Autobahn up close\nOpen world: highways, country roads, industrial and residential areas\nTraffic stops with document and vehicle checks\nA wide range of calls and radio dispatches, from routine stops to high-speed pursuits\nSpecial operations and optional side missions\nMultiple unlockable police stations\nA variety of police vehicles, including an unmarked unit\nReputation and progression system\nIncluded DLCs:\nVehicle Skin: Germany Legacy\nStyle Pack: Switzerland\nStyle Pack: Austria\nStyle Pack: Netherlands\nStyle Pack: France\nStyle Pack: Poland\nStyle Pack: USA Caminora",
+        "game_features": [],
+        "repack_features": [
+          "Based on Autobahn.Police.Simulator.4-RUNE ISO release: rune-autobahn.police.simulator.4.iso (31,086,575,616 bytes)",
+          "Game version: v1.0.3.14544; 7 DLCs are included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 29 to 18.9 GB)",
+          "Installation takes 12-45 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 32.7 GB",
+          "Language can be changed in “Engine/Binaries/ThirdParty/Steamworks/Steamv161/Win64/steam_emu.ini”",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-09T04:05:16.054203+00:00"
     },
     {
       "id": "aksun",

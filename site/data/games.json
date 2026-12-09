@@ -1,9 +1,26 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-09T21:20:37.462240+00:00",
+  "generated_at": "2026-12-09T23:50:48.673982+00:00",
   "source_pages": 831,
   "last_full_scan_at": "2026-12-09T00:44:14.536007+00:00",
   "games": [
+    {
+      "id": "guns-of-eschaton",
+      "title": "Guns of Eschaton: Pay to Lose Edition – v108142 + DLC",
+      "source_url": "https://fitgirl-repacks.site/guns-of-eschaton/",
+      "image_url": "https://i6.imageban.ru/out/2026/12/10/ee7c4885a9ba46043344e61c1c81f34d.jpg",
+      "post_date": "2026-12-10T02:50:37+03:00",
+      "genres": [
+        "Action",
+        "Shooter",
+        "RPG",
+        "Action RPG",
+        "First-person",
+        "3D",
+        "Western"
+      ],
+      "repack_size": "29.3 GB"
+    },
     {
       "id": "factorio",
       "title": "Factorio – v2.1.25 (Build 88022) + Space Age DLC + Bonus Soundtracks",

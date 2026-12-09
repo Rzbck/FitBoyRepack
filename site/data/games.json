@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-09T00:44:14.536007+00:00",
+  "generated_at": "2026-12-09T00:45:00.709828+00:00",
   "source_pages": 830,
   "last_full_scan_at": "2026-12-09T00:44:14.536007+00:00",
   "games": [
@@ -16,7 +16,58 @@
         "Top-down",
         "3D"
       ],
-      "repack_size": "1 GB"
+      "repack_size": "1 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/36/e9/36e9474a-5ab0-4bc3-b986-59789bb5ef09.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/36/e9/36e9474a-5ab0-4bc3-b986-59789bb5ef09.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/41/ad/41ad0c45-8ed8-4be6-b899-2ab0a6c8dfb9.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/41/ad/41ad0c45-8ed8-4be6-b899-2ab0a6c8dfb9.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/03/6e/036e2927-39d1-4832-86d0-03f24e036144.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/03/6e/036e2927-39d1-4832-86d0-03f24e036144.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/6b/36/6b36e910-e52a-450f-8f0e-73b1d83deec4.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/6b/36/6b36e910-e52a-450f-8f0e-73b1d83deec4.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/43/c0/43c056c9-7537-480f-a786-9275ca5246b3.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/43/c0/43c056c9-7537-480f-a786-9275ca5246b3.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/f3/e5/f3e58f69-c2e3-404d-bd2e-98435e3c1a10.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/f3/e5/f3e58f69-c2e3-404d-bd2e-98435e3c1a10.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-09T00:45:00.708956+00:00",
+      "details": {
+        "description": "Welcome to Aksun 1.0\nThank you to everyone who walked the cursed cycle with us in Early Access. The final chapter is here: face King Mokdu, see the ending of the main story, and test your builds in new endgame challenges.\nAksun\nis a hack & slash roguelite rooted in Korean shamanism. Trapped inside the Casket, a cursed vessel forged to bind King Mokdu and his followers, you fight through a cycle of memory, suffering, and rebirth. Chain elemental artifacts into devastating reactions, read every enemy’s rhythm, and break the cycle for good.\nThe Final Chapter\n— descend into the last chapter and face King Mokdu in the concluding battle.\nThe Ending\n— discover how\nAksun\n‘s story comes to an end.\nBoss Stories\n— uncover the past behind every boss you fight.\nEndgame Challenges\n— defeat King Mokdu to unlock new difficulty tiers with new boss mechanics.\nTalismans of Affinity and Aversion\n— steer which artifacts appear and shape focused builds.\nWheel of Omens and Weapon Mastery\n— reworked progression between runs. No currencies to farm; your progress comes from how you play.\nAt the heart of\nAksun\nlies the engraving of\nLegendary Artifacts\n. Each build takes shape across several interconnected systems:\nWeapons\n— bound to the Wardens of Ordeal, they define your combat identity and unlock Awakening and Final Awakening skills. Master a weapon to unlock alternate skills and new Awakening slots.\nLegendary Artifacts (40)\n— corrupted relics whose abilities you unlock by spending Echoes to Engrave them with the Five Elements, working toward a full Revelation.\nCommon Artifacts (70)\n— stack and duplicate them to reinforce and mutate your stats.\nSpells, Dash, and weapon skills\n— chain them with your engraved artifacts to complete each build.\nNot every foe falls the same way. Most stagger under your blows, so you press forward and carve through them. But Fiends never flinch. To break one you must read its rhythm and answer with a Counter, a clean parry that turns its assault into your opening. Fast and ferocious, yet always asking you to think between the blows.\nEach chapter is a branching node map of meaningful choices, from weapon upgrades to artifact Engravings and Revelations, all set in a world rich with the spiritual beliefs and mythology of Korea. Four chapters, each guarded by its own boss, lead down to King Mokdu himself.\nBetween runs, enshrine your artifacts on the Wheel of Omens to shape your fate, and master each weapon to unlock alternate skills. Every choice you make between descents is a strategic one.\nFour chapters\n, each with its own boss, ending in the final showdown with King Mokdu\nFour weapons\n: Shaman Blade, Bladent, Horn Bow, and Great Guillotine\n110 artifacts\n(40 Legendary, 70 Common) across five elements: Fire, Frost, Wind, Earth, and Lightning\nEngrave, Revelation, Awakening, and Counter\nsystems for in-depth buildcraft\nWheel of Omens\nand\nTalismans of Affinity and Aversion\nto shape every run\nEndgame difficulty tiers\nwith new boss mechanics\nBoss stories\nand a complete main story with an ending\nSteam Achievements",
+        "game_features": [],
+        "repack_features": [
+          "Based on Aksun-RUNE ISO release: rune-aksun.iso (1,628,995,584 bytes)",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 1.5 to 1 GB)",
+          "Installation takes one minute",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 3.6 GB",
+          "Language can be changed in game settings",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-09T00:45:00.708956+00:00"
     },
     {
       "id": "cronos-the-new-dawn",

@@ -1,9 +1,25 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-09T00:45:00.709828+00:00",
+  "generated_at": "2026-12-09T04:04:14.172769+00:00",
   "source_pages": 830,
   "last_full_scan_at": "2026-12-09T00:44:14.536007+00:00",
   "games": [
+    {
+      "id": "autobahn-police-simulator-4",
+      "title": "Autobahn Police Simulator 4: International Edition – v1.0.3.14544 + 7 DLCs",
+      "source_url": "https://fitgirl-repacks.site/autobahn-police-simulator-4/",
+      "image_url": "https://i4.imageban.ru/out/2026/12/09/a8a966e993a8f69d9cc1eb03af7dba50.jpg",
+      "post_date": "2026-12-09T05:53:41+03:00",
+      "genres": [
+        "Driving",
+        "Lifestyle",
+        "Open world",
+        "Third-person",
+        "3D",
+        "Cars"
+      ],
+      "repack_size": "18.9 GB"
+    },
     {
       "id": "aksun",
       "title": "Aksun",

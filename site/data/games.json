@@ -1,9 +1,25 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-09T04:05:16.055617+00:00",
+  "generated_at": "2026-12-09T17:47:55.610880+00:00",
   "source_pages": 830,
   "last_full_scan_at": "2026-12-09T00:44:14.536007+00:00",
   "games": [
+    {
+      "id": "theos-cities-of-myth",
+      "title": "Theos: Cities Of Myth – v0.2.7296",
+      "source_url": "https://fitgirl-repacks.site/theos-cities-of-myth/",
+      "image_url": "https://i3.imageban.ru/out/2026/12/09/ff6f114c1836106bea4f2fd092a7f625.jpg",
+      "post_date": "2026-12-09T20:32:51+03:00",
+      "genres": [
+        "Managerial",
+        "Strategy",
+        "Isometric",
+        "2D",
+        "Alternative history",
+        "Real-time"
+      ],
+      "repack_size": "1.7 GB"
+    },
     {
       "id": "autobahn-police-simulator-4",
       "title": "Autobahn Police Simulator 4: International Edition – v1.0.3.14544 + 7 DLCs",

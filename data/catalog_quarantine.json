@@ -814,6 +814,16 @@
       "action": "excluded-new"
     },
     {
+      "id": "final-fantasy-resonance-repack-updated",
+      "title": "FINAL FANTASY RESONANCE Repack Updated",
+      "source_url": "https://fitgirl-repacks.site/final-fantasy-resonance-repack-updated/",
+      "classification": "non_game",
+      "reason": "repack-update-post",
+      "score": 0,
+      "signals": [],
+      "action": "excluded-new"
+    },
+    {
       "id": "facebook-imposters",
       "title": "Facebook Imposters",
       "source_url": "https://fitgirl-repacks.site/facebook-imposters/",
@@ -4882,10 +4892,9 @@
       "source_url": "https://fitgirl-repacks.site/updates-digest-for-december-4-2026/",
       "classification": "non_game",
       "reason": "updates-digest",
-      "score": 7,
+      "score": 4,
       "signals": [
         "genres",
-        "repack-size",
         "image"
       ],
       "action": "excluded-new"
@@ -4896,8 +4905,10 @@
       "source_url": "https://fitgirl-repacks.site/updates-digest-for-december-5-2026/",
       "classification": "non_game",
       "reason": "updates-digest",
-      "score": 1,
+      "score": 7,
       "signals": [
+        "genres",
+        "repack-size",
         "image"
       ],
       "action": "excluded-new"
@@ -4961,10 +4972,8 @@
       "source_url": "https://fitgirl-repacks.site/updates-digest-for-december-7-2026/",
       "classification": "non_game",
       "reason": "updates-digest",
-      "score": 7,
+      "score": 1,
       "signals": [
-        "genres",
-        "repack-size",
         "image"
       ],
       "action": "excluded-new"

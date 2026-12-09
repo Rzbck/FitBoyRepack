@@ -1,9 +1,81 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-09T17:48:49.844243+00:00",
+  "generated_at": "2026-12-09T18:13:47.401334+00:00",
   "source_pages": 830,
   "last_full_scan_at": "2026-12-09T00:44:14.536007+00:00",
   "games": [
+    {
+      "id": "final-fantasy-resonance",
+      "title": "FINAL FANTASY RESONANCE: Digital Deluxe Edition – v1.0.1.0 + 3 DLCs",
+      "source_url": "https://fitgirl-repacks.site/final-fantasy-resonance/",
+      "image_url": "https://i4.imageban.ru/out/2026/12/09/980c363319ca62b26a04817ec073c431.jpg",
+      "post_date": "2026-12-09T21:00:52+03:00",
+      "genres": [
+        "RPG",
+        "2D",
+        "Japanese",
+        "Retro look",
+        "Turn-based"
+      ],
+      "repack_size": "9.1 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/4a/8c/4a8c9472-15db-448e-886e-3eba005d48a4.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/4a/8c/4a8c9472-15db-448e-886e-3eba005d48a4.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/d7/5e/d75e488a-f823-44bd-a46c-e89b6fc9e61d.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d7/5e/d75e488a-f823-44bd-a46c-e89b6fc9e61d.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/fb/16/fb161800-a672-4708-b7e2-f8112e6a9b7d.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/fb/16/fb161800-a672-4708-b7e2-f8112e6a9b7d.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b0/b3/b0b347ed-25d1-40fd-b860-a0b0e498ee9d.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b0/b3/b0b347ed-25d1-40fd-b860-a0b0e498ee9d.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/fe/f7/fef78bff-e309-4596-b03f-d1c3db1fe620.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/fe/f7/fef78bff-e309-4596-b03f-d1c3db1fe620.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/11/6f/116fe1ac-2a70-4bb5-a6b2-3961b082b06d.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/11/6f/116fe1ac-2a70-4bb5-a6b2-3961b082b06d.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-25T01:34:35.580052+00:00",
+      "details": {
+        "description": "Return to the pixel‑art world of FINAL FANTASY, evolved from its classic roots. Travel with companions bound by fate and call on Visions to aid you in battle to uncover the truth behind a force that threatens to bring everything to ruin.\n◆ Cinematic pixel art\nWhat if FINAL FANTASY had continued to push the limits of pixel art? The first FINAL FANTASY to join the HD‑2D lineup, FINAL FANTASY RESONANCE delivers a visually striking experience that feels both nostalgic and new, enhanced by dynamic camera angles and pixelized 3D models that make every moment more dramatic and immersive.\n◆ A return to the familiar\nA classic RPG adventure unfolds in a world filled with beloved FINAL FANTASY elements—airships, crystals, espers and moogles woven into the fabric of the story, and so much more.\n◆ Strategic turn-based battles\nExploit enemy weaknesses to stagger them—breaking their defenses to seize extra turns and gain the upper hand with powerful Resonance attacks in cinematic battles shaped by smart choices.\n◆ FINAL FANTASY legends\nBolster your team with Visions, echoes of beloved FINAL FANTASY characters, who fight alongside you with unique skills and abilities for deep party customization.\n◆ Hours of side content to discover\nThe world is full of secrets, including the wandering swordmaster Gilgamesh, a Colosseum with deadly monsters and rewards to match, the Chamber of Arms with formidable foes sealed within legendary weapons, and a showdown with Ultima Weapon.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Steam BuildID 24250053 release: 13.6 GB",
+          "Hypervisor Bypass (INTEL & AMD) by ARTIFACT + Goldberg emu applied over",
+          "Many antiviruses, including Windows Defender are now marking HV files as rootkits, rendering games unplayable. To avoid it either turn off AV completely, or add source/target installation folders to exclusions",
+          "VBS.cmd script v1.9 added",
+          "Custom launcher added for easier HV steps processing",
+          "Game version: v1.0.1.0; 3 DLCs (Digital Deluxe Upgrade, Magitek Airship & Squire Starter Pack, Squire Kickstart Pack) are included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 13.6 to 9.1 GB)",
+          "Installation takes 9-25 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 13.6 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-25T01:34:35.580052+00:00"
+    },
     {
       "id": "theos-cities-of-myth",
       "title": "Theos: Cities Of Myth – v0.2.7296",
@@ -16015,78 +16087,6 @@
       },
       "details_version": 1,
       "details_checked_at": "2026-10-01T08:18:05.045422+00:00"
-    },
-    {
-      "id": "final-fantasy-resonance",
-      "title": "FINAL FANTASY RESONANCE: Digital Deluxe Edition – v1.0.1.0 + 3 DLCs",
-      "source_url": "https://fitgirl-repacks.site/final-fantasy-resonance/",
-      "image_url": "https://i7.imageban.ru/out/2026/10/25/c9851bd8195fd8d62883cb615ce41cf5.jpg",
-      "post_date": "2026-10-25T03:56:52+03:00",
-      "genres": [
-        "RPG",
-        "2D",
-        "Japanese",
-        "Retro look",
-        "Turn-based"
-      ],
-      "repack_size": "9.1 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/4a/8c/4a8c9472-15db-448e-886e-3eba005d48a4.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/4a/8c/4a8c9472-15db-448e-886e-3eba005d48a4.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/d7/5e/d75e488a-f823-44bd-a46c-e89b6fc9e61d.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/d7/5e/d75e488a-f823-44bd-a46c-e89b6fc9e61d.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/fb/16/fb161800-a672-4708-b7e2-f8112e6a9b7d.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/fb/16/fb161800-a672-4708-b7e2-f8112e6a9b7d.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/b0/b3/b0b347ed-25d1-40fd-b860-a0b0e498ee9d.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/b0/b3/b0b347ed-25d1-40fd-b860-a0b0e498ee9d.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/fe/f7/fef78bff-e309-4596-b03f-d1c3db1fe620.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/fe/f7/fef78bff-e309-4596-b03f-d1c3db1fe620.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/11/6f/116fe1ac-2a70-4bb5-a6b2-3961b082b06d.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/11/6f/116fe1ac-2a70-4bb5-a6b2-3961b082b06d.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-25T01:34:35.580052+00:00",
-      "details": {
-        "description": "Return to the pixel‑art world of FINAL FANTASY, evolved from its classic roots. Travel with companions bound by fate and call on Visions to aid you in battle to uncover the truth behind a force that threatens to bring everything to ruin.\n◆ Cinematic pixel art\nWhat if FINAL FANTASY had continued to push the limits of pixel art? The first FINAL FANTASY to join the HD‑2D lineup, FINAL FANTASY RESONANCE delivers a visually striking experience that feels both nostalgic and new, enhanced by dynamic camera angles and pixelized 3D models that make every moment more dramatic and immersive.\n◆ A return to the familiar\nA classic RPG adventure unfolds in a world filled with beloved FINAL FANTASY elements—airships, crystals, espers and moogles woven into the fabric of the story, and so much more.\n◆ Strategic turn-based battles\nExploit enemy weaknesses to stagger them—breaking their defenses to seize extra turns and gain the upper hand with powerful Resonance attacks in cinematic battles shaped by smart choices.\n◆ FINAL FANTASY legends\nBolster your team with Visions, echoes of beloved FINAL FANTASY characters, who fight alongside you with unique skills and abilities for deep party customization.\n◆ Hours of side content to discover\nThe world is full of secrets, including the wandering swordmaster Gilgamesh, a Colosseum with deadly monsters and rewards to match, the Chamber of Arms with formidable foes sealed within legendary weapons, and a showdown with Ultima Weapon.",
-        "game_features": [],
-        "repack_features": [
-          "Based on Steam BuildID 24250053 release: 13.6 GB",
-          "Hypervisor Bypass (INTEL & AMD) by ARTIFACT + Goldberg emu applied over",
-          "Many antiviruses, including Windows Defender are now marking HV files as rootkits, rendering games unplayable. To avoid it either turn off AV completely, or add source/target installation folders to exclusions",
-          "VBS.cmd script v1.9 added",
-          "Custom launcher added for easier HV steps processing",
-          "Game version: v1.0.1.0; 3 DLCs (Digital Deluxe Upgrade, Magitek Airship & Squire Starter Pack, Squire Kickstart Pack) are included and activated",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Significantly smaller archive size (compressed from 13.6 to 9.1 GB)",
-          "Installation takes 9-25 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 13.6 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-25T01:34:35.580052+00:00"
     },
     {
       "id": "tasty-chef",

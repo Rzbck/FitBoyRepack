@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-09T20:12:48.006238+00:00",
+  "generated_at": "2026-12-09T20:13:54.852834+00:00",
   "source_pages": 831,
   "last_full_scan_at": "2026-12-09T00:44:14.536007+00:00",
   "games": [
@@ -16,7 +16,58 @@
         "Side",
         "3D"
       ],
-      "repack_size": "3.5 GB"
+      "repack_size": "3.5 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/bd/02/bd02712e-0765-4c62-9870-fef0964b9057.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/bd/02/bd02712e-0765-4c62-9870-fef0964b9057.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/1f/8b/1f8b1954-62e7-43a5-89fc-f61928a5b882.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/1f/8b/1f8b1954-62e7-43a5-89fc-f61928a5b882.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a6/04/a604e1f3-2408-4fb5-bcbb-f389810d7e87.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a6/04/a604e1f3-2408-4fb5-bcbb-f389810d7e87.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/c0/3b/c03b4edf-1d40-449b-92ba-8704699154b9.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c0/3b/c03b4edf-1d40-449b-92ba-8704699154b9.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/cc/7e/cc7efb5c-4268-4953-a1a8-ef85c6d36f43.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/cc/7e/cc7efb5c-4268-4953-a1a8-ef85c6d36f43.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/39/e9/39e96e0f-dc1b-4def-a77b-c99134b2bbad.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/39/e9/39e96e0f-dc1b-4def-a77b-c99134b2bbad.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-09T20:13:54.851699+00:00",
+      "details": {
+        "description": "The Journey Home is a deeply emotional, atmospheric side-scrolling adventure created by a husband-and-wife duo. The game was developed entirely by a solo developer, with the story crafted by his wife, a USA TODAY bestselling author.\nA World in Motion\nJourney through an ever-evolving world where environments materialize and dissolve around you.\nHitch a Ride\nNo need to travel alone. Hitch rides with ethereal fireflies, giant birds, luminescent jellyfish, or take control of a flying car.\nThe Shape of Time\nShift between ages as you explore this world. Go from young to old, and from old to young.\nMaster Your Mind\nUse telekinetic powers to interact with objects, structures, and living creatures.\nMany Ways Forward\nClimb, swim, walk, run, jump, push, and swing your way through a surreal world.\nFind what you came for. This is your journey home.",
+        "game_features": [],
+        "repack_features": [
+          "Based on The.Journey.Home-RUNE ISO release: rune-the.journey.home.iso (6,091,964,416 bytes)",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 5.7 to 3.5 GB)",
+          "Installation takes 2-3 minutes",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 10.6 GB",
+          "Language can be changed in game settings",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-09T20:13:54.851699+00:00"
     },
     {
       "id": "final-fantasy-resonance",

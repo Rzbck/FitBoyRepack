@@ -1,9 +1,205 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-10T00:50:21.544219+00:00",
+  "generated_at": "2026-12-11T00:40:38.551270+00:00",
   "source_pages": 831,
   "last_full_scan_at": "2026-12-10T00:50:21.544219+00:00",
   "games": [
+    {
+      "id": "dont-fret",
+      "title": "Don’t Fret – v6255",
+      "source_url": "https://fitgirl-repacks.site/dont-fret/",
+      "image_url": "https://i8.imageban.ru/out/2026/12/11/9913a7732cc7628625c2773fa13b29dd.jpg",
+      "post_date": "2026-12-11T02:45:02+03:00",
+      "genres": [
+        "Adventure",
+        "Survival",
+        "First-person",
+        "3D",
+        "Horror"
+      ],
+      "repack_size": "9.9 GB"
+    },
+    {
+      "id": "metaphor-refantazio",
+      "title": "Metaphor: ReFantazio – Atlus 35th Digital Anniversary Edition, v1.0.13.0 + 17 DLCs/Bonuses",
+      "source_url": "https://fitgirl-repacks.site/metaphor-refantazio/",
+      "image_url": "https://i6.imageban.ru/out/2026/12/10/c45cfe799962f8094595f96d608e7d32.jpg",
+      "post_date": "2026-12-11T00:01:46+03:00",
+      "genres": [
+        "RPG",
+        "Third person view",
+        "3D",
+        "Japanese",
+        "Real-time",
+        "Turn-based"
+      ],
+      "repack_size": "23.6 GB",
+      "media": [
+        {
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679460/extras/04_battle_en.gif",
+          "type": "gif"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/75/1c/751c8929-b022-4fc2-bcb0-a888125c7705.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/75/1c/751c8929-b022-4fc2-bcb0-a888125c7705.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/5a/0c/5a0ce8ed-04fc-4b87-8b5f-b6ea86541804.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/5a/0c/5a0ce8ed-04fc-4b87-8b5f-b6ea86541804.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/2b/5f/2b5f03c7-e7b1-4f9c-b65a-36b4cb5733b5.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/2b/5f/2b5f03c7-e7b1-4f9c-b65a-36b4cb5733b5.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/00/a0/00a08eb5-ddf6-4bf0-8a88-278e04fe0f15.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/00/a0/00a08eb5-ddf6-4bf0-8a88-278e04fe0f15.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/6f/84/6f843d2b-9590-4af4-9a7b-3e3fb7c1b30f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/6f/84/6f843d2b-9590-4af4-9a7b-3e3fb7c1b30f.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/72/2a/722a0712-2557-4fcd-939b-108b9d511e66.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/72/2a/722a0712-2557-4fcd-939b-108b9d511e66.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
+      "details": {
+        "description": "The throne sits empty after the king’s assassination. With no heirs, the will of the late king decrees that the next monarch will be elected by the people, & thus begins your fight for the throne..\nFrom the creative minds behind Persona 3, 4, and 5 comes Metaphor: ReFantazio, a unique fantasy world, where your protagonist will journey alongside his fairy companion, Gallica, to lift the curse from the kingdom’s lost prince. Control your destiny, face your fears and awaken magical “Archetype” powers that lie dormant in your heart. By awakening to an “Archetype,” you will unlock the power to channel and combine the abilities of unique job classes. Strengthen your bonds and build your party to take down powerful foes and discover the kingdom’s true nature.",
+        "game_features": [
+          "Go on quests, dungeon dive, & hunt for treasures by day. Strengthen relationships, build bonds, & increase virtues by night. Choose your actions wisely, time management is key to achieving your goal.",
+          "Ride your “gauntlet runner” to faraway dungeons & towns across an expansive world. Discover beautiful landscapes accompanied by captivating music, immersive UI, & anime cutscenes.",
+          "A unique battle system combining turn based & real time action grants strategy & exhilaration at every turn. Party customization through “Archetypes” provides freedom to personalize your adventure.",
+          "A mysterious & exciting story unfolds in a world where people must fight their own anxiety. Join the high-stakes Royal Tournament that promises hours of captivating exploration and discovery.",
+          "Included DLCs/Bonuses",
+          "Adventurer’s Journey Pack",
+          "Archetype EXP Chest Set",
+          "Etrian Odyssey Class Costumes (7) & Battle BGM Set",
+          "Samurai Garb (7), Battle BGM & Battle Jingle Set",
+          "Jouin High School Uniform (7), Battle BGM & Battle Jingle Set",
+          "St. Hermelin High School Uniform (7), Battle BGM & Battle Jingle Set",
+          "Seven Sisters High School Uniform (7), Battle BGM & Battle Jingle Set",
+          "Gekkoukan High School Uniform (7), Battle BGM & Battle Jingle Set",
+          "Yasogami High School Uniform (7), Battle BGM & Battle Jingle Set",
+          "Shujin Academy School Uniform (7), Battle BGM & Battle Jingle Set",
+          "Essential Digital Strategy Guide (Application)",
+          "Atlus 35th Digital History Book (Application)",
+          "Atlus 35th Digital All-Time Best Soundtrack (Application)",
+          "Digital Soundtrack (Application)",
+          "Digital Artbook (Application)",
+          "Original Soundtrack (Standalone, 5 CDs)",
+          "Special Soundtrack (Standalone, 2 CDs)"
+        ],
+        "repack_features": [
+          "Based on Steam BuildID 18330018 release: 85.3 GB",
+          "2 Standalone Bonus OSTs (1.4 GB in MP3 format) added",
+          "Hypervisor Bypass (INTEL & AMD) by DenuvOwO + Goldberg emu applied over",
+          "[b]Many antiviruses, including Windows Defender are now marking HV files as rootkits, rendering games unplayable. To avoid it either turn off AV completely, or add source/target installation folders to exclusions[/b]",
+          "VBS.cmd script v1.7.1 added",
+          "Custom launcher added for easier HV steps processing",
+          "Game version: v1.0.13.0; 17 DLCs/Bonuses are included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: you can skip downloading and installing of bonus content (all apps + OSTs)",
+          "Significantly smaller archive size (compressed from cumulative 86.7 to 23.6/27 GB)",
+          "Installation takes 5-30 minutes (depending on your system, mostly on drive speed)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 86.7 GB (up to 106.2 GB during installation)",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
+    },
+    {
+      "id": "professor-layton-and-the-new-world-of-steam",
+      "title": "Professor Layton and the New World of Steam",
+      "source_url": "https://fitgirl-repacks.site/professor-layton-and-the-new-world-of-steam/",
+      "image_url": "https://i7.imageban.ru/out/2026/12/10/44b774ab150130f381df5a379ef460c4.jpg",
+      "post_date": "2026-12-10T23:33:19+03:00",
+      "genres": [
+        "Adventure",
+        "Logic",
+        "Puzzle",
+        "Side",
+        "3D",
+        "Detective fiction",
+        "Steampunk",
+        "Japanese"
+      ],
+      "repack_size": "10.6 GB"
+    },
+    {
+      "id": "kingdom-two-crowns",
+      "title": "Kingdom Two Crowns: Pharaoh Edition, v2.4.6 + 9 DLCs/Bonuses",
+      "source_url": "https://fitgirl-repacks.site/kingdom-two-crowns/",
+      "image_url": "https://i6.imageban.ru/out/2025/02/24/fd66e01754c24e949e87260a8e41e55e.jpg",
+      "post_date": "2026-12-10T20:00:37+03:00",
+      "genres": [
+        "Management",
+        "Strategy",
+        "Side",
+        "2D",
+        "Retro look",
+        "Real-time"
+      ],
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/d8/e8/d8e8247f-78f9-4357-afd2-33a7420d7863.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d8/e8/d8e8247f-78f9-4357-afd2-33a7420d7863.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/bf/5d/bf5de5d6-e163-4344-8eb7-861ab134fdec.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/bf/5d/bf5de5d6-e163-4344-8eb7-861ab134fdec.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/53/32/53323bdb-b78f-4cfb-9a31-36ce839ecc0b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/53/32/53323bdb-b78f-4cfb-9a31-36ce839ecc0b.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/9c/25/9c2572a5-ba28-455b-98c4-b898257c7837.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/9c/25/9c2572a5-ba28-455b-98c4-b898257c7837.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:19:11.717875+00:00",
+      "details": {
+        "description": "A shroud of mystery envelops these uncharted medieval lands where ancient monuments, relics and mythical creatures await. Echoes of bygone eras speak of past greatness and in Kingdom Two Crowns, part of the award-winning franchise Kingdom, you embark on an adventure as the Monarch. In this side-scrolling journey atop your steed, you recruit loyal subjects, build your kingdom and protect your crown from the Greed, monstrous creatures looking to steal your kingdom’s treasures.\nJourney alone or together – in Kingdom Two Crowns, a duo of Monarchs can work cooperatively to build and forge a Kingdom that stands the test of time.\nLay the foundation of a mighty Kingdom with towering walls and protecting towers while cultivating prosperity through building farms and recruiting villagers. In Kingdom Two Crowns expanding and growing your Kingdom grants access to new units and technologies.\nVenture into the unknown beyond the protection of your borders, through secluded forests and ancient ruins to seek treasures and hidden knowledge to aid your quest. Who knows what legendary artifacts or mythological beings you will find.\nAs the night falls, shadows come to life and the monstrous Greed assaults your kingdom. Rally your troops, muster your courage, and steel yourself, for each night will demand ever-growing feats of tactical mastermind. Deploy archers, knights, siege weapons, and even newfound Monarch abilities and artifacts to hold against the waves of Greed.\nAs the monarch, lead assaults against the source of the Greed to secure your islands. Send your groups of soldiers to clash with the enemy. A word of caution: make sure your troops are prepared and sufficient in numbers, as the Greed will not go down without a fight.\nIn faraway lands, Mount Olympus stands tall among the islands, casting an eerie shadow of unease. A sinister force has seized the divine realm and as a Monarch, you are setting out on a journey to stop it from consuming the world. Mediterranean warmth touches your skin as you slowly ride through dark woods and along beaches with glittering turquoise waters. Your quest is clear and the gods’ presence is palpable, but will they aid you against the Greed attacking at night? Kingdom Two Crowns: Call of Olympus is a major expansion for Kingdom Two Crowns. Set out and build your Kingdom, alone or in co-op with a friend, in a completely new setting featuring legends and mythos inspired by ancient Greece.\nIncluded DLCs/Bonuses:\nCall of Olympus\nNorse Lands\nDead Lands\nShogun\nOST\nRegent’s Royal Wardrobe\nArchon’s Royal Wardrobe",
+        "game_features": [],
+        "repack_features": [
+          "Based on Steam BuildID 17423366 release: 2.2 GB, thanks to Owla!",
+          "Missing bonus OST in MP3 format (498 MB) added",
+          "TiNYiSO crack/emu applied over",
+          "Game version: v2.1.2 R22365; 7 DLCs/Bonuses are included",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of bonus OST",
+          "Significantly smaller archive size (compressed from cumulative 2.6 to 1.2/1.5 GB)",
+          "Installation takes 2-4 minutes (depending on your system and selected components)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 2.6 GB",
+          "Language can be changed in game settings",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:19:11.717875+00:00"
+    },
     {
       "id": "guns-of-eschaton",
       "title": "Guns of Eschaton: Pay to Lose Edition – v108142 + DLC",
@@ -64299,108 +64495,6 @@
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: 8.1 GB",
           "Language can be changed in game settings",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
-    },
-    {
-      "id": "metaphor-refantazio",
-      "title": "Metaphor: ReFantazio – Atlus 35th Digital Anniversary Edition, v1.0.13.0 HV + v1.02 Non-HV + 17/14 DLCs/Bonuses",
-      "source_url": "https://fitgirl-repacks.site/metaphor-refantazio/",
-      "image_url": "https://i7.imageban.ru/out/2026/05/31/551ef19fbc03c296e901432ddf898619.jpg",
-      "post_date": "2026-05-31T03:00:46+03:00",
-      "genres": [
-        "RPG",
-        "Third person view",
-        "3D",
-        "Japanese",
-        "Real-time",
-        "Turn-based"
-      ],
-      "repack_size": "23.6 GB",
-      "media": [
-        {
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2679460/extras/04_battle_en.gif",
-          "type": "gif"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/75/1c/751c8929-b022-4fc2-bcb0-a888125c7705.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/75/1c/751c8929-b022-4fc2-bcb0-a888125c7705.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/5a/0c/5a0ce8ed-04fc-4b87-8b5f-b6ea86541804.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/5a/0c/5a0ce8ed-04fc-4b87-8b5f-b6ea86541804.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/2b/5f/2b5f03c7-e7b1-4f9c-b65a-36b4cb5733b5.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/2b/5f/2b5f03c7-e7b1-4f9c-b65a-36b4cb5733b5.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/00/a0/00a08eb5-ddf6-4bf0-8a88-278e04fe0f15.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/00/a0/00a08eb5-ddf6-4bf0-8a88-278e04fe0f15.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/6f/84/6f843d2b-9590-4af4-9a7b-3e3fb7c1b30f.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/6f/84/6f843d2b-9590-4af4-9a7b-3e3fb7c1b30f.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/72/2a/722a0712-2557-4fcd-939b-108b9d511e66.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/72/2a/722a0712-2557-4fcd-939b-108b9d511e66.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
-      "details": {
-        "description": "The throne sits empty after the king’s assassination. With no heirs, the will of the late king decrees that the next monarch will be elected by the people, & thus begins your fight for the throne..\nFrom the creative minds behind Persona 3, 4, and 5 comes Metaphor: ReFantazio, a unique fantasy world, where your protagonist will journey alongside his fairy companion, Gallica, to lift the curse from the kingdom’s lost prince. Control your destiny, face your fears and awaken magical “Archetype” powers that lie dormant in your heart. By awakening to an “Archetype,” you will unlock the power to channel and combine the abilities of unique job classes. Strengthen your bonds and build your party to take down powerful foes and discover the kingdom’s true nature.",
-        "game_features": [
-          "Go on quests, dungeon dive, & hunt for treasures by day. Strengthen relationships, build bonds, & increase virtues by night. Choose your actions wisely, time management is key to achieving your goal.",
-          "Ride your “gauntlet runner” to faraway dungeons & towns across an expansive world. Discover beautiful landscapes accompanied by captivating music, immersive UI, & anime cutscenes.",
-          "A unique battle system combining turn based & real time action grants strategy & exhilaration at every turn. Party customization through “Archetypes” provides freedom to personalize your adventure.",
-          "A mysterious & exciting story unfolds in a world where people must fight their own anxiety. Join the high-stakes Royal Tournament that promises hours of captivating exploration and discovery.",
-          "Included DLCs/Bonuses",
-          "Adventurer’s Journey Pack",
-          "Archetype EXP Chest Set",
-          "Etrian Odyssey Class Costumes (7) & Battle BGM Set",
-          "Samurai Garb (7), Battle BGM & Battle Jingle Set",
-          "Jouin High School Uniform (7), Battle BGM & Battle Jingle Set",
-          "St. Hermelin High School Uniform (7), Battle BGM & Battle Jingle Set",
-          "Seven Sisters High School Uniform (7), Battle BGM & Battle Jingle Set",
-          "Gekkoukan High School Uniform (7), Battle BGM & Battle Jingle Set",
-          "Yasogami High School Uniform (7), Battle BGM & Battle Jingle Set",
-          "Shujin Academy School Uniform (7), Battle BGM & Battle Jingle Set",
-          "Essential Digital Strategy Guide (Application)",
-          "Atlus 35th Digital History Book (Application)",
-          "Atlus 35th Digital All-Time Best Soundtrack (Application)",
-          "Digital Soundtrack (Application)",
-          "Digital Artbook (Application)",
-          "Original Soundtrack (Standalone, 5 CDs)",
-          "Special Soundtrack (Standalone, 2 CDs)"
-        ],
-        "repack_features": [
-          "Based on Steam BuildID 18330018 release: 85.3 GB",
-          "2 Standalone Bonus OSTs (1.4 GB in MP3 format) added",
-          "Hypervisor Bypass (INTEL & AMD) by DenuvOwO + Goldberg emu applied over",
-          "[b]Many antiviruses, including Windows Defender are now marking HV files as rootkits, rendering games unplayable. To avoid it either turn off AV completely, or add source/target installation folders to exclusions[/b]",
-          "VBS.cmd script v1.7.1 added",
-          "Custom launcher added for easier HV steps processing",
-          "Game version: v1.0.13.0; 17 DLCs/Bonuses are included and activated",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Selective Download feature: you can skip downloading and installing of bonus content (all apps + OSTs)",
-          "Significantly smaller archive size (compressed from cumulative 86.7 to 23.6/27 GB)",
-          "Installation takes 5-30 minutes (depending on your system, mostly on drive speed)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: up to 86.7 GB (up to 106.2 GB during installation)",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },
@@ -196113,67 +196207,6 @@
           "HDD space after installation: 7.6 GB",
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:19:11.717875+00:00"
-    },
-    {
-      "id": "kingdom-two-crowns",
-      "title": "Kingdom Two Crowns: Essentials Bundle, v2.1.2 R22365 + 7 DLCs/Bonuses",
-      "source_url": "https://fitgirl-repacks.site/kingdom-two-crowns/",
-      "image_url": "https://i6.imageban.ru/out/2025/02/24/fd66e01754c24e949e87260a8e41e55e.jpg",
-      "post_date": "2025-02-24T17:37:37+03:00",
-      "genres": [
-        "Management",
-        "Strategy",
-        "Side",
-        "2D",
-        "Retro look",
-        "Real-time"
-      ],
-      "repack_size": "N/A",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/d8/e8/d8e8247f-78f9-4357-afd2-33a7420d7863.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/d8/e8/d8e8247f-78f9-4357-afd2-33a7420d7863.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/bf/5d/bf5de5d6-e163-4344-8eb7-861ab134fdec.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/bf/5d/bf5de5d6-e163-4344-8eb7-861ab134fdec.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/53/32/53323bdb-b78f-4cfb-9a31-36ce839ecc0b.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/53/32/53323bdb-b78f-4cfb-9a31-36ce839ecc0b.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/9c/25/9c2572a5-ba28-455b-98c4-b898257c7837.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/9c/25/9c2572a5-ba28-455b-98c4-b898257c7837.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:19:11.717875+00:00",
-      "details": {
-        "description": "A shroud of mystery envelops these uncharted medieval lands where ancient monuments, relics and mythical creatures await. Echoes of bygone eras speak of past greatness and in Kingdom Two Crowns, part of the award-winning franchise Kingdom, you embark on an adventure as the Monarch. In this side-scrolling journey atop your steed, you recruit loyal subjects, build your kingdom and protect your crown from the Greed, monstrous creatures looking to steal your kingdom’s treasures.\nJourney alone or together – in Kingdom Two Crowns, a duo of Monarchs can work cooperatively to build and forge a Kingdom that stands the test of time.\nLay the foundation of a mighty Kingdom with towering walls and protecting towers while cultivating prosperity through building farms and recruiting villagers. In Kingdom Two Crowns expanding and growing your Kingdom grants access to new units and technologies.\nVenture into the unknown beyond the protection of your borders, through secluded forests and ancient ruins to seek treasures and hidden knowledge to aid your quest. Who knows what legendary artifacts or mythological beings you will find.\nAs the night falls, shadows come to life and the monstrous Greed assaults your kingdom. Rally your troops, muster your courage, and steel yourself, for each night will demand ever-growing feats of tactical mastermind. Deploy archers, knights, siege weapons, and even newfound Monarch abilities and artifacts to hold against the waves of Greed.\nAs the monarch, lead assaults against the source of the Greed to secure your islands. Send your groups of soldiers to clash with the enemy. A word of caution: make sure your troops are prepared and sufficient in numbers, as the Greed will not go down without a fight.\nIn faraway lands, Mount Olympus stands tall among the islands, casting an eerie shadow of unease. A sinister force has seized the divine realm and as a Monarch, you are setting out on a journey to stop it from consuming the world. Mediterranean warmth touches your skin as you slowly ride through dark woods and along beaches with glittering turquoise waters. Your quest is clear and the gods’ presence is palpable, but will they aid you against the Greed attacking at night? Kingdom Two Crowns: Call of Olympus is a major expansion for Kingdom Two Crowns. Set out and build your Kingdom, alone or in co-op with a friend, in a completely new setting featuring legends and mythos inspired by ancient Greece.\nIncluded DLCs/Bonuses:\nCall of Olympus\nNorse Lands\nDead Lands\nShogun\nOST\nRegent’s Royal Wardrobe\nArchon’s Royal Wardrobe",
-        "game_features": [],
-        "repack_features": [
-          "Based on Steam BuildID 17423366 release: 2.2 GB, thanks to Owla!",
-          "Missing bonus OST in MP3 format (498 MB) added",
-          "TiNYiSO crack/emu applied over",
-          "Game version: v2.1.2 R22365; 7 DLCs/Bonuses are included",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Selective Download feature: you may skip downloading and installing of bonus OST",
-          "Significantly smaller archive size (compressed from cumulative 2.6 to 1.2/1.5 GB)",
-          "Installation takes 2-4 minutes (depending on your system and selected components)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: up to 2.6 GB",
-          "Language can be changed in game settings",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },

@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-11T00:40:38.551270+00:00",
+  "generated_at": "2026-12-11T00:41:43.154964+00:00",
   "source_pages": 831,
   "last_full_scan_at": "2026-12-10T00:50:21.544219+00:00",
   "games": [
@@ -17,7 +17,60 @@
         "3D",
         "Horror"
       ],
-      "repack_size": "9.9 GB"
+      "repack_size": "9.9 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/b4/ec/b4ecc2ee-eea5-49e7-a39c-45928331d72f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b4/ec/b4ecc2ee-eea5-49e7-a39c-45928331d72f.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/90/fc/90fc714b-f387-474d-b5ee-6f368bec219c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/90/fc/90fc714b-f387-474d-b5ee-6f368bec219c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/5d/99/5d990536-53b7-452f-be49-6f1abffbb167.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/5d/99/5d990536-53b7-452f-be49-6f1abffbb167.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ca/e5/cae59787-3f92-486e-b3b5-a4aaf303351a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ca/e5/cae59787-3f92-486e-b3b5-a4aaf303351a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/fd/86/fd86d7dd-0082-4a39-bb9b-cfc69376d8ae.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/fd/86/fd86d7dd-0082-4a39-bb9b-cfc69376d8ae.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b6/c3/b6c361b3-8aa7-4952-9e26-68329a459a27.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b6/c3/b6c361b3-8aa7-4952-9e26-68329a459a27.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-11T00:41:43.153172+00:00",
+      "details": {
+        "description": "You wake as Fret, a sentient guitar trapped at Harmonic Heights, a prestigious music school with a dark secret. Evade the enemies hunting you, use music to complete puzzles and uncover hidden memories that explain why you’re here.\nUse stealth, logic and an evolving guitar tuner to survive long enough to piece together your past and escape the school.\nCore Gameplay\nUncover the story:\nSearch through a world of atmospheric tension and musical mysteries to piece together why you are here and how to escape.\nSound is your Weapon:\nEnemies react to noise; use objects and environmental sounds as decoys to mislead them.\nEvade to Survive:\nWhen cornered you’ll need to dodge, stun and outsmart your attackers to live.\nMusic Driven World\nMusical Puzzles:\nSolve piano, guitar, drum and other instrument puzzles to unlock your journey and reveal secrets.\nMemory Devices:\nCollect and play back memories to learn the story behind Harmonic Heights.\nTense Puzzles:\nCan you handle the pressure of completing puzzles while danger closes in?\nWhat makes Don’t Fret unique is the music itself is the core mechanic, with sound shaping the world, the puzzles and the story in ways you’ll feel as much as see.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Dont.Fret-RUNE ISO release: rune-dont.fret.iso (13,319,962,624 bytes)",
+          "Game version: v6255",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Smaller archive size (compressed from 12.4 to 9.9 GB)",
+          "Installation takes 5-20 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 12.9 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 3 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-11T00:41:43.153172+00:00"
     },
     {
       "id": "metaphor-refantazio",
@@ -137,7 +190,59 @@
         "Steampunk",
         "Japanese"
       ],
-      "repack_size": "10.6 GB"
+      "repack_size": "10.6 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/5f/28/5f28cdc1-25ce-4360-a2b1-979070928246.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/5f/28/5f28cdc1-25ce-4360-a2b1-979070928246.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/e6/c5/e6c5a1e1-9611-48e8-9af3-dba3d191e750.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e6/c5/e6c5a1e1-9611-48e8-9af3-dba3d191e750.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/44/3e/443e1b4b-c1ab-47a9-9515-ea9f4b9d44f7.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/44/3e/443e1b4b-c1ab-47a9-9515-ea9f4b9d44f7.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/82/8c/828c1753-43f0-41bf-bfb3-f255f427588c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/82/8c/828c1753-43f0-41bf-bfb3-f255f427588c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/55/ed/55ed6386-72fa-467b-9e65-eeeba907ac2c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/55/ed/55ed6386-72fa-467b-9e65-eeeba907ac2c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/3b/fd/3bfd135b-ba63-4f26-ac81-46b052bdefe5.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/3b/fd/3bfd135b-ba63-4f26-ac81-46b052bdefe5.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-11T00:41:43.153172+00:00",
+      "details": {
+        "description": "Layton and Luke set out on a new adventure in a world of steam.\nA new story in Professor Layton, the puzzle-filled fantasy adventure series that has sold over 20 million copies worldwide.\nSet in America after the end of the Wild West era, this new adventure takes place in Steam Bison, a remarkable town of invention transformed by rapid advances in steam technology. But as something mysterious is taking place there, Professor Layton and Luke find themselves drawn into a new adventure.\nFeatures the Most Puzzles in the Series, Designed by QuizKnock\nQuizKnock, the intellectual entertainment group led by quiz champion Takushi Izawa, is behind the puzzles in this latest adventure. Take on more puzzles than ever before as you progress through the story and uncover the truth.\nAn Intuitive, Hands-On Puzzle-Solving Experience\nSteam Deck™ supports touchscreen controls.\nA Cast of Familiar and New Voices\nLayton and Luke return alongside a colorful cast of new characters. Both familiar and new voice actors lend their talents to this new adventure.\nA Completely Revamped Exploration System\nEnjoy a smoother exploration experience with new features unique to this title, including fast travel and Coindar, a robot that can detect hidden hint coins. Of course, you can also take your time exploring the streets of Steam Bison, uncover hidden puzzles, and chat with the townspeople along the way.\nPuzzles Meet Town Development\nAs you progress through the story, you’ll encounter puzzles that contribute to Steam Bison’s development. Solve them to upgrade the town’s facilities and watch the town flourish.\nDaily Puzzles: A New Puzzle Every Day\nNew puzzles will be added daily for over a year following launch, letting you enjoy the game long after you’ve completed the story.\nTheme Song by Joe Hisaishi & Lilas\nThe game’s theme song features a special collaboration between Joe Hisaishi, who composed the music, and Lilas, who wrote the lyrics and performed the song. Together, these two world-renowned artists bring this new story to life.\nSolve Puzzles Together\nWhether you prefer to take your time solving puzzles on your own or gather around a big screen with family and friends to work them out together, that’s all part of the fun of the Layton series.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Professor.Layton.and.the.New.World.of.Steam-RUNE ISO release: rune-professor.layton.and.the.new.world.of.steam.iso (16,814,145,536 bytes)",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 15.7 GB to 10.6 GB)",
+          "Installation takes 7-27 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 17.6 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-11T00:41:43.153172+00:00"
     },
     {
       "id": "kingdom-two-crowns",

@@ -294,6 +294,16 @@
       "action": "excluded-new"
     },
     {
+      "id": "bioshock-repack-updated",
+      "title": "BioShock Repack Updated",
+      "source_url": "https://fitgirl-repacks.site/bioshock-repack-updated/",
+      "classification": "non_game",
+      "reason": "repack-update-post",
+      "score": 0,
+      "signals": [],
+      "action": "excluded-new"
+    },
+    {
       "id": "black-mesa-repack-updated-2",
       "title": "Black Mesa Repack Updated",
       "source_url": "https://fitgirl-repacks.site/black-mesa-repack-updated-2/",

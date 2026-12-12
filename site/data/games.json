@@ -1,9 +1,251 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-12T07:54:52.634084+00:00",
+  "generated_at": "2026-12-12T23:30:58.237956+00:00",
   "source_pages": 831,
   "last_full_scan_at": "2026-12-10T00:50:21.544219+00:00",
   "games": [
+    {
+      "id": "bioshock-remastered",
+      "title": "BioShock: Legacy Edition – v1.0.29839",
+      "source_url": "https://fitgirl-repacks.site/bioshock-remastered/",
+      "image_url": "https://i1.imageban.ru/out/2026/12/13/d5def1f09e8d4bb8b75851d508389b6f.jpg",
+      "post_date": "2026-12-13T01:00:25+03:00",
+      "genres": [
+        "Action",
+        "Shooter",
+        "First-person",
+        "3D"
+      ],
+      "repack_size": "4.4 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/5f/e4/5fe4ba75-ee64-4fab-bb87-c9a076533a6a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/5f/e4/5fe4ba75-ee64-4fab-bb87-c9a076533a6a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/34/2d/342d598a-0130-46e9-bfda-3b620d08759b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/34/2d/342d598a-0130-46e9-bfda-3b620d08759b.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/3e/b7/3eb753f5-cc8f-499f-bffc-2311c6fbac5c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/3e/b7/3eb753f5-cc8f-499f-bffc-2311c6fbac5c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/c1/59/c1596444-dd42-4983-ac97-93c68aa04f74.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c1/59/c1596444-dd42-4983-ac97-93c68aa04f74.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T12:02:52.604518+00:00",
+      "details": {
+        "description": "BioShock is a shooter unlike any you’ve ever played, loaded with weapons and tactics never seen. You’ll have a complete arsenal at your disposal from simple revolvers to grenade launchers and chemical throwers, but you’ll also be forced to genetically modify your DNA to create an even more deadly weapon: you.",
+        "game_features": [
+          "Museum of Orphaned Concepts",
+          "Challenge Rooms",
+          "Director’s Commentary: Imagining BioShock, featuring Ken Levine and Shawn Robertson",
+          "Achievements",
+          "Full Controller Support",
+          "High Resolution Textures, Models and Interface",
+          "4K Resolution Support"
+        ],
+        "repack_features": [
+          "Based on BioShock.Remastered-CODEX ISO release: codex-bioshock.remastered.iso (16,824,565,760 bytes)",
+          "The following updates were installed one after another: BioShock.Remastered.Update.v20161007-CODEX (559 MB), BioShock.Remastered.Update.v20161220-CODEX (584 MB) and BioShock.Remastered.Update.v20171205-CODEX (396 MB)",
+          "Game version: v1.0.122872",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selected download feature: you can skip downloading and installing components you don’t need: language files, credits videos, attract video, developers comments videos & unused videos",
+          "Significantly smaller archive size (compressed from cumulative 17.2 to 4.7~9.2 GB, depending on selected components)",
+          "Installation takes 5-20 minutes (depending on your system and selected components)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 21 GB",
+          "Use “Language Selector.exe” in game’s “BuildFinal” folder to change the game language",
+          "Repack uses ZTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T12:02:52.604518+00:00"
+    },
+    {
+      "id": "theatre-of-war-rearmed",
+      "title": "Theatre of War: Rearmed – v1.0.79",
+      "source_url": "https://fitgirl-repacks.site/theatre-of-war-rearmed/",
+      "image_url": "https://i1.imageban.ru/out/2026/12/12/50a7926017fb5711b2abf19f3c1fdaca.jpg",
+      "post_date": "2026-12-12T23:39:41+03:00",
+      "genres": [
+        "Strategy",
+        "Wargame",
+        "World War II",
+        "3D",
+        "Real-time"
+      ],
+      "repack_size": "4.7 GB"
+    },
+    {
+      "id": "hollow-knight-silksong",
+      "title": "Hollow Knight: Silksong & Soundtrack Bundle, v1.1.33339 + Bonus OST",
+      "source_url": "https://fitgirl-repacks.site/hollow-knight-silksong/",
+      "image_url": "https://i3.imageban.ru/out/2025/09/04/31f4c608439156de6b70b71f32726ff8.jpg",
+      "post_date": "2026-12-12T22:00:15+03:00",
+      "genres": [
+        "Arcade",
+        "Jump and run",
+        "Side",
+        "2D"
+      ],
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/4b/8d/4b8d875d-6a53-46d3-8721-8f3309552328.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/4b/8d/4b8d875d-6a53-46d3-8721-8f3309552328.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/86/04/86040736-6f50-4244-98e2-002be5990e9c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/86/04/86040736-6f50-4244-98e2-002be5990e9c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/0a/70/0a70eae5-3c02-4af5-b5e5-6d7b1064f2b8.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/0a/70/0a70eae5-3c02-4af5-b5e5-6d7b1064f2b8.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/27/3b/273be0be-35d6-4ee3-ae1d-43e14c5570ae.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/27/3b/273be0be-35d6-4ee3-ae1d-43e14c5570ae.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/6c/4d/6c4d628e-dc93-436c-bfa6-858e11076785.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/6c/4d/6c4d628e-dc93-436c-bfa6-858e11076785.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/d0/a4/d0a41e6f-193a-4917-8477-9b57d8c7afe5.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d0/a4/d0a41e6f-193a-4917-8477-9b57d8c7afe5.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:18:05.045422+00:00",
+      "details": {
+        "description": "Become the Princess Knight\nAs the lethal hunter Hornet, adventure through a kingdom ruled by silk and song! Captured and taken to this unfamiliar world, prepare to battle mighty foes and solve ancient mysteries as you ascend on a deadly pilgrimage to the kingdom’s peak.\nHollow Knight: Silksong is the epic sequel to Hollow Knight, the award winning action-adventure. Journey to all-new lands, discover new powers, battle vast hordes of bugs and beasts and uncover secrets tied to your nature and your past.",
+        "game_features": [
+          "Discover the fallen insect kingdom of Pharloom! Explore mossy grottoes, gilded cities and misted moors as you ascend to the shining citadel at the top of the world.",
+          "Engage in lethal acrobatic action! Wield a huge suite of deadly moves as you dance between foes in swift, beautiful combat.",
+          "Craft powerful tools! Master an ever-expanding arsenal of weapons, traps, and mechanisms to vanquish your enemies and explore new heights.",
+          "Solve shocking quests! Hunt down rare beasts and solve ancient mysteries to grant the wishes of the downtrodden and restore the kingdom’s hope.",
+          "Face over 200 ferocious foes! Beasts and hunters, monsters and knights. Defeat them all with bravery and skill!",
+          "Vanquish over 40 legendary bosses! Battle fabled heroes and fallen kings in epic combat to decide the kingdom’s fate.",
+          "Challenge Steel Soul mode! Once you conquer the kingdom, test your skills in a new mode that presents a more formidable challenge.",
+          "Experience a stunning orchestral score! Hollow Knight’s award-winning composer, Christopher Larkin, brings melancholy melodies, symphonic strings and heart-thumping, soul strumming boss themes to the adventure."
+        ],
+        "repack_features": [
+          "Based on Hollow_Knight_Silksong-FLT ISO release: flt-hollow_knight_silksong.iso (2,332,706,816 bytes)",
+          "Game version: v1.0.28324",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Slightly smaller archive size (compressed from 2.2 to 1.6 GB)",
+          "Installation takes 1-2 minutes",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 7.6 GB",
+          "Language can be changed in game settings",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:18:05.045422+00:00"
+    },
+    {
+      "id": "death-at-fleming-manor",
+      "title": "Death at Fleming Manor",
+      "source_url": "https://fitgirl-repacks.site/death-at-fleming-manor/",
+      "image_url": "https://i7.imageban.ru/out/2026/12/12/3a109149d1c242d375244ca570932495.jpg",
+      "post_date": "2026-12-12T21:00:11+03:00",
+      "genres": [
+        "Adventure",
+        "First-person",
+        "Side",
+        "2D",
+        "Detective fiction"
+      ],
+      "repack_size": "420 MB"
+    },
+    {
+      "id": "le-mans-ultimate",
+      "title": "Le Mans Ultimate: WEC Full Access Bundle – v1.5 + 14 DLCs",
+      "source_url": "https://fitgirl-repacks.site/le-mans-ultimate/",
+      "image_url": "https://i6.imageban.ru/out/2026/09/27/172562f04d92e0f1e94112b155fd9f79.jpg",
+      "post_date": "2026-12-12T18:00:24+03:00",
+      "genres": [
+        "Driving",
+        "Racing",
+        "Simulation",
+        "First-person",
+        "Third-person",
+        "3D"
+      ],
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/2a/e9/2ae945b7-f715-4215-ab91-8f1eadaad5df.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/2a/e9/2ae945b7-f715-4215-ab91-8f1eadaad5df.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/91/f7/91f7853f-591b-44ad-86e6-9248ee966874.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/91/f7/91f7853f-591b-44ad-86e6-9248ee966874.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/24/7d/247d192a-56aa-4eef-a67b-3c22168741f5.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/24/7d/247d192a-56aa-4eef-a67b-3c22168741f5.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/5f/85/5f850cb9-a42d-43ec-82cb-22c3772b27ea.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/5f/85/5f850cb9-a42d-43ec-82cb-22c3772b27ea.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/52/26/5226bbb0-8aa2-4665-9dbb-228be11e2cdd.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/52/26/5226bbb0-8aa2-4665-9dbb-228be11e2cdd.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ba/67/ba67cfd8-f27b-4c12-9279-226abb9353bd.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ba/67/ba67cfd8-f27b-4c12-9279-226abb9353bd.jpg.240p.jpg"
+        }
+      ],
+      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
+      "media_version": 7,
+      "details": {
+        "description": "THE OFFICIAL GAME OF THE FIA WORLD ENDURANCE CHAMPIONSHIP\nLe Mans Ultimate is the official game of the FIA World Endurance Championship and 24 Hours of Le Mans. Play out the exciting new era for sportscar racing in unparalleled detail. Le Mans Ultimate offers an immersive game for both seasoned sim racers and those new to the sport and genre, growing and evolving with the real-life FIA WEC series.\nINCREDIBLE CARS FROM SPORTSCAR RACING\nDrive the officially licensed manufacturer Hypercars from the incredible 2023 centenary season in the included base game content. Recreate tantalising on track battles between Toyota, Ferrari, Porsche, Cadillac, Peugeot, Glickenhaus and Vanwall.\nAlongside the Hypercars comes a competitive array of classes. Lock horns in wheel-to-wheel LMP2 competition as well as the ultra-close, thunderous GTE cars. Drive for supremacy for famous brands such as Aston Martin, Corvette, Ferrari and Porsche.\n3 LMGT3 cars from the 2024 and 2025 season (Mercedes AMG Evo, Ford Mustang and McLaren 720 Evo) have been added to the base game along with the incredible Adrian Newey designed Aston Martin Valkyrie AMR LMH with its ear-splitting V12.\n19 cars are available in the base game with over 200 different livery variations.\nLASER-SCANNED LEGENDARY CIRCUITS\nEnjoy the pulsating challenge of racing around some of the most revered circuits in the world including the seven destinations on the 2023 FIA WEC calendar in the base game:  Autodromo Nazionale Monza, Circuit de Spa-Francorchamps, Sebring International Raceway, Bahrain International Circuit, Algarve International Circuit (Portimão), Fuji Speedway and the legendary – Circuit de la Sarthe in Le Mans – the playground for the ultimate racing experience.\nDRIVERS… START, YOUR ENGINES!\nExperience the best of American road racing with the latest track DLC! 6 tracks, 3 individual packs or 1 track pass with all content included.\nINDUSTRY-LEADING PHYSICS MODEL\nLe Mans Ultimate uses the industry leading physics and handling simulation DNA from pMotor 2.5 as used and further improved from rFactor2 – enabling the game to take on more advanced simulation techniques, such as hybrid units, whilst also become more accessible and user friendly to the community – removing barriers to entry while also maintaining the key core elements of sim racing.\nTyre dynamics are first-in-class, utilising an advanced “brush” model that accurately portrays slip angles and models advanced features such as vehicle “flat spots” that you can really feel.\nFor wheel users, the 400Hz physics engine is directly translated into force feedback, delivering a highly detailed and predictable feeling to your steering wheel with presets available directly collaborated on with a number of prominent equipment manufacturers.\nThe game also features improved in-game controller support as well as a selectable and customisable difficulty level – to allow the player to determine their own skill level with help for first timers allowing adjustable assists.\nDYNAMIC RACING EXPERIENCE\nRealistic day and night cycles are a key element of this simulation with incredible lighting effects as you race into dusk, through night and again into dawn down the Mulsanne at over 200mph.\nLe Mans Ultimate uses an advancement in Real Road 2.0 track evolution simulation found uniquely in Studio 397 titles. Like a real race session, the track will begin as a green, relatively gripless circuit at the start of a weekend and rubber in as more cars pass over the racing line – with cars moving the dust, dirt and marbles off-line.\nWork has been undertaken in several areas, including the dynamic weather effects too, such as rainfall and debris on windscreens and more realistic flow of water and formation of puddles on the circuit.\nThe cars will also change throughout the race, and the build-up of dirt and debris will cover the car – giving it the authentic weathered, endurance look.\nULTIMATE RACE WEEKEND\nSingle Player fans can enjoy the Race Weekend feature which provides the perfect proving ground for racing against formidable AI opponents which customisable difficulty.\nIn this game mode players can define their race experience – adjusting the time of day, session duration and weather conditions to your liking. From there, you can refine your car set-up and race wheel-to-wheel taking part in Practice, Qualifying and the main Race.\nPlayers can also save their Race Weekend at pitstops, allowing you to complete your endurance races when it is convenient to you.\nIncluded DLC:\n2024 Pack 1\n2024 Pack 2\n2024 Pack 3\n2024 Pack 4\n2024 Pack 5\nBMW M Hybrid V8\nELMS Pack 1\nELMS Pack 2\nELMS Pack 3\nFord Mustang LMGT3\nMcLaren 720S LMGT3 Evo\nUS Track Pack 1\nUS Track Pack 2",
+        "game_features": [],
+        "repack_features": [
+          "Based on Le.Mans.Ultimate.v1.4.2-RUNE ISO release: rune-le.mans.ultimate.v1.4.2.iso (49,291,100,160 bytes)",
+          "Game versoion: v1.4.2; 13 DLCs are included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of PSD templates for modding",
+          "Significantly smaller archive size (compressed from 45.9 to 25.6/25.9 GB)",
+          "Installation takes 18-40 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 50.3 GB",
+          "Language can be changed in “steam_emu.ini” file",
+          "Repack uses XTool library by Razor12911",
+          "At least 4 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
+    },
     {
       "id": "surviving-mars-relaunched",
       "title": "Surviving Mars: Relaunched – Ultimate Edition, v1.2.0.411514 + 3 DLCs",
@@ -25507,76 +25749,6 @@
           "HDD space after installation: 13.7 GB",
           "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
-    },
-    {
-      "id": "le-mans-ultimate",
-      "title": "Le Mans Ultimate: WEC Full Access Bundle – v1.4.2 + 13 DLCs",
-      "source_url": "https://fitgirl-repacks.site/le-mans-ultimate/",
-      "image_url": "https://i6.imageban.ru/out/2026/09/27/172562f04d92e0f1e94112b155fd9f79.jpg",
-      "post_date": "2026-09-27T02:42:24+03:00",
-      "genres": [
-        "Driving",
-        "Racing",
-        "Simulation",
-        "First-person",
-        "Third-person",
-        "3D"
-      ],
-      "repack_size": "N/A",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/2a/e9/2ae945b7-f715-4215-ab91-8f1eadaad5df.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/2a/e9/2ae945b7-f715-4215-ab91-8f1eadaad5df.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/91/f7/91f7853f-591b-44ad-86e6-9248ee966874.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/91/f7/91f7853f-591b-44ad-86e6-9248ee966874.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/24/7d/247d192a-56aa-4eef-a67b-3c22168741f5.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/24/7d/247d192a-56aa-4eef-a67b-3c22168741f5.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/5f/85/5f850cb9-a42d-43ec-82cb-22c3772b27ea.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/5f/85/5f850cb9-a42d-43ec-82cb-22c3772b27ea.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/52/26/5226bbb0-8aa2-4665-9dbb-228be11e2cdd.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/52/26/5226bbb0-8aa2-4665-9dbb-228be11e2cdd.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/ba/67/ba67cfd8-f27b-4c12-9279-226abb9353bd.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/ba/67/ba67cfd8-f27b-4c12-9279-226abb9353bd.jpg.240p.jpg"
-        }
-      ],
-      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
-      "media_version": 7,
-      "details": {
-        "description": "THE OFFICIAL GAME OF THE FIA WORLD ENDURANCE CHAMPIONSHIP\nLe Mans Ultimate is the official game of the FIA World Endurance Championship and 24 Hours of Le Mans. Play out the exciting new era for sportscar racing in unparalleled detail. Le Mans Ultimate offers an immersive game for both seasoned sim racers and those new to the sport and genre, growing and evolving with the real-life FIA WEC series.\nINCREDIBLE CARS FROM SPORTSCAR RACING\nDrive the officially licensed manufacturer Hypercars from the incredible 2023 centenary season in the included base game content. Recreate tantalising on track battles between Toyota, Ferrari, Porsche, Cadillac, Peugeot, Glickenhaus and Vanwall.\nAlongside the Hypercars comes a competitive array of classes. Lock horns in wheel-to-wheel LMP2 competition as well as the ultra-close, thunderous GTE cars. Drive for supremacy for famous brands such as Aston Martin, Corvette, Ferrari and Porsche.\n3 LMGT3 cars from the 2024 and 2025 season (Mercedes AMG Evo, Ford Mustang and McLaren 720 Evo) have been added to the base game along with the incredible Adrian Newey designed Aston Martin Valkyrie AMR LMH with its ear-splitting V12.\n19 cars are available in the base game with over 200 different livery variations.\nLASER-SCANNED LEGENDARY CIRCUITS\nEnjoy the pulsating challenge of racing around some of the most revered circuits in the world including the seven destinations on the 2023 FIA WEC calendar in the base game:  Autodromo Nazionale Monza, Circuit de Spa-Francorchamps, Sebring International Raceway, Bahrain International Circuit, Algarve International Circuit (Portimão), Fuji Speedway and the legendary – Circuit de la Sarthe in Le Mans – the playground for the ultimate racing experience.\nDRIVERS… START, YOUR ENGINES!\nExperience the best of American road racing with the latest track DLC! 6 tracks, 3 individual packs or 1 track pass with all content included.\nINDUSTRY-LEADING PHYSICS MODEL\nLe Mans Ultimate uses the industry leading physics and handling simulation DNA from pMotor 2.5 as used and further improved from rFactor2 – enabling the game to take on more advanced simulation techniques, such as hybrid units, whilst also become more accessible and user friendly to the community – removing barriers to entry while also maintaining the key core elements of sim racing.\nTyre dynamics are first-in-class, utilising an advanced “brush” model that accurately portrays slip angles and models advanced features such as vehicle “flat spots” that you can really feel.\nFor wheel users, the 400Hz physics engine is directly translated into force feedback, delivering a highly detailed and predictable feeling to your steering wheel with presets available directly collaborated on with a number of prominent equipment manufacturers.\nThe game also features improved in-game controller support as well as a selectable and customisable difficulty level – to allow the player to determine their own skill level with help for first timers allowing adjustable assists.\nDYNAMIC RACING EXPERIENCE\nRealistic day and night cycles are a key element of this simulation with incredible lighting effects as you race into dusk, through night and again into dawn down the Mulsanne at over 200mph.\nLe Mans Ultimate uses an advancement in Real Road 2.0 track evolution simulation found uniquely in Studio 397 titles. Like a real race session, the track will begin as a green, relatively gripless circuit at the start of a weekend and rubber in as more cars pass over the racing line – with cars moving the dust, dirt and marbles off-line.\nWork has been undertaken in several areas, including the dynamic weather effects too, such as rainfall and debris on windscreens and more realistic flow of water and formation of puddles on the circuit.\nThe cars will also change throughout the race, and the build-up of dirt and debris will cover the car – giving it the authentic weathered, endurance look.\nULTIMATE RACE WEEKEND\nSingle Player fans can enjoy the Race Weekend feature which provides the perfect proving ground for racing against formidable AI opponents which customisable difficulty.\nIn this game mode players can define their race experience – adjusting the time of day, session duration and weather conditions to your liking. From there, you can refine your car set-up and race wheel-to-wheel taking part in Practice, Qualifying and the main Race.\nPlayers can also save their Race Weekend at pitstops, allowing you to complete your endurance races when it is convenient to you.\nIncluded DLC:\n2024 Pack 1\n2024 Pack 2\n2024 Pack 3\n2024 Pack 4\n2024 Pack 5\nBMW M Hybrid V8\nELMS Pack 1\nELMS Pack 2\nELMS Pack 3\nFord Mustang LMGT3\nMcLaren 720S LMGT3 Evo\nUS Track Pack 1\nUS Track Pack 2",
-        "game_features": [],
-        "repack_features": [
-          "Based on Le.Mans.Ultimate.v1.4.2-RUNE ISO release: rune-le.mans.ultimate.v1.4.2.iso (49,291,100,160 bytes)",
-          "Game versoion: v1.4.2; 13 DLCs are included and activated",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Selective Download feature: you may skip downloading and installing of PSD templates for modding",
-          "Significantly smaller archive size (compressed from 45.9 to 25.6/25.9 GB)",
-          "Installation takes 18-40 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: up to 50.3 GB",
-          "Language can be changed in “steam_emu.ini” file",
-          "Repack uses XTool library by Razor12911",
-          "At least 4 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },
       "details_version": 1,
@@ -140845,81 +141017,6 @@
           "HDD space after installation: 1.7 GB",
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:18:05.045422+00:00"
-    },
-    {
-      "id": "hollow-knight-silksong",
-      "title": "Hollow Knight: Silksong – v1.0.28324",
-      "source_url": "https://fitgirl-repacks.site/hollow-knight-silksong/",
-      "image_url": "https://i3.imageban.ru/out/2025/09/04/31f4c608439156de6b70b71f32726ff8.jpg",
-      "post_date": "2025-09-04T19:25:15+03:00",
-      "genres": [
-        "Arcade",
-        "Jump and run",
-        "Side",
-        "2D"
-      ],
-      "repack_size": "1.6 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/4b/8d/4b8d875d-6a53-46d3-8721-8f3309552328.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/4b/8d/4b8d875d-6a53-46d3-8721-8f3309552328.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/86/04/86040736-6f50-4244-98e2-002be5990e9c.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/86/04/86040736-6f50-4244-98e2-002be5990e9c.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/0a/70/0a70eae5-3c02-4af5-b5e5-6d7b1064f2b8.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/0a/70/0a70eae5-3c02-4af5-b5e5-6d7b1064f2b8.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/27/3b/273be0be-35d6-4ee3-ae1d-43e14c5570ae.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/27/3b/273be0be-35d6-4ee3-ae1d-43e14c5570ae.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/6c/4d/6c4d628e-dc93-436c-bfa6-858e11076785.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/6c/4d/6c4d628e-dc93-436c-bfa6-858e11076785.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/d0/a4/d0a41e6f-193a-4917-8477-9b57d8c7afe5.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/d0/a4/d0a41e6f-193a-4917-8477-9b57d8c7afe5.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:18:05.045422+00:00",
-      "details": {
-        "description": "Become the Princess Knight\nAs the lethal hunter Hornet, adventure through a kingdom ruled by silk and song! Captured and taken to this unfamiliar world, prepare to battle mighty foes and solve ancient mysteries as you ascend on a deadly pilgrimage to the kingdom’s peak.\nHollow Knight: Silksong is the epic sequel to Hollow Knight, the award winning action-adventure. Journey to all-new lands, discover new powers, battle vast hordes of bugs and beasts and uncover secrets tied to your nature and your past.",
-        "game_features": [
-          "Discover the fallen insect kingdom of Pharloom! Explore mossy grottoes, gilded cities and misted moors as you ascend to the shining citadel at the top of the world.",
-          "Engage in lethal acrobatic action! Wield a huge suite of deadly moves as you dance between foes in swift, beautiful combat.",
-          "Craft powerful tools! Master an ever-expanding arsenal of weapons, traps, and mechanisms to vanquish your enemies and explore new heights.",
-          "Solve shocking quests! Hunt down rare beasts and solve ancient mysteries to grant the wishes of the downtrodden and restore the kingdom’s hope.",
-          "Face over 200 ferocious foes! Beasts and hunters, monsters and knights. Defeat them all with bravery and skill!",
-          "Vanquish over 40 legendary bosses! Battle fabled heroes and fallen kings in epic combat to decide the kingdom’s fate.",
-          "Challenge Steel Soul mode! Once you conquer the kingdom, test your skills in a new mode that presents a more formidable challenge.",
-          "Experience a stunning orchestral score! Hollow Knight’s award-winning composer, Christopher Larkin, brings melancholy melodies, symphonic strings and heart-thumping, soul strumming boss themes to the adventure."
-        ],
-        "repack_features": [
-          "Based on Hollow_Knight_Silksong-FLT ISO release: flt-hollow_knight_silksong.iso (2,332,706,816 bytes)",
-          "Game version: v1.0.28324",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Slightly smaller archive size (compressed from 2.2 to 1.6 GB)",
-          "Installation takes 1-2 minutes",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 7.6 GB",
-          "Language can be changed in game settings",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },
@@ -500117,73 +500214,6 @@
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: up to 21 GB",
           "Use “Language Selector.exe” in game’s “Build\\Final” folder to change the game language",
-          "Repack uses ZTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T12:02:52.604518+00:00"
-    },
-    {
-      "id": "bioshock-remastered",
-      "title": "BioShock Remastered – v1.0.122872",
-      "source_url": "https://fitgirl-repacks.site/bioshock-remastered/",
-      "image_url": "https://i78.fastpic.ru/big/2016/0917/12/d75a239035e1512ce1fc93512adb4412.jpg",
-      "post_date": "2017-12-07T20:24:25+03:00",
-      "genres": [
-        "Action",
-        "Shooter",
-        "First-person",
-        "3D"
-      ],
-      "repack_size": "4.7 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/5f/e4/5fe4ba75-ee64-4fab-bb87-c9a076533a6a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/5f/e4/5fe4ba75-ee64-4fab-bb87-c9a076533a6a.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/34/2d/342d598a-0130-46e9-bfda-3b620d08759b.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/34/2d/342d598a-0130-46e9-bfda-3b620d08759b.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/3e/b7/3eb753f5-cc8f-499f-bffc-2311c6fbac5c.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/3e/b7/3eb753f5-cc8f-499f-bffc-2311c6fbac5c.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/c1/59/c1596444-dd42-4983-ac97-93c68aa04f74.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/c1/59/c1596444-dd42-4983-ac97-93c68aa04f74.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T12:02:52.604518+00:00",
-      "details": {
-        "description": "BioShock is a shooter unlike any you’ve ever played, loaded with weapons and tactics never seen. You’ll have a complete arsenal at your disposal from simple revolvers to grenade launchers and chemical throwers, but you’ll also be forced to genetically modify your DNA to create an even more deadly weapon: you.",
-        "game_features": [
-          "Museum of Orphaned Concepts",
-          "Challenge Rooms",
-          "Director’s Commentary: Imagining BioShock, featuring Ken Levine and Shawn Robertson",
-          "Achievements",
-          "Full Controller Support",
-          "High Resolution Textures, Models and Interface",
-          "4K Resolution Support"
-        ],
-        "repack_features": [
-          "Based on BioShock.Remastered-CODEX ISO release: codex-bioshock.remastered.iso (16,824,565,760 bytes)",
-          "The following updates were installed one after another: BioShock.Remastered.Update.v20161007-CODEX (559 MB), BioShock.Remastered.Update.v20161220-CODEX (584 MB) and BioShock.Remastered.Update.v20171205-CODEX (396 MB)",
-          "Game version: v1.0.122872",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Selected download feature: you can skip downloading and installing components you don’t need: language files, credits videos, attract video, developers comments videos & unused videos",
-          "Significantly smaller archive size (compressed from cumulative 17.2 to 4.7~9.2 GB, depending on selected components)",
-          "Installation takes 5-20 minutes (depending on your system and selected components)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: up to 21 GB",
-          "Use “Language Selector.exe” in game’s “BuildFinal” folder to change the game language",
           "Repack uses ZTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
         ]

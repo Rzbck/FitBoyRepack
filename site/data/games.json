@@ -1,9 +1,279 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-11T00:41:43.154964+00:00",
+  "generated_at": "2026-12-12T07:54:02.081099+00:00",
   "source_pages": 831,
   "last_full_scan_at": "2026-12-10T00:50:21.544219+00:00",
   "games": [
+    {
+      "id": "surviving-mars-relaunched",
+      "title": "Surviving Mars: Relaunched – Ultimate Edition, v1.2.0.411514 + 3 DLCs",
+      "source_url": "https://fitgirl-repacks.site/surviving-mars-relaunched/",
+      "image_url": "https://i3.imageban.ru/out/2025/11/13/c2dd5297f4cc7ccade6f417022c2a754.jpg",
+      "post_date": "2026-12-12T05:30:34+03:00",
+      "genres": [
+        "Management",
+        "Strategy",
+        "3D",
+        "Real-time"
+      ],
+      "repack_size": "6.2 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/85/df/85df770c-9641-4cb3-99d7-956fe70f6440.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/85/df/85df770c-9641-4cb3-99d7-956fe70f6440.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/2b/c4/2bc40460-d9d9-4c59-be37-5ac7da7eace8.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/2b/c4/2bc40460-d9d9-4c59-be37-5ac7da7eace8.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/8b/c3/8bc3c2da-1a73-4d74-b4b0-5febb7e2692a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/8b/c3/8bc3c2da-1a73-4d74-b4b0-5febb7e2692a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/83/26/8326d9e2-b1ee-46cd-a33e-ebf132829015.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/83/26/8326d9e2-b1ee-46cd-a33e-ebf132829015.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/23/03/230304f4-596b-4860-ab4f-184f97fe31b3.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/23/03/230304f4-596b-4860-ab4f-184f97fe31b3.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/75/1b/751bca8e-5b6f-4257-a34b-13f7e3acbc90.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/75/1b/751bca8e-5b6f-4257-a34b-13f7e3acbc90.jpg.240p.jpg"
+        }
+      ],
+      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
+      "media_version": 7,
+      "details": {
+        "description": "See the Red Planet like never before, land for the first time all over again, and discover some brand-new secrets.\nWelcome home! The award-winning sci-fi city builder is back – remastered, expanded, and more stunning than ever. Your mission: colonize Mars and survive the process, from exploration and infrastructure to welcoming human colonists and achieving long-term stability. There are new challenges to overcome, new strategies to plan, and now with an upgraded look and feel for a new generation of explorers.\nAll you need for this relaunched mission to create a thriving Martian settlement is a steady supply of resources, oxygen, decades of training, experience with sandstorms… and a curious attitude to discover the purpose of those weird black cubes that appeared out of nowhere. With a bit of sprucing up, this place is going to be awesome!\nSurviving Mars: Relaunched\nbrings together the original colony management game from Haemimont Games, its entire catalogue of expansions, improved and reworked, from major expansions to cosmetics and radio stations, as well as the all-new Martian Assembly update. Upgraded graphics together with updated UI will give veteran players the definitive Surviving Mars experience, and provide an ideal launch point for new commanders as well.\nAre you ready? Mars is waiting for you.",
+        "game_features": [
+          "THE DREAM OF MARTIAN INDEPENDENCE",
+          "The new Martian Assembly brings an expanded endgame challenge never seen in the original. Shape your Martian society through laws. Balance the needs and demands of your colonists, keep the peace and develop a long-term plan for Mars – up to and including independence from Earth!",
+          "REALISTIC SCI-FI CITY BUILDING",
+          "Building a thriving colony on a planet not fit for human life brings its own challenges. Construct life-support systems, power grids, domes, and supply chains, and keep them running, because blackouts on a planet without oxygen are never a good idea. And you’re not alone. With the included ‘",
+          "Space Race",
+          "‘ expansion, rival colonies backed by competing sponsors add even more pressure as you fight for resources and the future of Mars.",
+          "MANAGE RESOURCES – SURVIVE MARS",
+          "Balance critical resources like oxygen, water, power, and food to keep your colony alive. Drones build and maintain your infrastructure, while the revamped ‘",
+          "Martian Express",
+          "‘ adds trains that move people and supplies across longer distances. Every colonist has their own needs and behaviors and smart management is essential for their survival.",
+          "DISCOVER, RESEARCH, EXPAND",
+          "Advance your colony through a deep research system that unlocks new buildings, production methods, and essential upgrades. Discover breakthroughs, resources, and hidden secrets reaching ‘",
+          "Below & Beyond",
+          "‘ the Martian surface. With randomized maps, varied sponsors, and unpredictable Mysteries, every playthrough offers new challenges, and every decision shapes your story of survival and growth on Mars.",
+          "THE FUTURE OF THE RED PLANET IS GREEN",
+          "Terraforming is no longer a distant dream, it’s your next challenge. With the included ‘",
+          "Green Planet",
+          "‘ expansion, you can engineer Mars into a more habitable world. As the environment transforms, introduce animal life with ‘",
+          "Project Laika",
+          "‘, bringing the first creatures to thrive alongside your colonists. The future of Mars isn’t just survival, it’s building a self-sustaining, living planet."
+        ],
+        "repack_features": [
+          "Based on Surviving.Mars.Relaunched.Feeding.the.Future-RUNE ISO release: tenoke-surviving.mars.relaunched.iso (9,944,758,272 bytes)",
+          "Game version: v1.1.0.403908; 2 DLCs (Interplanetary Codex – Mission Sponsor, Feeding the Future) are included and activated",
+          "All other DLCs of “Prime Mission” season pass are not released yet, so this is not an Ultimate Edition",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 9.5 to 5.9 GB)",
+          "Installation takes 2-6 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 10 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
+    },
+    {
+      "id": "waltz-and-jam",
+      "title": "Waltz and Jam – v1.0.0.r59808",
+      "source_url": "https://fitgirl-repacks.site/waltz-and-jam/",
+      "image_url": "https://i7.imageban.ru/out/2026/12/12/3b6666547d3c1280ca913de3187470e3.jpg",
+      "post_date": "2026-12-12T03:33:50+03:00",
+      "genres": [
+        "Arcade",
+        "Platform adventure",
+        "Top-down",
+        "3D"
+      ],
+      "repack_size": "2.1 GB"
+    },
+    {
+      "id": "dragonsword-awakening",
+      "title": "DragonSword: Awakening – Deluxe Edition, v1.1.2 + 23 DLCs/Bonuses",
+      "source_url": "https://fitgirl-repacks.site/dragonsword-awakening/",
+      "image_url": "https://i8.imageban.ru/out/2026/07/25/0e8a3a4704712fbc1022d9421e9ebfb2.jpg",
+      "post_date": "2026-12-12T02:00:30+03:00",
+      "genres": [
+        "RPG",
+        "Action RPG",
+        "Open world",
+        "Third-person",
+        "3D"
+      ],
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/15/6e/156e06aa-f6b6-4e9d-a4a7-7017d8589be3.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/15/6e/156e06aa-f6b6-4e9d-a4a7-7017d8589be3.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/d5/55/d555d13f-8ae8-4d3a-b4ab-cecc3fc477c2.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d5/55/d555d13f-8ae8-4d3a-b4ab-cecc3fc477c2.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/2e/55/2e55b7dd-1399-4e37-a796-5e793de8aea6.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/2e/55/2e55b7dd-1399-4e37-a796-5e793de8aea6.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/cb/51/cb519a9a-7c77-4b14-853a-27c126493f3b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/cb/51/cb519a9a-7c77-4b14-853a-27c126493f3b.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/6d/c0/6dc0e4a2-dbca-434a-874e-e1e5542596c4.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/6d/c0/6dc0e4a2-dbca-434a-874e-e1e5542596c4.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/d2/47/d2476307-c21c-47e7-a046-169678482667.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d2/47/d2476307-c21c-47e7-a046-169678482667.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
+      "details": {
+        "description": "A Boy’s Breathtaking Journey to Save the World Begins\nLute, a young boy traveling toward Orbis—the first kingdom built by humankind—finds himself swept up in the lives of Johnny, a mercenary, and Castella, an Elf, stumbling headfirst into the chaotic life of a mercenary.\nAmid hectic days spent with his colorful companions, a massive shadow looms over the peaceful continent, and Lute’s destiny begins to spiral.\nCan the boy become the Dragon Sword—the Hero destined to save the continent?\nA Wondrous Adventure in an Anime-Style Open World\nExplore the Continent of Orbis—a radiant, warmly colored fantasy world brought to life with Unreal Engine 5!\nA Living, Breathing Open World\nVenture across beautiful meadows, secret cellars beneath watchtowers, treasure-filled deep seas, and hidden caves and dungeons—all yours to explore on foot.\nReliable Adventure Companions\nTravel with trusty allies and adorable collectible companions called Familiars that aid you on your journey.\nWhere Everyday Life Becomes an Adventure\nCombine ingredients found across the continent to create new dishes through Cooking, solve the problems of local residents, and become a true member of Orbis.\nThrilling Tag-Team Action Using Status Ailments\nExperience the spectacular tag-team action unique to Dragon Sword.\nStatus Ailments and Signal Skills\nEach of the 19 Heroes possesses distinct Status Ailment abilities. Stack Status Ailments with Active Skills, then chain devastating combos with powerful Signal Skills for an exhilarating combat experience.\nEndless Signal Switching\nHeroes weave in and out of battle in endless combo chains through Switching Signals! Build your own team with diverse combinations and craft your ultimate stylish combat.\nPrecious Bonds and Their Stories\nFrom allies who fight alongside you to village guards, every character in Orbis carries a story of their own.\nHeroes with Deep Narratives\nDiscover factions entangled in complex interests and the hidden depths of the Heroes within them.\nCharacters Brimming with Personality\nFrom an eccentric Elf who studies archaeology to a mysterious girl who traverses dimensions—forge bonds with a colorful cast and draw closer to the truth of the world.\nIncluded DLCs:\nCostume: Ophelia’s Oath\nCostume: Phantom Thief of Dawn\nCostume: Roderick Royal Uniform\nCostume: Wild Strawberry Waitress\nFamiliar: Abyssal Direwolf\nFamiliar: Cotton Flying Squirrel\nFamiliar: Flame Spirit Fox\nFamiliar: Frost Sky Wolf\nFamiliar: Gale Sky Wolf\nFamiliar: Holy Knightage Griffon\nFamiliar: Orchid Wing Cat\nFamiliar: Viola Flying Squirrel\nFamiliar: War Direwolf\nDeluxe Pack",
+        "game_features": [],
+        "repack_features": [
+          "Based on DragonSword.Awakening-RUNE ISO release: rune-dragonsword.awakening.iso (17,897,127,936 bytes)",
+          "Game version: v1.0.0; 14 DLCs/Bonuses are included",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "Bonus OST recoded from FLAC to MP3 format, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of bonus content (OST + ArtBook)",
+          "Significantly smaller archive size (compressed from 16.7 to 11.6/11.8 GB)",
+          "Installation takes 6-20 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 19.7 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
+    },
+    {
+      "id": "goldilock-one-the-mists-of-jakaira",
+      "title": "Goldilock One: The Mists of Jakaira – v0.0.90.2",
+      "source_url": "https://fitgirl-repacks.site/goldilock-one-the-mists-of-jakaira/",
+      "image_url": "https://i5.imageban.ru/out/2026/12/11/c02326a4da991cbcdd83b893551c96ad.jpg",
+      "post_date": "2026-12-12T01:38:42+03:00",
+      "genres": [
+        "RPG",
+        "Action RPG",
+        "Third-person",
+        "3D"
+      ],
+      "repack_size": "6.6 GB"
+    },
+    {
+      "id": "log-away",
+      "title": "Log Away: The Seasons Bundle – v1.8 + 3 DLCs",
+      "source_url": "https://fitgirl-repacks.site/log-away/",
+      "image_url": "https://i8.imageban.ru/out/2026/06/18/a61d678eaeddadada5002e69160c605e.jpg",
+      "post_date": "2026-12-11T21:00:16+03:00",
+      "genres": [
+        "Lifestyle",
+        "Managerial",
+        "Item crafting",
+        "Open world",
+        "First-person",
+        "Top-down",
+        "3D"
+      ],
+      "repack_size": "4.5 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/91/7a/917a430e-36e2-49fd-a377-78cba1ce66d5.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/91/7a/917a430e-36e2-49fd-a377-78cba1ce66d5.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/c0/13/c013cf52-f8de-41a0-8eb4-0e5343ce2661.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c0/13/c013cf52-f8de-41a0-8eb4-0e5343ce2661.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/13/35/133510a7-57fb-4c52-9fea-225bb2db4ceb.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/13/35/133510a7-57fb-4c52-9fea-225bb2db4ceb.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/78/51/78517a17-5c27-49be-a131-d38d180d1f5a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/78/51/78517a17-5c27-49be-a131-d38d180d1f5a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/8c/b2/8cb23f3c-da56-4483-8395-593db937f2a0.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/8c/b2/8cb23f3c-da56-4483-8395-593db937f2a0.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b1/07/b1077ccb-d3ce-40ea-b671-5b3c801effe3.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b1/07/b1077ccb-d3ce-40ea-b671-5b3c801effe3.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
+      "details": {
+        "description": "Travel to peaceful Retreats in changing seasons and weather. Build, decorate, and furnish at your own pace, and collect Keepsakes with softly narrated backstories. No grind. No pressure. Just nature, animals, and time to breathe.",
+        "game_features": [
+          "Quiet places to exhale: seaside coves, inland meadows, and mountain hideaways across fall, winter, and summer—each with a different mood in the light and weather.",
+          "As lamps glow and corners gather comfort, you feel the room warm around you, the retreat growing cozier with every thoughtful touch.",
+          "What you love matters: the interests you choose color what appears and which quiet stories surface, so discoveries feel aligned with you.",
+          "Some Keepsakes carry softly narrated memories; together they settle into your Keepsakes collection—an album‑like place you can revisit whenever you need a reminder.",
+          "A calming acoustic score and natural soundscapes lift the mood and immerse you in the environment.",
+          "Choose a retreat and settle in as the time of day and weather drift softly around you.",
+          "Select up to three interests (from ten). They gently shape decorating and furnishing options and nudge later discoveries, including which Keepsakes you’ll uncover, without locking you in.",
+          "Decorate at your own pace. Place, rotate, and refine with lamps, chairs, plants, and more, shaping the mood indoors and out.",
+          "Fill your Cozy Heart. As the space truly warms, your Cozy Heart reaches full; when it does, travel bags arrive with new Keepsakes to unpack and arrange. It’s a reflection of coziness, not a pressure meter.",
+          "Revisit your Keepsakes collection to browse what you’ve found and hear gentle backstories again, whenever you like.",
+          "Return anytime to tidy, tweak, and enjoy the quiet of your retreats, or start a new one.",
+          "Listen to an acoustic soundtrack with over 20 tracks composed by Chris Haugen, crafted to slow the world around you.",
+          "Personalize every moment with the Cozy Tools: capture breathtaking screenshots in Photo Mode, control the weather, change the time of day, and switch between visual styles for a unique vibe."
+        ],
+        "repack_features": [
+          "Based on Log_Away_Easter-Razor1911 ISO release: rzr-logawaye.iso (6,452,707,328 bytes)",
+          "Game version: v1.5; 2 DLCs (Christmas & Easter) are included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 6 to 2.7 GB)",
+          "Installation takes 1-3 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 8.2 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
+    },
     {
       "id": "dont-fret",
       "title": "Don’t Fret – v6255",
@@ -30925,95 +31195,6 @@
       "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
     },
     {
-      "id": "surviving-mars-relaunched",
-      "title": "Surviving Mars: Relaunched – v1.1.0.403908 + 2 DLCs",
-      "source_url": "https://fitgirl-repacks.site/surviving-mars-relaunched/",
-      "image_url": "https://i3.imageban.ru/out/2025/11/13/c2dd5297f4cc7ccade6f417022c2a754.jpg",
-      "post_date": "2026-09-09T02:00:34+03:00",
-      "genres": [
-        "Management",
-        "Strategy",
-        "3D",
-        "Real-time"
-      ],
-      "repack_size": "5.9 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/85/df/85df770c-9641-4cb3-99d7-956fe70f6440.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/85/df/85df770c-9641-4cb3-99d7-956fe70f6440.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/2b/c4/2bc40460-d9d9-4c59-be37-5ac7da7eace8.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/2b/c4/2bc40460-d9d9-4c59-be37-5ac7da7eace8.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/8b/c3/8bc3c2da-1a73-4d74-b4b0-5febb7e2692a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/8b/c3/8bc3c2da-1a73-4d74-b4b0-5febb7e2692a.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/83/26/8326d9e2-b1ee-46cd-a33e-ebf132829015.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/83/26/8326d9e2-b1ee-46cd-a33e-ebf132829015.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/23/03/230304f4-596b-4860-ab4f-184f97fe31b3.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/23/03/230304f4-596b-4860-ab4f-184f97fe31b3.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/75/1b/751bca8e-5b6f-4257-a34b-13f7e3acbc90.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/75/1b/751bca8e-5b6f-4257-a34b-13f7e3acbc90.jpg.240p.jpg"
-        }
-      ],
-      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
-      "media_version": 7,
-      "details": {
-        "description": "See the Red Planet like never before, land for the first time all over again, and discover some brand-new secrets.\nWelcome home! The award-winning sci-fi city builder is back – remastered, expanded, and more stunning than ever. Your mission: colonize Mars and survive the process, from exploration and infrastructure to welcoming human colonists and achieving long-term stability. There are new challenges to overcome, new strategies to plan, and now with an upgraded look and feel for a new generation of explorers.\nAll you need for this relaunched mission to create a thriving Martian settlement is a steady supply of resources, oxygen, decades of training, experience with sandstorms… and a curious attitude to discover the purpose of those weird black cubes that appeared out of nowhere. With a bit of sprucing up, this place is going to be awesome!\nSurviving Mars: Relaunched\nbrings together the original colony management game from Haemimont Games, its entire catalogue of expansions, improved and reworked, from major expansions to cosmetics and radio stations, as well as the all-new Martian Assembly update. Upgraded graphics together with updated UI will give veteran players the definitive Surviving Mars experience, and provide an ideal launch point for new commanders as well.\nAre you ready? Mars is waiting for you.",
-        "game_features": [
-          "THE DREAM OF MARTIAN INDEPENDENCE",
-          "The new Martian Assembly brings an expanded endgame challenge never seen in the original. Shape your Martian society through laws. Balance the needs and demands of your colonists, keep the peace and develop a long-term plan for Mars – up to and including independence from Earth!",
-          "REALISTIC SCI-FI CITY BUILDING",
-          "Building a thriving colony on a planet not fit for human life brings its own challenges. Construct life-support systems, power grids, domes, and supply chains, and keep them running, because blackouts on a planet without oxygen are never a good idea. And you’re not alone. With the included ‘",
-          "Space Race",
-          "‘ expansion, rival colonies backed by competing sponsors add even more pressure as you fight for resources and the future of Mars.",
-          "MANAGE RESOURCES – SURVIVE MARS",
-          "Balance critical resources like oxygen, water, power, and food to keep your colony alive. Drones build and maintain your infrastructure, while the revamped ‘",
-          "Martian Express",
-          "‘ adds trains that move people and supplies across longer distances. Every colonist has their own needs and behaviors and smart management is essential for their survival.",
-          "DISCOVER, RESEARCH, EXPAND",
-          "Advance your colony through a deep research system that unlocks new buildings, production methods, and essential upgrades. Discover breakthroughs, resources, and hidden secrets reaching ‘",
-          "Below & Beyond",
-          "‘ the Martian surface. With randomized maps, varied sponsors, and unpredictable Mysteries, every playthrough offers new challenges, and every decision shapes your story of survival and growth on Mars.",
-          "THE FUTURE OF THE RED PLANET IS GREEN",
-          "Terraforming is no longer a distant dream, it’s your next challenge. With the included ‘",
-          "Green Planet",
-          "‘ expansion, you can engineer Mars into a more habitable world. As the environment transforms, introduce animal life with ‘",
-          "Project Laika",
-          "‘, bringing the first creatures to thrive alongside your colonists. The future of Mars isn’t just survival, it’s building a self-sustaining, living planet."
-        ],
-        "repack_features": [
-          "Based on Surviving.Mars.Relaunched.Feeding.the.Future-RUNE ISO release: tenoke-surviving.mars.relaunched.iso (9,944,758,272 bytes)",
-          "Game version: v1.1.0.403908; 2 DLCs (Interplanetary Codex – Mission Sponsor, Feeding the Future) are included and activated",
-          "All other DLCs of “Prime Mission” season pass are not released yet, so this is not an Ultimate Edition",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Significantly smaller archive size (compressed from 9.5 to 5.9 GB)",
-          "Installation takes 2-6 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 10 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
-    },
-    {
       "id": "rogue-blight",
       "title": "Rogue Blight: Supporter Edition, v1.00.04 + 2 Bonus DLCs",
       "source_url": "https://fitgirl-repacks.site/rogue-blight/",
@@ -46343,75 +46524,6 @@
       "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
     },
     {
-      "id": "dragonsword-awakening",
-      "title": "DragonSword: Awakening – Deluxe Edition, v1.0.0 + 14 DLCs/Bonuses",
-      "source_url": "https://fitgirl-repacks.site/dragonsword-awakening/",
-      "image_url": "https://i8.imageban.ru/out/2026/07/25/0e8a3a4704712fbc1022d9421e9ebfb2.jpg",
-      "post_date": "2026-07-25T23:24:30+03:00",
-      "genres": [
-        "RPG",
-        "Action RPG",
-        "Open world",
-        "Third-person",
-        "3D"
-      ],
-      "repack_size": "N/A",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/15/6e/156e06aa-f6b6-4e9d-a4a7-7017d8589be3.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/15/6e/156e06aa-f6b6-4e9d-a4a7-7017d8589be3.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/d5/55/d555d13f-8ae8-4d3a-b4ab-cecc3fc477c2.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/d5/55/d555d13f-8ae8-4d3a-b4ab-cecc3fc477c2.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/2e/55/2e55b7dd-1399-4e37-a796-5e793de8aea6.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/2e/55/2e55b7dd-1399-4e37-a796-5e793de8aea6.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/cb/51/cb519a9a-7c77-4b14-853a-27c126493f3b.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/cb/51/cb519a9a-7c77-4b14-853a-27c126493f3b.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/6d/c0/6dc0e4a2-dbca-434a-874e-e1e5542596c4.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/6d/c0/6dc0e4a2-dbca-434a-874e-e1e5542596c4.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/d2/47/d2476307-c21c-47e7-a046-169678482667.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/d2/47/d2476307-c21c-47e7-a046-169678482667.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
-      "details": {
-        "description": "A Boy’s Breathtaking Journey to Save the World Begins\nLute, a young boy traveling toward Orbis—the first kingdom built by humankind—finds himself swept up in the lives of Johnny, a mercenary, and Castella, an Elf, stumbling headfirst into the chaotic life of a mercenary.\nAmid hectic days spent with his colorful companions, a massive shadow looms over the peaceful continent, and Lute’s destiny begins to spiral.\nCan the boy become the Dragon Sword—the Hero destined to save the continent?\nA Wondrous Adventure in an Anime-Style Open World\nExplore the Continent of Orbis—a radiant, warmly colored fantasy world brought to life with Unreal Engine 5!\nA Living, Breathing Open World\nVenture across beautiful meadows, secret cellars beneath watchtowers, treasure-filled deep seas, and hidden caves and dungeons—all yours to explore on foot.\nReliable Adventure Companions\nTravel with trusty allies and adorable collectible companions called Familiars that aid you on your journey.\nWhere Everyday Life Becomes an Adventure\nCombine ingredients found across the continent to create new dishes through Cooking, solve the problems of local residents, and become a true member of Orbis.\nThrilling Tag-Team Action Using Status Ailments\nExperience the spectacular tag-team action unique to Dragon Sword.\nStatus Ailments and Signal Skills\nEach of the 19 Heroes possesses distinct Status Ailment abilities. Stack Status Ailments with Active Skills, then chain devastating combos with powerful Signal Skills for an exhilarating combat experience.\nEndless Signal Switching\nHeroes weave in and out of battle in endless combo chains through Switching Signals! Build your own team with diverse combinations and craft your ultimate stylish combat.\nPrecious Bonds and Their Stories\nFrom allies who fight alongside you to village guards, every character in Orbis carries a story of their own.\nHeroes with Deep Narratives\nDiscover factions entangled in complex interests and the hidden depths of the Heroes within them.\nCharacters Brimming with Personality\nFrom an eccentric Elf who studies archaeology to a mysterious girl who traverses dimensions—forge bonds with a colorful cast and draw closer to the truth of the world.\nIncluded DLCs:\nCostume: Ophelia’s Oath\nCostume: Phantom Thief of Dawn\nCostume: Roderick Royal Uniform\nCostume: Wild Strawberry Waitress\nFamiliar: Abyssal Direwolf\nFamiliar: Cotton Flying Squirrel\nFamiliar: Flame Spirit Fox\nFamiliar: Frost Sky Wolf\nFamiliar: Gale Sky Wolf\nFamiliar: Holy Knightage Griffon\nFamiliar: Orchid Wing Cat\nFamiliar: Viola Flying Squirrel\nFamiliar: War Direwolf\nDeluxe Pack",
-        "game_features": [],
-        "repack_features": [
-          "Based on DragonSword.Awakening-RUNE ISO release: rune-dragonsword.awakening.iso (17,897,127,936 bytes)",
-          "Game version: v1.0.0; 14 DLCs/Bonuses are included",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "Bonus OST recoded from FLAC to MP3 format, NOTHING re-encoded",
-          "Selective Download feature: you may skip downloading and installing of bonus content (OST + ArtBook)",
-          "Significantly smaller archive size (compressed from 16.7 to 11.6/11.8 GB)",
-          "Installation takes 6-20 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: up to 19.7 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
-    },
-    {
       "id": "fatal-fury-city-of-the-wolves",
       "title": "FATAL FURY: City of the Wolves – Legend Edition, v3.0.0-151932 + 15 DLCs*",
       "source_url": "https://fitgirl-repacks.site/fatal-fury-city-of-the-wolves/",
@@ -56575,90 +56687,6 @@
           "Installation takes 1-2 minutes",
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: up to 6.1 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
-    },
-    {
-      "id": "log-away",
-      "title": "Log Away – v1.5 + 2 DLCs",
-      "source_url": "https://fitgirl-repacks.site/log-away/",
-      "image_url": "https://i8.imageban.ru/out/2026/06/18/a61d678eaeddadada5002e69160c605e.jpg",
-      "post_date": "2026-06-18T19:28:16+03:00",
-      "genres": [
-        "Lifestyle",
-        "Managerial",
-        "Item crafting",
-        "Open world",
-        "First-person",
-        "Top-down",
-        "3D"
-      ],
-      "repack_size": "2.7 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/91/7a/917a430e-36e2-49fd-a377-78cba1ce66d5.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/91/7a/917a430e-36e2-49fd-a377-78cba1ce66d5.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/c0/13/c013cf52-f8de-41a0-8eb4-0e5343ce2661.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/c0/13/c013cf52-f8de-41a0-8eb4-0e5343ce2661.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/13/35/133510a7-57fb-4c52-9fea-225bb2db4ceb.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/13/35/133510a7-57fb-4c52-9fea-225bb2db4ceb.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/78/51/78517a17-5c27-49be-a131-d38d180d1f5a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/78/51/78517a17-5c27-49be-a131-d38d180d1f5a.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/8c/b2/8cb23f3c-da56-4483-8395-593db937f2a0.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/8c/b2/8cb23f3c-da56-4483-8395-593db937f2a0.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/b1/07/b1077ccb-d3ce-40ea-b671-5b3c801effe3.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/b1/07/b1077ccb-d3ce-40ea-b671-5b3c801effe3.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
-      "details": {
-        "description": "Travel to peaceful Retreats in changing seasons and weather. Build, decorate, and furnish at your own pace, and collect Keepsakes with softly narrated backstories. No grind. No pressure. Just nature, animals, and time to breathe.",
-        "game_features": [
-          "Quiet places to exhale: seaside coves, inland meadows, and mountain hideaways across fall, winter, and summer—each with a different mood in the light and weather.",
-          "As lamps glow and corners gather comfort, you feel the room warm around you, the retreat growing cozier with every thoughtful touch.",
-          "What you love matters: the interests you choose color what appears and which quiet stories surface, so discoveries feel aligned with you.",
-          "Some Keepsakes carry softly narrated memories; together they settle into your Keepsakes collection—an album‑like place you can revisit whenever you need a reminder.",
-          "A calming acoustic score and natural soundscapes lift the mood and immerse you in the environment.",
-          "Choose a retreat and settle in as the time of day and weather drift softly around you.",
-          "Select up to three interests (from ten). They gently shape decorating and furnishing options and nudge later discoveries, including which Keepsakes you’ll uncover, without locking you in.",
-          "Decorate at your own pace. Place, rotate, and refine with lamps, chairs, plants, and more, shaping the mood indoors and out.",
-          "Fill your Cozy Heart. As the space truly warms, your Cozy Heart reaches full; when it does, travel bags arrive with new Keepsakes to unpack and arrange. It’s a reflection of coziness, not a pressure meter.",
-          "Revisit your Keepsakes collection to browse what you’ve found and hear gentle backstories again, whenever you like.",
-          "Return anytime to tidy, tweak, and enjoy the quiet of your retreats, or start a new one.",
-          "Listen to an acoustic soundtrack with over 20 tracks composed by Chris Haugen, crafted to slow the world around you.",
-          "Personalize every moment with the Cozy Tools: capture breathtaking screenshots in Photo Mode, control the weather, change the time of day, and switch between visual styles for a unique vibe."
-        ],
-        "repack_features": [
-          "Based on Log_Away_Easter-Razor1911 ISO release: rzr-logawaye.iso (6,452,707,328 bytes)",
-          "Game version: v1.5; 2 DLCs (Christmas & Easter) are included and activated",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Significantly smaller archive size (compressed from 6 to 2.7 GB)",
-          "Installation takes 1-3 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 8.2 GB",
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"

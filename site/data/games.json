@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-12T23:30:58.237956+00:00",
+  "generated_at": "2026-12-12T23:31:52.839809+00:00",
   "source_pages": 831,
   "last_full_scan_at": "2026-12-10T00:50:21.544219+00:00",
   "games": [
@@ -84,7 +84,54 @@
         "3D",
         "Real-time"
       ],
-      "repack_size": "4.7 GB"
+      "repack_size": "4.7 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/aa/90/aa904612-d296-4999-bcf9-426e5771d983.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/aa/90/aa904612-d296-4999-bcf9-426e5771d983.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/2b/8c/2b8cb8d2-1310-4fe0-9c8e-e2dbcbf085f3.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/2b/8c/2b8cb8d2-1310-4fe0-9c8e-e2dbcbf085f3.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/07/f3/07f37893-5aa3-4440-ba89-f3c48a2914fe.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/07/f3/07f37893-5aa3-4440-ba89-f3c48a2914fe.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/8d/61/8d610f70-e6d5-4965-838d-dfa478508659.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/8d/61/8d610f70-e6d5-4965-838d-dfa478508659.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/24/9f/249fa68c-741c-43cd-8a34-fb83dccd48a5.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/24/9f/249fa68c-741c-43cd-8a34-fb83dccd48a5.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-12T23:31:52.837903+00:00",
+      "details": {
+        "description": "Complete Collection\nTheatre of War: Rearmed unites all entries in the series, along with their expansions, into one complete experience.\nIt includes Theatre of War with LEHR and Liberation Belarus, Theatre of War 2: Africa 1943 with Centauro, Theatre of War 2: Kursk 1943 with Battle for Caen, and Theatre of War 3: Korea.\nThe War, Reforged\nTheatre of War: Rearmed brings the entire series together on the latest version of its original engine. All titles now share a common technical foundation, ensuring consistency across gameplay, controls, and interface.\nEarlier entries have been brought up to the level of later titles, supported by engine optimizations and targeted improvements. Visuals feature updated shaders, lighting, and effects, the interface has been redesigned for high-resolution displays, and controls and camera behavior have been refined for modern expectations.\nEach title now aligns with the technical and gameplay level of the final entry, creating a cohesive experience across all campaigns. This is not a new engine, but the original foundation — refined, improved, and brought to its most advanced form.\nA War Across Fronts\nFrom Europe to North Africa and beyond, the full scope of the series is now presented as a single, cohesive experience. Campaigns, standalone missions, and dynamic scenarios come together into a structure that supports both long, methodical playthroughs and shorter tactical engagements.\nDepending on your approach, the game offers dozens of hours of gameplay, with enough variety to support multiple playstyles, from careful planning to aggressive execution.\nTactical Combat\nAt its core, Theatre of War is about control, precision, and understanding the battlefield.\nCombat is built on realistic systems. Ballistics, armor penetration, and damage are calculated in detail. Vehicles respond to terrain, slope, and load, while crews rely on limited visibility and optics to detect threats. Infantry adapts to the situation, choosing firing positions and reacting to the environment in real time.\nSystems and Replayability\nCore systems have been revised and expanded to deliver a more consistent and readable battlefield. AI has been improved across all unit types, allowing infantry, vehicles, artillery, and aircraft to behave more predictably and effectively.\nCommand handling has been refined, giving you greater control over unit behavior, while engineering mechanics, visibility logic, and interaction systems have been expanded. Tanks can now repair, transport, and support in more flexible ways, and battlefield feedback has been improved without simplifying the underlying mechanics.\nBeyond the core experience, the game remains open to experimentation. A mission and map editor allows you to create your own scenarios, while open resources and Workshop support make it possible to modify and expand the game further. Multiplayer has also been preserved and expanded, offering a wide range of maps and tactical possibilities for both competitive and cooperative play.\nKey Features\nComplete Theatre of War series unified on the latest version of its original engine\nOver 100 missions across multiple campaigns and a dynamic strategic mode\nRealistic tactical combat with advanced ballistics and damage systems\nImproved AI across infantry, vehicles, artillery, and aircraft\nExpanded gameplay systems including engineering, towing, and repairs\n64-bit upgrade with major performance and stability improvements\nEnhanced visuals, lighting, shaders, and effects\nRedesigned UI with full high-resolution support\nLarge multiplayer component with maps for up to 8 players\nMission generator for additional replayability\nFull modding support with editor and open resources",
+        "game_features": [],
+        "repack_features": [
+          "Based on Theatre_of_War_Rearmed-Razor1911 ISO release: rzr-theatreofwarrearmed.iso (9,943,060,480 bytes)",
+          "Game version: v1.0.79",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 9.3 to 4.7 GB)",
+          "Installation takes 3-12 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 23.6 GB",
+          "Language can be changed in game settings",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-12T23:31:52.837903+00:00"
     },
     {
       "id": "hollow-knight-silksong",
@@ -174,7 +221,58 @@
         "2D",
         "Detective fiction"
       ],
-      "repack_size": "420 MB"
+      "repack_size": "420 MB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/99/e0/99e09237-844b-4a4b-8760-211202c30826.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/99/e0/99e09237-844b-4a4b-8760-211202c30826.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b7/8c/b78c98bc-d240-4830-8030-f62cd190c81b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b7/8c/b78c98bc-d240-4830-8030-f62cd190c81b.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/cd/e5/cde5801d-70ce-44d3-b1ba-f7249122963e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/cd/e5/cde5801d-70ce-44d3-b1ba-f7249122963e.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/0e/88/0e88645c-84a2-43d5-a6f3-bab007d3ba07.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/0e/88/0e88645c-84a2-43d5-a6f3-bab007d3ba07.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/05/c6/05c6ac0b-2b66-474e-be0b-70641fb22d41.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/05/c6/05c6ac0b-2b66-474e-be0b-70641fb22d41.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/92/16/921602c5-54a8-4a1d-af17-533c2722ec04.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/92/16/921602c5-54a8-4a1d-af17-533c2722ec04.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-12T23:31:52.837903+00:00",
+      "details": {
+        "description": "It is time to pick up your pen.\nYour job is to write the death certificate.\nEngland, 1959\nA series of unexplained deaths has occurred at Fleming Manor, a country estate outside London.\nAs the investigator assigned to the cases, you will examine each scene, study the condition of the body, question the people involved, and review the available evidence. You must identify the victim, determine the cause of death, and decide whether the death was accidental, self-inflicted, or the result of murder.\nWhen you believe you understand what happened, record your conclusions in a death certificate or emergency report. Choosing a suspect is not enough. Missing or incorrect information may lead to the wrong conclusion.\nInvestigation at Fleming Manor\nDeath at Fleming Manor\nis a forensic mystery adventure built around observation, deduction, and official documentation.\nThe game takes place in a British country manor in the late 1950s. Its hand-drawn visual style is inspired by European crime and mystery comics of the 1960s.\nIf you enjoy\nAgatha Christie\nmysteries, methodical investigations, and story-driven games where small details matter,\nDeath at Fleming Manor\nmay be for you.\nKey Features\nComplete the Official Records\nExamine each body, review the evidence, and record your conclusions in death certificates and emergency reports.\nA Mystery Set in a 1950s British Manor\nInvestigate a series of deaths at an isolated country estate, where the residents may not be telling you everything.\nHand-Drawn Ligne Claire Artwork\nExplore scenes illustrated by hand in a style inspired by European mystery comics from the 1960s.\nDraw Your Own Conclusions\nThe game will not confirm your suspicions for you. To close a case, you must identify what happened and support every part of your report with evidence.\nAll graphics in this game were created by human artists. No generative AI was used.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Death.at.Fleming.Manor-TENOKE ISO release: tenoke-death.at.fleming.manor.iso (1,234,575,360 bytes)",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 1.1 GB to 420 MB)",
+          "Installation takes less than a minute",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 1 GB",
+          "Language can be changed in game settings",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-12T23:31:52.837903+00:00"
     },
     {
       "id": "le-mans-ultimate",

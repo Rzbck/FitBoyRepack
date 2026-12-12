@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-12T07:54:02.081099+00:00",
+  "generated_at": "2026-12-12T07:54:52.634084+00:00",
   "source_pages": 831,
   "last_full_scan_at": "2026-12-10T00:50:21.544219+00:00",
   "games": [
@@ -105,7 +105,60 @@
         "Top-down",
         "3D"
       ],
-      "repack_size": "2.1 GB"
+      "repack_size": "2.1 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/c0/61/c061266f-ec6a-40cc-b0fa-1152ed3b2cf8.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c0/61/c061266f-ec6a-40cc-b0fa-1152ed3b2cf8.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/e9/07/e9078c71-22f5-4bd7-abbe-0a424382b760.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e9/07/e9078c71-22f5-4bd7-abbe-0a424382b760.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/74/fe/74fea397-4742-43cb-8aa4-8e18d6c59fd1.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/74/fe/74fea397-4742-43cb-8aa4-8e18d6c59fd1.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/58/3a/583a3000-acff-4aa9-bb41-f5da0a0be315.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/58/3a/583a3000-acff-4aa9-bb41-f5da0a0be315.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b5/8b/b58b8da7-a173-4be5-9544-79ac2b39b513.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b5/8b/b58b8da7-a173-4be5-9544-79ac2b39b513.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/dd/d8/ddd8258a-74b9-4553-9ecd-ec5091c9c6e6.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/dd/d8/ddd8258a-74b9-4553-9ecd-ec5091c9c6e6.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-12T07:54:52.631522+00:00",
+      "details": {
+        "description": "Waltz and Jam is an action-adventure platformer following Waltz, a pure-hearted soul, and Jam, a lovable shape-shifting dog.\nJourney through the afterlife where the Seven Deadly Sins are reimagined as seven vivid realms.\nSolve puzzles woven into the world around you, topple mighty bosses, and complete your ticket to enter Uptown.\nJAM, YOUR BEST FRIEND IN THE AFTERLIFE\nJam is far more than an adorable pup. He’s Waltz’s dearest friend and truest partner on this journey beyond!\nTransform Jam into a Jam Water Ball to bounce and splash, a Jam Trampoline to soar!\nMix Jam’s wonderfully wacky transformations with Waltz’s toy skills, and together nothing stands in your way.\nWith Jam by your side, the sky’s the limit, no puzzle too tricky, no darkness too deep to brave together.\nCURIOUS TOYS, NEW WAYS TO PLAY\nScattered across the worlds are toys, each waiting for someone to pick them up, each hiding a peculiar power that aids Waltz on his journey.\nPut them to clever use to trigger strange contraptions, open hidden passages, and send pesky foes flying.\nEvery new toy unlocks another way to unravel the world, and the path you’ve been searching for might be hiding right under your nose.\nSEVEN SINS, SEVEN STORYBOOK WORLDS\nFollow the mysterious Low through seven handcrafted worlds, each reimagining one of the Deadly Sins through its own peculiar hue and mood.\nFrom a restaurant clattering with chaos to a castle tangled in light and shadow, to a desert that rolls on like an endless sea, every realm turns like a page in a hand-painted storybook, each with a look all its own.\nUncover the tales and secrets tucked into every corner, and solve each world’s puzzles to unearth its treasures.\nBut don’t let the pretty scenery fool you! Something spookier always lurks just beyond the page.\nTHE BOSS BATTLES, EVERY TALE ENDS IN A TRIAL!\nAt the end of each of the seven worlds waits a towering boss, swallowed whole by the sin it embodies.\nRead its every move, find an opening, and use your toys, Jam’s transformations, and even the environment itself to turn the tide.\nConquer each colossal trial and claim its stamp, and with every victory Waltz and Jam draw one step closer to Uptown.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Waltz.and.Jam-RUNE ISO release: rune-waltz.and.jam.iso (4,213,473,280 bytes)",
+          "Game version: v1.0.0.r59808",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 3.9 to 2.1 GB)",
+          "Installation takes 2-5 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 4.6 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-12T07:54:52.631522+00:00"
     },
     {
       "id": "dragonsword-awakening",
@@ -188,7 +241,60 @@
         "Third-person",
         "3D"
       ],
-      "repack_size": "6.6 GB"
+      "repack_size": "6.6 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/52/b3/52b34b7f-beaf-4d22-b672-614fcd84f850.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/52/b3/52b34b7f-beaf-4d22-b672-614fcd84f850.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/f4/9e/f49edcc1-eedb-44f4-9bd4-983197a1cadb.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/f4/9e/f49edcc1-eedb-44f4-9bd4-983197a1cadb.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/0a/0c/0a0cb801-46d3-4883-9b19-e1932676fdf0.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/0a/0c/0a0cb801-46d3-4883-9b19-e1932676fdf0.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b7/57/b7573d6b-4869-4b58-9489-6ed9fd234c8f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b7/57/b7573d6b-4869-4b58-9489-6ed9fd234c8f.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/25/e4/25e4e8c3-2d87-4773-85ee-bce4f48623f7.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/25/e4/25e4e8c3-2d87-4773-85ee-bce4f48623f7.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a0/d4/a0d40fce-b3d2-4d73-b61c-5c6efd93fd39.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a0/d4/a0d40fce-b3d2-4d73-b61c-5c6efd93fd39.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-12T07:54:52.631522+00:00",
+      "details": {
+        "description": "Explore and Face the Dangers of Nebegarde\nThe inhospitable open-air prison on the icy side of a distant planet, where the worst criminals are sent with their memories erased. Venture forth and immerse yourself in a dense plot filled with dilemmas and choices that will reveal the different faces of a reality previously unknown as you seek to understand the reason for your own exile.\nLearn new attacks by facing challenging enemies\nAs a warrior, every battle is also an opportunity to learn. Observe how powerful enemies move, attack, and use their special abilities. By defeating them, you can absorb their techniques and transform them into new special attacks, adapted to your character’s combat style.\nForge Alliances\nDevelop relationships with various NPCs; depending on your decisions, some may join your adventure as companions. Switch control between them in real-time, accessing unique challenges and previously inaccessible areas.\nUpgrade Your Gear\nUse N’skita Crystals to imbue your equipment with special properties. Insert them into available sockets and witness the results—both in the attributes of your gear (damage type, defense, etc.) and in the visual effects seen in your attacks.\nFace Unique Enemies\nChallenge creatures ranging from native beings of a new planet to genetically modified creatures and even futuristic machines. Encounter creations inspired by mythological elements from various cultures and Brazilian folklore.\nSurvive\nGather and loot resources to be used in crafting recipes that can be completed with NPCs. If managed well, your results can bring advantages to your journey, including potions, food, and even equipment.\nMaster your Skills\nUse a combat simulator to hone your abilities. A secret training capsule created so that exiles can secretly increase their chances of survival.\nIn this Capsule, we’ll have some extra game modes such as:\nWave Survival (solo)\nWave Survival (co-op – split screen)\nPVP (split screen)",
+        "game_features": [],
+        "repack_features": [
+          "Based on Goldilock.One.The.Mists.of.Jakaira-TENOKE ISO release: tenoke-goldilock.one.the.mists.of.jakaira.iso (10,484,998,144 bytes)",
+          "Game version: v0.0.90.2",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 9.8 to 6.6 GB)",
+          "Installation takes 4-14 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 9.6 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-12T07:54:52.631522+00:00"
     },
     {
       "id": "log-away",

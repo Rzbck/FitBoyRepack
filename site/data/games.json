@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-13T10:15:36.664683+00:00",
+  "generated_at": "2026-12-13T10:16:55.893466+00:00",
   "source_pages": 832,
   "last_full_scan_at": "2026-12-10T00:50:21.544219+00:00",
   "games": [
@@ -95,7 +95,60 @@
         "3D",
         "Fantasy"
       ],
-      "repack_size": "6 GB"
+      "repack_size": "6 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/a5/89/a589b26d-cbc6-4b48-a925-92534108ce58.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a5/89/a589b26d-cbc6-4b48-a925-92534108ce58.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/91/95/9195ee4c-58b8-4e2b-9404-06f6b322447f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/91/95/9195ee4c-58b8-4e2b-9404-06f6b322447f.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a8/54/a854ffb8-15ab-4aca-9086-bb80adb9178b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a8/54/a854ffb8-15ab-4aca-9086-bb80adb9178b.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/38/5c/385cb3ff-3a9c-45be-9313-f53468ed03f2.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/38/5c/385cb3ff-3a9c-45be-9313-f53468ed03f2.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/42/49/4249bd9b-6f7b-4563-b277-3f0b0387968f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/42/49/4249bd9b-6f7b-4563-b277-3f0b0387968f.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/82/39/823965ec-45e4-445b-a99e-d3e9211e5d29.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/82/39/823965ec-45e4-445b-a99e-d3e9211e5d29.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-13T10:16:55.892189+00:00",
+      "details": {
+        "description": "Varthos\ncalls you to his side. Fight hordes of monsters and undead creatures in this captivating action RPG, all of whom have only one goal: to kill you. Enter battle in the bodies of fallen heroes—if you fail with one, Varthos will awaken the next warrior for you. Death is only the beginning: die, be reborn, and benefit from the experiences and achievements of your predecessors.\nFight, die, repeat — the battle for the throne of the world has begun.\nFeatures:\nGripping action RPG with hack’n’slash and rogue-lite elements\nSingle and multiplayer modes for up to 3 players\nDirectly controlled heroes that can be leveled up without fixed classes\nRandomly generated dungeons\nRoguelite Single- & Multiplayer\nAlone or together with friends: Fight against evil and use your skills tactically in team battles. Trade items found in multiplayer with your teammates to strengthen the group’s combat power.\nUnique Character Development\n“You are what you wear” — no predefined hero classes, you have complete freedom in how you equip and play your character.\nVaried game world\nExplore different areas with open landscapes and dungeons. These are randomly generated every time you start a new game.\nDirect Controls\nControl your hero directly: Instead of using point-and-click to move your character, we rely on WASD for movement as well as precise aiming with the mouse.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Varthos.Heir.to.the.Throne-RUNE ISO release: rune-varthos.heir.to.the.throne.iso (9,482,174,464 bytes)",
+          "Game version: v1.0.3; The last Oath (Story Book) Bonus DLC is included by default",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 8.8 to 6 GB)",
+          "Installation takes 2-6 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 16 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-13T10:16:55.892189+00:00"
     },
     {
       "id": "bioshock-remastered",

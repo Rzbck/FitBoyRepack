@@ -294,6 +294,16 @@
       "action": "excluded-new"
     },
     {
+      "id": "bioshock-2-repack-updated",
+      "title": "BioShock 2 Repack Updated",
+      "source_url": "https://fitgirl-repacks.site/bioshock-2-repack-updated/",
+      "classification": "non_game",
+      "reason": "repack-update-post",
+      "score": 0,
+      "signals": [],
+      "action": "excluded-new"
+    },
+    {
       "id": "bioshock-repack-updated",
       "title": "BioShock Repack Updated",
       "source_url": "https://fitgirl-repacks.site/bioshock-repack-updated/",
@@ -4530,8 +4540,10 @@
       "source_url": "https://fitgirl-repacks.site/updates-digest-for-december-11-2026/",
       "classification": "non_game",
       "reason": "updates-digest",
-      "score": 1,
+      "score": 7,
       "signals": [
+        "genres",
+        "repack-size",
         "image"
       ],
       "action": "excluded-new"
@@ -4540,6 +4552,20 @@
       "id": "updates-digest-for-december-12-2025",
       "title": "Updates Digest for December 12, 2025",
       "source_url": "https://fitgirl-repacks.site/updates-digest-for-december-12-2025/",
+      "classification": "non_game",
+      "reason": "updates-digest",
+      "score": 7,
+      "signals": [
+        "genres",
+        "repack-size",
+        "image"
+      ],
+      "action": "excluded-new"
+    },
+    {
+      "id": "updates-digest-for-december-12-2026",
+      "title": "Updates Digest for December 12, 2026",
+      "source_url": "https://fitgirl-repacks.site/updates-digest-for-december-12-2026/",
       "classification": "non_game",
       "reason": "updates-digest",
       "score": 7,

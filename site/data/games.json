@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-14T01:57:37.861080+00:00",
+  "generated_at": "2026-12-14T01:58:30.222126+00:00",
   "source_pages": 832,
   "last_full_scan_at": "2026-12-10T00:50:21.544219+00:00",
   "games": [
@@ -92,7 +92,59 @@
         "Third-person",
         "3D"
       ],
-      "repack_size": "720 MB"
+      "repack_size": "720 MB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/10/20/1020aa7f-2085-4051-bccc-160f4dd359f5.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/10/20/1020aa7f-2085-4051-bccc-160f4dd359f5.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/db/e2/dbe2e3c4-df32-4caa-9849-b75ffd16810a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/db/e2/dbe2e3c4-df32-4caa-9849-b75ffd16810a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/4d/86/4d86fd46-591f-4a4a-a072-a4f128f778b5.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/4d/86/4d86fd46-591f-4a4a-a072-a4f128f778b5.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/df/7e/df7e6b36-b9dd-4153-b10f-0aea8f37d998.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/df/7e/df7e6b36-b9dd-4153-b10f-0aea8f37d998.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/72/a1/72a1033d-21e9-4f1c-8a18-aa145e9b6db5.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/72/a1/72a1033d-21e9-4f1c-8a18-aa145e9b6db5.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/49/9c/499ce066-39d2-492c-841a-ebcfcb18b257.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/49/9c/499ce066-39d2-492c-841a-ebcfcb18b257.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-14T01:58:30.219514+00:00",
+      "details": {
+        "description": "“Pubes” is a 3D action game where you control body hair and aim for the goal located somewhere in a room!\nJump and stick to clothes and fabrics to navigate to your destination in the room!\nIf you get sucked up by a vacuum cleaner or blown away by the wind, it’s game over.\nYou’ll have to restart from the checkpoint…\nUse various gimmicks in the room to reach your destination!\nYou can choose and switch between 3 characters with different specs at any time. Pick your favorite body hair and conquer the game!\nStory\nOne day, one month into the relationship First date at home.\nThe man tries to clean his room before his girlfriend arrives.\nHowever…\nThe body hairs cannot just sit back and watch Because…\nHis girlfriend loves hair removal!!!\nIf this relationship continues, she’ll surely recommend full body hair removal eventually.\nIf that happens, all the body hairs will be wiped out!\nHair 1: “We absolutely won’t let her do hair removal!!!”\nHair 2: “Body hair, no, there’s no such thing as useless hair! Hair exists because it’s necessary!”\nHair 3: “Our battle has only just begun!”\nWill they be able to make the couple break up!?\nCharacter Introduction\nThe man, the body hairs’ host\nThe man’s girlfriend, loves hair removal, always tells him to get hair removal\nThe body hairs",
+        "game_features": [],
+        "repack_features": [
+          "Based on Pubes-TENOKE ISO release: tenoke-pubes.iso (2,549,372,928 bytes)",
+          "Game version: v1.0.8",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 2.4 GB to 720 MB)",
+          "Installation takes less than a minute",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 2.4 GB",
+          "Language can be changed in game settings",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-14T01:58:30.219514+00:00"
     },
     {
       "id": "warhammer-40000-rogue-trader",
@@ -175,7 +227,59 @@
         "First-person",
         "3D"
       ],
-      "repack_size": "N/A"
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/81/1e/811e197e-3320-4339-b74e-e458b0813751.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/81/1e/811e197e-3320-4339-b74e-e458b0813751.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/c2/0d/c20dbd44-658c-4e90-bd1e-67b80dbd4947.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c2/0d/c20dbd44-658c-4e90-bd1e-67b80dbd4947.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/88/6e/886e2ff6-a26c-49d6-83fa-7cfb2e94036d.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/88/6e/886e2ff6-a26c-49d6-83fa-7cfb2e94036d.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/c5/de/c5de8522-f7cf-4689-a5fa-ebf28ab22550.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c5/de/c5de8522-f7cf-4689-a5fa-ebf28ab22550.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/d6/9c/d69c9434-ff45-48e1-9ebd-d8234841f4ec.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d6/9c/d69c9434-ff45-48e1-9ebd-d8234841f4ec.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/31/12/3112a38b-273b-4b80-b95d-195d330ae4bf.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/31/12/3112a38b-273b-4b80-b95d-195d330ae4bf.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-14T01:58:30.219514+00:00",
+      "details": {
+        "description": "Cozy Game Restoration\nis about the quiet satisfaction of restoring something that matters. You’ll unwrap carefully sealed packages to discover old, battered video game cartridges. They’ll be covered in stickers, markers, dust, and all the accumulation of time. Each one is different, flawed in its own way, and waiting to be brought back to life.\nRESTORE FORGOTTEN RETRO GAMES\nEvery cartridge is procedurally dirtied. Some have clean labels but cracked shells. Others are scuffed, drawn on, or covered in adhesive residue. Grime is layered. Dust, ink, discoloration, stickers, and scratches each require a different tool to remove. Surfaces stretch, smear, and lift as you work. It’s slow, tactile, and satisfying.\nLOOT BOXES BUT IN A GOOD WAY\nGame cartridges will arrive inside mystery parcels sealed with tape. You’ll peel them open by hand, lifting the flaps, and wrestling with sticky tape to see what’s inside. Each game has randomized conditions and visuals, with 108 distinct titles inspired by classics from the 1980s to early 2000s.\nSome are common finds, but others can be much rarer. You’ll encounter regional variants of carts, sticker artwork, and even shells made of gold (or better). Every game you restore will bring you closer to completing your collection, and there’s always a chance something unexpected will show up.\nCOMPLETE YOUR COLLECTION\nAs you restore games, you’ll complete collection-based quests. This might be simple stuff like “collect three puzzle games”, or “two rare platformers”, but you’ll also see more unique things which work with the game’s in-game calendar like “Have 4 sci-fi games on your game shelf on November 7”.\nEach finished quest will reward you with a gift. Inside will be a decoration or cosmetic for your collection room that you can use to make it a little more personal.\nBUILT FOR THE FEELING\nThere’s no timer and no fail state in this game, but that doesn’t mean it’s a shallow experience. There’s a deep set of interwoven systems which keeps gameplay varied and interesting, all whilst respecting the quiet chill vibes of a cleaning game.\nIf you’ve ever carefully peeled a sticker, dug through 2nd hand store games for a rare gem, or reminisced about your old collection, this is for you.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Cozy.Game.Restoration-TENOKE ISO release: tenoke-cozy.game.restoration.iso (6,778,587,136 bytes)",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of bonus OST",
+          "Significantly smaller archive size (compressed from 6.3 GB to 1.2/1.3 GB)",
+          "Installation takes one minute",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 6.3 GB",
+          "Language can be changed in game settings",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-14T01:58:30.219514+00:00"
     },
     {
       "id": "wartales",
@@ -262,7 +366,60 @@
         "First-person",
         "3D"
       ],
-      "repack_size": "N/A"
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/f0/0a/f00a9fdf-bd6d-4f92-bef1-6188ecbd9d79.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/f0/0a/f00a9fdf-bd6d-4f92-bef1-6188ecbd9d79.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/d4/1c/d41c32d2-0586-444c-8723-c682061a015a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d4/1c/d41c32d2-0586-444c-8723-c682061a015a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/0d/d0/0dd0dd4b-2b2b-4be9-94ae-05aad29e1c38.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/0d/d0/0dd0dd4b-2b2b-4be9-94ae-05aad29e1c38.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/0b/2e/0b2e334a-477d-4184-bafa-65b4d8ba3bbe.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/0b/2e/0b2e334a-477d-4184-bafa-65b4d8ba3bbe.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/bb/e6/bbe6423f-7255-477c-b726-b597fabb955c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/bb/e6/bbe6423f-7255-477c-b726-b597fabb955c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/45/70/4570d0b4-bb7a-4d3e-959f-996ff2988c46.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/45/70/4570d0b4-bb7a-4d3e-959f-996ff2988c46.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-14T01:58:30.219514+00:00",
+      "details": {
+        "description": "Build tactile, satisfying miniature diorama scenes piece by piece in Book Nook. Complete beautiful book nooks as you place furniture, decorations, and tiny details. Relax and enjoy the peaceful reward of every detail falling into place, as you slowly unfold memories with each diorama you build.\nZen Puzzles\nTake things slow and enjoy the process. There’s no timers, no pressure. Just the quiet pleasure of figuring out where each piece belongs and that gentle “click” when everything fits. Enjoy the satisfying snapping of beautifully hand drawn pieces in a comforting sensory experience. See it reveal itself over time like a jigsaw as you carefully select what goes where.\nDiorama Assembly\nWatch your miniature nook come together step by step. Position each element carefully, from larger furniture to delicate decorations, and see the scene gradually take shape in a soothing, hands-on way. All the satisfaction of a real craft kit, with none of the clutter.\nFinishing Touches\nAdd personality with books, plants, ornaments, and small details. Arrange the final elements to complete each cozy corner and give every nook its own appeal. Add miniature details that add massive charm.\nLearn what it means to build a life together, in this short, restful, cozy experience.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Book.Nook-TENOKE ISO release: tenoke-book.nook.iso (3,029,465,088 bytes)",
+          "Game version: v011226",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of bonus artbook",
+          "Significantly smaller archive size (compressed from 2.8 GB to 449/947 MB)",
+          "Installation takes within a minute",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 2.8 GB",
+          "Language can be changed in game settings",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-14T01:58:30.219514+00:00"
     },
     {
       "id": "persona-4-golden-new",

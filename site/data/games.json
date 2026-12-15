@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-15T13:03:55.267703+00:00",
+  "generated_at": "2026-12-15T13:04:47.848700+00:00",
   "source_pages": 832,
   "last_full_scan_at": "2026-12-10T00:50:21.544219+00:00",
   "games": [
@@ -16,7 +16,59 @@
         "Side",
         "3D"
       ],
-      "repack_size": "5.4 GB"
+      "repack_size": "5.4 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/14/d4/14d4ddaf-d8d3-4952-af03-05c9a8e9fba9.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/14/d4/14d4ddaf-d8d3-4952-af03-05c9a8e9fba9.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/4e/2d/4e2d493b-cfbf-47e2-85dd-1158f0b4f385.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/4e/2d/4e2d493b-cfbf-47e2-85dd-1158f0b4f385.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/64/38/643845cc-ad2c-4a60-8386-9f424be8260e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/64/38/643845cc-ad2c-4a60-8386-9f424be8260e.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/c8/b9/c8b9865c-b9e8-45c2-9e8a-807bce6607c6.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c8/b9/c8b9865c-b9e8-45c2-9e8a-807bce6607c6.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/cb/59/cb5921f8-adcc-47ba-ab63-36497188084e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/cb/59/cb5921f8-adcc-47ba-ab63-36497188084e.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b4/ca/b4ca34a3-135d-48da-a73f-0eba9ec17a8d.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b4/ca/b4ca34a3-135d-48da-a73f-0eba9ec17a8d.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-15T13:04:47.846056+00:00",
+      "details": {
+        "description": "As the clock strikes\n4:AM\n, Aila wakes in a city that no longer follows rules. A near future dystopia lies in ruins, consumed by a substance known as the Yellow.\nThe streets are broken but the towers still watch. Machines patrol the ruins and searchlights cut across places where people used to live. Your survival depends of staying out of sight.\n4:AM\nis a cinematic side-scrolling stealth adventure built around player driven problem solving. You will sneak through broken environments, evade continuous dangers, and survive moments where hesitation means death. Instead of following fixed solutions, you copy objects directly from the world around you and repurpose them to create your own way forward.\nFurniture, debris, light sources, and functional tools can be duplicated and used. Elements such as\nelectricity, water, and fire\nexist naturally in the environment and react based on materials and context.\nThere is no single correct solution.\nTHE WORLD IS IN PIECES. USE IT.\nWith N.O.D.E., you can duplicate objects from your surroundings and reuse them creatively. Every object can become cover, a distraction, or an escape depending on where and how you place it.\nSOLVE PROBLEMS YOUR WAY\nEach challenge supports multiple approaches like stealth, misdirection, or risky improvisation. Survival doesn’t care how you solve it. Whatever works, works. There’s always more than one way through.\nTHREAT OR TOOL\nObjects react differently depending on how they’re used. The same element can protect you, expose you, or turn the environment against you.\nRUN OR HIDE, YOU DECIDE\nEnemies react to sound, movement, and disruption. Staying hidden is ideal but sometimes running is the only option.\nWOULD YOU RISK IT?\nEvents unfold around you. Intervening is optional and sometimes dangerous. Your actions affect who survives and how the story concludes.",
+        "game_features": [],
+        "repack_features": [
+          "Based on 4AM-RUNE ISO release: rune-4am.iso (8,535,408,640 bytes)",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Smaller archive size (compressed from 7.9 to 5.4 GB)",
+          "Installation takes 3-11 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 8.1 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-15T13:04:47.846056+00:00"
     },
     {
       "id": "castlevania-belmonts-curse",
@@ -99,7 +151,61 @@
         "2D",
         "Japanese"
       ],
-      "repack_size": "N/A"
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/fb/52/fb5276a7-288a-4fc5-af84-4ff23a18521a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/fb/52/fb5276a7-288a-4fc5-af84-4ff23a18521a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/14/9e/149e7a42-6392-4308-86d0-2d60a520aa78.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/14/9e/149e7a42-6392-4308-86d0-2d60a520aa78.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/24/cc/24cceb8a-49da-4893-91e7-e9a551219c51.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/24/cc/24cceb8a-49da-4893-91e7-e9a551219c51.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/18/d8/18d8a3b1-a99d-405d-9627-8ef3ec8fdb13.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/18/d8/18d8a3b1-a99d-405d-9627-8ef3ec8fdb13.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/17/8d/178df494-21a6-4cb4-b27d-48cfab0fd0e6.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/17/8d/178df494-21a6-4cb4-b27d-48cfab0fd0e6.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/34/77/34771920-e569-4195-9c8a-f8f093e9510b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/34/77/34771920-e569-4195-9c8a-f8f093e9510b.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-15T13:04:47.846056+00:00",
+      "details": {
+        "description": "“You are all sinners.”\nThis is Wonderland, a prison for the souls of the dead.\nA girl bereft of her memories is granted the name “Alice” by her guide, the White Rabbit.\nShe is led to the site of a tea party.\nThere, Alice learns of a rule:\nIn this game, only those who can defeat the Queen are granted freedom.\nAnd so, Alice joins forces with a mysterious girl called Mary and resolves to participate in the game to return to her world.\nWhenever she comes into contact with the sins of her companions, she is able to see the painful pasts they experienced.\n…Why did the Queen create this world?\nAnd what awaits the victor? Salvation… or retribution?\n“I’ll make these sins mean something.”\nA world after death where one must face their destiny while burdened by sin, full of interesting characters.\nEnjoy a fully voiced story in which you learn more about each girl, their regrets and penance.\nPlot and Story Supervision by Naoki Hisaya. Music by Sakuzyo. Character design by YOGISYA.\nAlice (Voiced by Sayaka Senbongi)\n“Wishes? I don’t even remember anything about myself.”\nMary (Voiced by Hitomi Sekine)\n“I hope I can return home someday…”\nCheshire (Voiced by Yukina Shuto)\n“I hope I get to see my friend again.”\nMad (Voiced by Nao Ojika)\n“Living is painful, isn’t it? Death is salvation.”\nMarch (Voiced by Yurina Amami)\n“I just want to keep having tea parties…”\nWhite Rabbit (Voiced by Yu Sasahara)\n“Please, by all means, kill her… Kill the Queen of Hearts!”\nRoguelike Action\nSo begins a journey across the Queen’s domain—Wonderland—avoiding opponents and battling to the death with her royal army.\nWonder Dimension\nThe moment an enemy is slain, an indigo “Wonder Dimension” will spread across the field.\nAs the dimension expands, your abilities will grow stronger and the action will speed up.\nYour acquired skills determine how quickly the dimension expands and the way in which your abilities are enhanced, changing the way you approach battles.\nPoker System\nCollect 5 skill cards to form poker-style hands.\nStronger combinations result in stronger effects, changing the course of the battle with different attacks and tactics.\nWhat cards do you hold onto? What hands will you aim for? Your choices will determine victory or defeat.\nMode Select\nSwitch the camera between a close-up side-view or a wide overhead-view, and toggle the information UI on and off.\nWhether you prioritize immersion in the world or want to check your game data, you can pick whichever best suits your playstyle.\nRepentance System\nConfess the sins you have shouldered in your death battles and transform them into power.\nAlice will take on the sins of the wayward souls she defeats along the way.\nThe tears of penitence will become power-up items for you to use.\nPowering Up\nUse the materials you obtain through repentance to make your weapons and accessories more powerful.\nEven if you are thrown back in time and lose your cards, you can keep some progress through this.\nNext time, aim to go deeper; go farther.\nTea Parties\nEnjoy conversations with compatriots over some tea.\nThe girls may touch on various things such as their pasts and may even divulge surprising details about slain foes.\nFinally\nAdd CRYMELIGHT to your wishlist and look forward to the release date!\nPlease…give meaning to their sins.\nIncluded DLCs:\n“Garden of Witches” Collab DLC\n“Magical Princess” Collab DLC\n6-Item DLC Set",
+        "game_features": [],
+        "repack_features": [
+          "Based on CRYMELIGHT-RUNE ISO release: rune-crymelight.iso (5,199,659,008 bytes)",
+          "3 DLCs are included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of videos in Oriental languages",
+          "Significantly smaller archive size (compressed from 4.8 to 2.4/3.3 GB)",
+          "Installation takes 1-3 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 6.4 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-15T13:04:47.846056+00:00"
     },
     {
       "id": "bioshock-2-remastered-minervas-den",

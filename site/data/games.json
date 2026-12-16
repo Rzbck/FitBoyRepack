@@ -1,9 +1,190 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-16T17:30:14.129993+00:00",
+  "generated_at": "2026-12-16T23:30:27.414031+00:00",
   "source_pages": 833,
   "last_full_scan_at": "2026-12-10T00:50:21.544219+00:00",
   "games": [
+    {
+      "id": "rayman-origins-enhanced-edition",
+      "title": "Rayman Origins: Enhanced Edition",
+      "source_url": "https://fitgirl-repacks.site/rayman-origins-enhanced-edition/",
+      "image_url": "https://i4.imageban.ru/out/2026/12/17/c6377b62365db9b26bea659e9c1f675b.jpg",
+      "post_date": "2026-12-17T01:50:32+03:00",
+      "genres": [
+        "Arcade",
+        "Jump and run",
+        "Side"
+      ],
+      "repack_size": "3.5 GB"
+    },
+    {
+      "id": "bioshock-infinite",
+      "title": "BioShock Infinite: Legacy Edition, v1.0.29795 + Bonus Wallpapers",
+      "source_url": "https://fitgirl-repacks.site/bioshock-infinite/",
+      "image_url": "https://i7.imageban.ru/out/2026/12/16/0492c87c942f01ad2ba64960a8dbdea2.jpg",
+      "post_date": "2026-12-17T00:30:15+03:00",
+      "genres": [
+        "Action (Shooter)",
+        "First-person",
+        "3D"
+      ],
+      "repack_size": "11.6 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/bf/a9/bfa911ef-d897-4fe1-b654-9987aec76a87.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/bf/a9/bfa911ef-d897-4fe1-b654-9987aec76a87.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/44/bc/44bc39dd-282c-48dd-afdb-f8d40fbe6304.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/44/bc/44bc39dd-282c-48dd-afdb-f8d40fbe6304.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/67/84/67845c1a-f84d-48c2-ac24-8916afee787a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/67/84/67845c1a-f84d-48c2-ac24-8916afee787a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/c3/fe/c3fe71c6-caa0-4e87-8227-ed9f7a0e9562.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c3/fe/c3fe71c6-caa0-4e87-8227-ed9f7a0e9562.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/69/eb/69eb82bc-d507-4bfe-af9c-d667dcb59778.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/69/eb/69eb82bc-d507-4bfe-af9c-d667dcb59778.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/d6/6d/d66dc1ee-0793-49fa-8148-ca4df16e835b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d6/6d/d66dc1ee-0793-49fa-8148-ca4df16e835b.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T12:01:59.609207+00:00",
+      "details": {
+        "description": "BioShock Infinite: The Complete Edition includes the following:\nBioShock Infinite (main game)\nClash in the Clouds (DLC)\nBurial at Sea – Episode One (DLC)\nBurial at Sea – Episode Two (DLC)\nComstock’s China Broom Shotgun (DLC)\nComstock’s Bird’s Eye Sniper Rifle (DLC)\nIndustrial Revolution Rewards Pack (DLC)\nUpgrade Pack (DLC)\nEarly Bird Special Pack (DLC)\nIndebted to the wrong people, with his life on the line, veteran of the U.S. Cavalry and now hired gun, Booker DeWitt has only one opportunity to wipe his slate clean. He must rescue Elizabeth, a mysterious girl imprisoned since childhood and locked up in the flying city of Columbia. Forced to trust one another, Booker and Elizabeth form a powerful bond during their daring escape. Together, they learn to harness an expanding arsenal of weapons and abilities, as they fight on zeppelins in the clouds, along high-speed Sky-Lines, and down in the streets of Columbia, all while surviving the threats of the air-city and uncovering its dark secret.",
+        "game_features": [],
+        "repack_features": [
+          "Based on BioShock.Infinite.Complete.Edition-PROPHET ISO release: 37.2 GB",
+          "Optional full CGinfo.TV Russian localization added (4.1 GB)",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing language packs you don’t need, credits/attract videos and desktop wallpapers",
+          "Significantly smaller archive size (compressed from cumulative 41.3 to 11.6~13.6 GB for any single language)",
+          "Installation takes 15~50 minutes (depending on your system and selected language)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 38-40 GB (depending on selected components)",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T12:01:59.609207+00:00"
+    },
+    {
+      "id": "silent-still-3",
+      "title": "Silent Still 3",
+      "source_url": "https://fitgirl-repacks.site/silent-still-3/",
+      "image_url": "https://i2.imageban.ru/out/2026/12/16/b705a34425dfcc65bbe4d2a207da54f2.jpg",
+      "post_date": "2026-12-16T23:03:55+03:00",
+      "genres": [
+        "Exploration",
+        "First-person",
+        "3D",
+        "Horror"
+      ],
+      "repack_size": "4 GB"
+    },
+    {
+      "id": "escape-simulator",
+      "title": "Escape Simulator: Collector’s Edition, v42425r + 12 DLCs/Bonuses",
+      "source_url": "https://fitgirl-repacks.site/escape-simulator/",
+      "image_url": "https://i7.imageban.ru/out/2021/10/20/43348af728f71fbf5f6c310a170f2040.jpg",
+      "post_date": "2026-12-16T21:00:32+03:00",
+      "genres": [
+        "Logic",
+        "Puzzle",
+        "First-person",
+        "3D"
+      ],
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/6c/f7/6cf73ef8-3ab4-4abd-b692-496f2637d964.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/6c/f7/6cf73ef8-3ab4-4abd-b692-496f2637d964.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ed/6d/ed6d3077-2929-4d6c-99f7-a2fd7a74665a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ed/6d/ed6d3077-2929-4d6c-99f7-a2fd7a74665a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/82/cc/82ccbbf4-2274-4209-b442-db0ff85bf45a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/82/cc/82ccbbf4-2274-4209-b442-db0ff85bf45a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/52/25/5225c0f3-9099-4bf5-8deb-55ef2da128de.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/52/25/5225c0f3-9099-4bf5-8deb-55ef2da128de.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/57/ba/57ba9aa9-55fd-4d3a-8c89-49a6474f592f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/57/ba/57ba9aa9-55fd-4d3a-8c89-49a6474f592f.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/cc/1c/cc1cda8a-262a-48ac-aefe-fa8fede33a19.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/cc/1c/cc1cda8a-262a-48ac-aefe-fa8fede33a19.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:18:05.045422+00:00",
+      "details": {
+        "description": "Escape Simulator is a first-person puzzler you can play solo or in an online co-op. Explore a growing set of highly interactive escape rooms. Move furniture, pick up and examine everything, smash pots and break locks! Supports community-made rooms through the level editor.\nFifteen rooms are arranged into packs:\nLabyrinth of Egypt\n“You and your mentor discovered the ancient Labyrinth of Egypt. By accident, he activated a trap, and you got separated, with no way out in sight.”\nAdrift in Space\n“An explosion wakes you up. Your spaceship has been hit by debris, and you’re heading straight into the sun.”\nEdgewood Mansion\n“You were invited to attend a special dinner at Dr. Edgewood’s mansion. Instead of eating food, you’ll be solving a victorian mystery.”",
+        "game_features": [
+          "Interactive Puzzles:",
+          "Rummage through 15 rooms filled with puzzles designed by real-life escape room operators. If something is not nailed to the wall, you can pick it up.",
+          "Online Co-Op:",
+          "All the rooms are playable in an online co-op. Customize your character and join with friends to work-out puzzles together. More heads are better than one!",
+          "Examine Everything:",
+          "Read through books, examine ancient artifacts and find clues to riddles. Need to cross-reference a clue? No, problem – just pin it to the screen.",
+          "Community-Made Rooms:",
+          "The game includes a room editor with which you can design your own escape rooms and puzzles. Through workshop integration, you get to play awesome things the community has created.",
+          "Included DLCs/Bonuses:",
+          "Steampunk DLC",
+          "Portal Escape Chamber",
+          "Wild West DLC",
+          "Magic DLC",
+          "Among Us DLC",
+          "Mayan DLC",
+          "Supporter Pack DLC",
+          "PowerWash DLC",
+          "The Talos Principle DLC",
+          "Spy DLC",
+          "Soundtrack"
+        ],
+        "repack_features": [
+          "Based on Escape.Simulator.Spy-RUNE ISO release: rune-escape.simulator.spy.iso (21,139,619,840 bytes)",
+          "Game version: v36237r; 11 DLCs/Bonuses are included",
+          "If the game crashes for you with “Protection Error”, open “Escape Simulator_Data\\Plugins\\x86_64\\steam_emu.ini” and add “SelfProtect=0” parameter after the “[Settings]” line",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "Bonus OST in WAV format ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of bonus content (OST in MP3 format, Wallpapers, ArtBook)",
+          "Significantly smaller archive size (compressed from 19.7 GB to 10.4/10.9 GB)",
+          "Installation takes 5-15 minutes (depending on your system and selected components)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 39.8 GB",
+          "Language can be changed in game settings",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:18:05.045422+00:00"
+    },
     {
       "id": "sombras-negative-frames",
       "title": "SOMBRAS: negative frames – v1.0.0.6",
@@ -136426,95 +136607,6 @@
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
           "At least 3 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:18:05.045422+00:00"
-    },
-    {
-      "id": "escape-simulator",
-      "title": "Escape Simulator: Collector’s Edition, v36237r + 11 DLCs/Bonuses",
-      "source_url": "https://fitgirl-repacks.site/escape-simulator/",
-      "image_url": "https://i7.imageban.ru/out/2021/10/20/43348af728f71fbf5f6c310a170f2040.jpg",
-      "post_date": "2025-09-24T21:00:32+03:00",
-      "genres": [
-        "Logic",
-        "Puzzle",
-        "First-person",
-        "3D"
-      ],
-      "repack_size": "N/A",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/6c/f7/6cf73ef8-3ab4-4abd-b692-496f2637d964.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/6c/f7/6cf73ef8-3ab4-4abd-b692-496f2637d964.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/ed/6d/ed6d3077-2929-4d6c-99f7-a2fd7a74665a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/ed/6d/ed6d3077-2929-4d6c-99f7-a2fd7a74665a.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/82/cc/82ccbbf4-2274-4209-b442-db0ff85bf45a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/82/cc/82ccbbf4-2274-4209-b442-db0ff85bf45a.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/52/25/5225c0f3-9099-4bf5-8deb-55ef2da128de.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/52/25/5225c0f3-9099-4bf5-8deb-55ef2da128de.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/57/ba/57ba9aa9-55fd-4d3a-8c89-49a6474f592f.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/57/ba/57ba9aa9-55fd-4d3a-8c89-49a6474f592f.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/cc/1c/cc1cda8a-262a-48ac-aefe-fa8fede33a19.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/cc/1c/cc1cda8a-262a-48ac-aefe-fa8fede33a19.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:18:05.045422+00:00",
-      "details": {
-        "description": "Escape Simulator is a first-person puzzler you can play solo or in an online co-op. Explore a growing set of highly interactive escape rooms. Move furniture, pick up and examine everything, smash pots and break locks! Supports community-made rooms through the level editor.\nFifteen rooms are arranged into packs:\nLabyrinth of Egypt\n“You and your mentor discovered the ancient Labyrinth of Egypt. By accident, he activated a trap, and you got separated, with no way out in sight.”\nAdrift in Space\n“An explosion wakes you up. Your spaceship has been hit by debris, and you’re heading straight into the sun.”\nEdgewood Mansion\n“You were invited to attend a special dinner at Dr. Edgewood’s mansion. Instead of eating food, you’ll be solving a victorian mystery.”",
-        "game_features": [
-          "Interactive Puzzles:",
-          "Rummage through 15 rooms filled with puzzles designed by real-life escape room operators. If something is not nailed to the wall, you can pick it up.",
-          "Online Co-Op:",
-          "All the rooms are playable in an online co-op. Customize your character and join with friends to work-out puzzles together. More heads are better than one!",
-          "Examine Everything:",
-          "Read through books, examine ancient artifacts and find clues to riddles. Need to cross-reference a clue? No, problem – just pin it to the screen.",
-          "Community-Made Rooms:",
-          "The game includes a room editor with which you can design your own escape rooms and puzzles. Through workshop integration, you get to play awesome things the community has created.",
-          "Included DLCs/Bonuses:",
-          "Steampunk DLC",
-          "Portal Escape Chamber",
-          "Wild West DLC",
-          "Magic DLC",
-          "Among Us DLC",
-          "Mayan DLC",
-          "Supporter Pack DLC",
-          "PowerWash DLC",
-          "The Talos Principle DLC",
-          "Spy DLC",
-          "Soundtrack"
-        ],
-        "repack_features": [
-          "Based on Escape.Simulator.Spy-RUNE ISO release: rune-escape.simulator.spy.iso (21,139,619,840 bytes)",
-          "Game version: v36237r; 11 DLCs/Bonuses are included",
-          "If the game crashes for you with “Protection Error”, open “Escape Simulator_Data\\Plugins\\x86_64\\steam_emu.ini” and add “SelfProtect=0” parameter after the “[Settings]” line",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "Bonus OST in WAV format ripped, NOTHING re-encoded",
-          "Selective Download feature: you may skip downloading and installing of bonus content (OST in MP3 format, Wallpapers, ArtBook)",
-          "Significantly smaller archive size (compressed from 19.7 GB to 10.4/10.9 GB)",
-          "Installation takes 5-15 minutes (depending on your system and selected components)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: up to 39.8 GB",
-          "Language can be changed in game settings",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },
       "details_version": 1,
@@ -486313,71 +486405,6 @@
           "Use “Language Selector.exe” in “XCom2-WarOfTheChosenBinariesWin64” folder to select the game language",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack",
           "Repack uses tools by Razor12911"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T12:01:59.609207+00:00"
-    },
-    {
-      "id": "bioshock-infinite",
-      "title": "BioShock Infinite: The Complete Edition",
-      "source_url": "https://fitgirl-repacks.site/bioshock-infinite/",
-      "image_url": "https://i63.fastpic.ru/big/2015/0117/83/ca4c26ff024bfcf782afbc3f80da1183.jpg",
-      "post_date": "2019-01-14T19:30:15+03:00",
-      "genres": [
-        "Action (Shooter)",
-        "First-person",
-        "3D"
-      ],
-      "repack_size": "11.6 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/bf/a9/bfa911ef-d897-4fe1-b654-9987aec76a87.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/bf/a9/bfa911ef-d897-4fe1-b654-9987aec76a87.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/44/bc/44bc39dd-282c-48dd-afdb-f8d40fbe6304.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/44/bc/44bc39dd-282c-48dd-afdb-f8d40fbe6304.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/67/84/67845c1a-f84d-48c2-ac24-8916afee787a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/67/84/67845c1a-f84d-48c2-ac24-8916afee787a.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/c3/fe/c3fe71c6-caa0-4e87-8227-ed9f7a0e9562.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/c3/fe/c3fe71c6-caa0-4e87-8227-ed9f7a0e9562.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/69/eb/69eb82bc-d507-4bfe-af9c-d667dcb59778.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/69/eb/69eb82bc-d507-4bfe-af9c-d667dcb59778.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/d6/6d/d66dc1ee-0793-49fa-8148-ca4df16e835b.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/d6/6d/d66dc1ee-0793-49fa-8148-ca4df16e835b.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T12:01:59.609207+00:00",
-      "details": {
-        "description": "BioShock Infinite: The Complete Edition includes the following:\nBioShock Infinite (main game)\nClash in the Clouds (DLC)\nBurial at Sea – Episode One (DLC)\nBurial at Sea – Episode Two (DLC)\nComstock’s China Broom Shotgun (DLC)\nComstock’s Bird’s Eye Sniper Rifle (DLC)\nIndustrial Revolution Rewards Pack (DLC)\nUpgrade Pack (DLC)\nEarly Bird Special Pack (DLC)\nIndebted to the wrong people, with his life on the line, veteran of the U.S. Cavalry and now hired gun, Booker DeWitt has only one opportunity to wipe his slate clean. He must rescue Elizabeth, a mysterious girl imprisoned since childhood and locked up in the flying city of Columbia. Forced to trust one another, Booker and Elizabeth form a powerful bond during their daring escape. Together, they learn to harness an expanding arsenal of weapons and abilities, as they fight on zeppelins in the clouds, along high-speed Sky-Lines, and down in the streets of Columbia, all while surviving the threats of the air-city and uncovering its dark secret.",
-        "game_features": [],
-        "repack_features": [
-          "Based on BioShock.Infinite.Complete.Edition-PROPHET ISO release: 37.2 GB",
-          "Optional full CGinfo.TV Russian localization added (4.1 GB)",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Selective Download feature: you may skip downloading and installing language packs you don’t need, credits/attract videos and desktop wallpapers",
-          "Significantly smaller archive size (compressed from cumulative 41.3 to 11.6~13.6 GB for any single language)",
-          "Installation takes 15~50 minutes (depending on your system and selected language)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 38-40 GB (depending on selected components)",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },
       "details_version": 1,

@@ -1,9 +1,181 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-15T13:04:47.848700+00:00",
+  "generated_at": "2026-12-16T06:29:06.911727+00:00",
   "source_pages": 832,
   "last_full_scan_at": "2026-12-10T00:50:21.544219+00:00",
   "games": [
+    {
+      "id": "battlefield-v",
+      "title": "Battlefield V – v6624722 (Denuvoless)",
+      "source_url": "https://fitgirl-repacks.site/battlefield-v/",
+      "image_url": "https://i8.imageban.ru/out/2026/12/16/20e5c206c91511691d11ab66661adcaa.jpg",
+      "post_date": "2026-12-16T03:00:00+03:00",
+      "genres": [
+        "Action",
+        "Shooter",
+        "First-person",
+        "3D"
+      ],
+      "repack_size": "55.3 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/53/93/53938937-c33b-4b5b-912a-253956b93d02.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/53/93/53938937-c33b-4b5b-912a-253956b93d02.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/22/da/22dae405-0c0b-4c80-9044-e7c1b0e5149a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/22/da/22dae405-0c0b-4c80-9044-e7c1b0e5149a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/24/02/24026c1d-945b-4d59-88f4-c8e08c8eb679.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/24/02/24026c1d-945b-4d59-88f4-c8e08c8eb679.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/0d/f2/0df278ca-75f0-4c50-8071-dd7ac5baadb0.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/0d/f2/0df278ca-75f0-4c50-8071-dd7ac5baadb0.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/9f/e7/9fe73476-7d96-4a20-8221-1d2e85b6793d.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/9f/e7/9fe73476-7d96-4a20-8221-1d2e85b6793d.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/dc/6b/dc6bb541-1658-41ef-a9e5-c7998c254281.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/dc/6b/dc6bb541-1658-41ef-a9e5-c7998c254281.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T12:01:59.609207+00:00",
+      "details": {
+        "description": "Enter mankind’s greatest conflict with Battlefield™ V as the series goes back to its roots with a never-before-seen portrayal of World War 2. Fight across the globe in the single-player War Stories campaign. Assemble your Company of customized soldiers, weapons, and vehicles – then take them on an expanding journey through Tides of War. This is the most intense, immersive, and innovative Battlefield yet. You will never be the same.\nIn the cracked version of the game multiplayer mode is OBVIOUSLY NOT AVAILABLE. You can play five mini-campaigns only.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Battlefield.V-CPY ISO release: cpy-b5.iso (54,286,557,184 bytes)",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "Trial .EXE file ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 50.6 to 33.2 GB)",
+          "Installation takes: ~30 minutes on 8-threads CPU; ~1 hour on 4-threads CPU",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 50 GB (up to 58 GB during installation)",
+          "Use “Language Selector.exe” in game root to change the game GUI/subtitles language. All characters in the game speak in their mother language, there are no separate voice packs for any language at all",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T12:01:59.609207+00:00"
+    },
+    {
+      "id": "night-machine",
+      "title": "Night Machine + Bonus OST",
+      "source_url": "https://fitgirl-repacks.site/night-machine/",
+      "image_url": "https://i2.imageban.ru/out/2026/12/16/efc9078a61805aed5943a0b5c394eee2.jpg",
+      "post_date": "2026-12-16T01:39:21+03:00",
+      "genres": [
+        "Arcade",
+        "Deck-building",
+        "First-person"
+      ],
+      "repack_size": "1.7 GB"
+    },
+    {
+      "id": "town-to-city",
+      "title": "Town to City: Deluxe Bundle – v1.1 (11260M) + 3 DLCs/Bonuses",
+      "source_url": "https://fitgirl-repacks.site/town-to-city/",
+      "image_url": "https://i7.imageban.ru/out/2026/06/13/a9f9e817e76a630746518f5ef35c7b04.jpg",
+      "post_date": "2026-12-16T00:01:54+03:00",
+      "genres": [
+        "Managerial",
+        "Strategy",
+        "Top-down",
+        "3D"
+      ],
+      "repack_size": "1.6 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/39/8f/398fbb96-c927-4605-98bd-c7d093f6aa68.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/39/8f/398fbb96-c927-4605-98bd-c7d093f6aa68.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/34/36/343684ba-b4d2-4363-8f44-321591e6c873.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/34/36/343684ba-b4d2-4363-8f44-321591e6c873.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/4c/cb/4ccb0c20-a7cb-4643-9f24-7e5cdfcb20a3.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/4c/cb/4ccb0c20-a7cb-4643-9f24-7e5cdfcb20a3.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/97/0f/970fa18b-f26b-4e27-b89d-414ffdcc2a0f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/97/0f/970fa18b-f26b-4e27-b89d-414ffdcc2a0f.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/1d/52/1d52b096-abc9-4f8e-8dfd-bdb6cb57272b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/1d/52/1d52b096-abc9-4f8e-8dfd-bdb6cb57272b.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/aa/b8/aab85e46-ddc5-4ad8-ab1d-e3d01f33649b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/aa/b8/aab85e46-ddc5-4ad8-ab1d-e3d01f33649b.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
+      "details": {
+        "description": "Break free of the grid in Town to City: a cozy city builder that invites you to create a beautiful and bustling community.\nFreely place houses, shops, and amenities and natural elements to delight your residents and encourage new families to move in. As your population grows, so can your ambitions: create multiple towns that can grow alone or thrive together, helping the whole region develop and prosper.\nIn story or sandbox mode, you’re free to build at your own pace, placing each flower bed with pixel precision, or prioritise growing your economy and developing your town into a thriving city.\nShape Your City\nTruly grid-less building sets you free to lay out your town however you like. Plan out carefully ordered rows of houses and city districts, or grow outwards organically with residences, amenities, parks and plazas connected by winding streets and alleys. Freely shape the land beneath your feet with terraforming tools for elevation, water, and terrain.\nUnleash Your Creativity\nBeautify your settlement to your heart’s content with a plethora of customisation options. Set up lighting, plant flowers and wooded parks, and decorate houses and buildings to complement or contrast. With gorgeous voxel graphics as a base and plenty of tools for fine-tuning, it’s easy to create something beautiful that you’ll want to capture with the in-game photo mode or stroll through in first-person view.\nNurture Your Community\nAs your town flourishes, you’ll need to meet the needs of your growing population. Provide amenities that will cater for everyone – from workers to artisans and the bourgeoisie – alongside specific requests by individual residents. Get to know each person as they arrive in town, and watch them settle down to form new families in the homes you built for them with pets and livestock by their side.\nGrow Your Economy\nAssign workers to jobs, research new buildings and decorations, and boost your sleepy settlement into a bustling centre of commerce. As you expand beyond the bounds of your first town, you’ll pursue new developments in farming and tourism by building new towns, all connected by trade and travel routes.",
+        "game_features": [
+          "Truly grid-less city building",
+          "Full campaign and sandbox modes",
+          "Land and water terraforming",
+          "Rich customisation, with hundreds of decorations and detailed placement tools",
+          "Photo and first-person modes",
+          "Multiple towns with agriculture and tourism links",
+          "Town and citizen management views",
+          "Research trees for buildings, technology, and decorations",
+          "Pets and livestock",
+          "Beautiful voxel art style",
+          "Relaxing soundtrack by Paul Aubry"
+        ],
+        "repack_features": [
+          "Based on Town.to.City-RUNE ISO release: rune-town.to.city.iso (3,551,133,696 bytes)",
+          "Game version: v1.0 (10230); 2 Bonus DLCs (ArtBook + OST in MP3) are included by default",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "Bonus OST in WAV format ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 3.3 GB to 1.5 GB)",
+          "Installation takes 2-4 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 2.5 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
+    },
+    {
+      "id": "terralysia",
+      "title": "Terralysia – v1.0.0.2523",
+      "source_url": "https://fitgirl-repacks.site/terralysia/",
+      "image_url": "https://i1.imageban.ru/out/2026/12/15/976c7479db5227befff97595ccf58137.jpg",
+      "post_date": "2026-12-15T23:49:13+03:00",
+      "genres": [
+        "Action",
+        "Third-person",
+        "3D",
+        "Fantasy"
+      ],
+      "repack_size": "1.3 GB"
+    },
     {
       "id": "4am",
       "title": "4:AM",
@@ -60357,85 +60529,6 @@
           "Installation takes 5-13 minutes (depending on your system)",
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: 7.4 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
-    },
-    {
-      "id": "town-to-city",
-      "title": "Town to City: Deluxe Bundle – v1.0 (10230) + 2 Bonus DLCs",
-      "source_url": "https://fitgirl-repacks.site/town-to-city/",
-      "image_url": "https://i7.imageban.ru/out/2026/06/13/a9f9e817e76a630746518f5ef35c7b04.jpg",
-      "post_date": "2026-06-13T01:06:54+03:00",
-      "genres": [
-        "Managerial",
-        "Strategy",
-        "Top-down",
-        "3D"
-      ],
-      "repack_size": "1.5 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/39/8f/398fbb96-c927-4605-98bd-c7d093f6aa68.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/39/8f/398fbb96-c927-4605-98bd-c7d093f6aa68.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/34/36/343684ba-b4d2-4363-8f44-321591e6c873.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/34/36/343684ba-b4d2-4363-8f44-321591e6c873.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/4c/cb/4ccb0c20-a7cb-4643-9f24-7e5cdfcb20a3.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/4c/cb/4ccb0c20-a7cb-4643-9f24-7e5cdfcb20a3.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/97/0f/970fa18b-f26b-4e27-b89d-414ffdcc2a0f.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/97/0f/970fa18b-f26b-4e27-b89d-414ffdcc2a0f.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/1d/52/1d52b096-abc9-4f8e-8dfd-bdb6cb57272b.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/1d/52/1d52b096-abc9-4f8e-8dfd-bdb6cb57272b.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/aa/b8/aab85e46-ddc5-4ad8-ab1d-e3d01f33649b.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/aa/b8/aab85e46-ddc5-4ad8-ab1d-e3d01f33649b.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
-      "details": {
-        "description": "Break free of the grid in Town to City: a cozy city builder that invites you to create a beautiful and bustling community.\nFreely place houses, shops, and amenities and natural elements to delight your residents and encourage new families to move in. As your population grows, so can your ambitions: create multiple towns that can grow alone or thrive together, helping the whole region develop and prosper.\nIn story or sandbox mode, you’re free to build at your own pace, placing each flower bed with pixel precision, or prioritise growing your economy and developing your town into a thriving city.\nShape Your City\nTruly grid-less building sets you free to lay out your town however you like. Plan out carefully ordered rows of houses and city districts, or grow outwards organically with residences, amenities, parks and plazas connected by winding streets and alleys. Freely shape the land beneath your feet with terraforming tools for elevation, water, and terrain.\nUnleash Your Creativity\nBeautify your settlement to your heart’s content with a plethora of customisation options. Set up lighting, plant flowers and wooded parks, and decorate houses and buildings to complement or contrast. With gorgeous voxel graphics as a base and plenty of tools for fine-tuning, it’s easy to create something beautiful that you’ll want to capture with the in-game photo mode or stroll through in first-person view.\nNurture Your Community\nAs your town flourishes, you’ll need to meet the needs of your growing population. Provide amenities that will cater for everyone – from workers to artisans and the bourgeoisie – alongside specific requests by individual residents. Get to know each person as they arrive in town, and watch them settle down to form new families in the homes you built for them with pets and livestock by their side.\nGrow Your Economy\nAssign workers to jobs, research new buildings and decorations, and boost your sleepy settlement into a bustling centre of commerce. As you expand beyond the bounds of your first town, you’ll pursue new developments in farming and tourism by building new towns, all connected by trade and travel routes.",
-        "game_features": [
-          "Truly grid-less city building",
-          "Full campaign and sandbox modes",
-          "Land and water terraforming",
-          "Rich customisation, with hundreds of decorations and detailed placement tools",
-          "Photo and first-person modes",
-          "Multiple towns with agriculture and tourism links",
-          "Town and citizen management views",
-          "Research trees for buildings, technology, and decorations",
-          "Pets and livestock",
-          "Beautiful voxel art style",
-          "Relaxing soundtrack by Paul Aubry"
-        ],
-        "repack_features": [
-          "Based on Town.to.City-RUNE ISO release: rune-town.to.city.iso (3,551,133,696 bytes)",
-          "Game version: v1.0 (10230); 2 Bonus DLCs (ArtBook + OST in MP3) are included by default",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "Bonus OST in WAV format ripped, NOTHING re-encoded",
-          "Significantly smaller archive size (compressed from 3.3 GB to 1.5 GB)",
-          "Installation takes 2-4 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 2.5 GB",
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
@@ -487007,72 +487100,6 @@
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: 25 GB",
           "Language can be changed in game settings",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T12:01:59.609207+00:00"
-    },
-    {
-      "id": "battlefield-v",
-      "title": "Battlefield V – v1.04 build 3891220",
-      "source_url": "https://fitgirl-repacks.site/battlefield-v/",
-      "image_url": "https://i107.fastpic.ru/big/2018/1214/da/bb73ba788a2f023c890bdebd1a04f3da.jpg",
-      "post_date": "2018-12-14T11:51:00+03:00",
-      "genres": [
-        "Action",
-        "Shooter",
-        "First-person",
-        "3D"
-      ],
-      "repack_size": "33.2 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/53/93/53938937-c33b-4b5b-912a-253956b93d02.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/53/93/53938937-c33b-4b5b-912a-253956b93d02.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/22/da/22dae405-0c0b-4c80-9044-e7c1b0e5149a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/22/da/22dae405-0c0b-4c80-9044-e7c1b0e5149a.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/24/02/24026c1d-945b-4d59-88f4-c8e08c8eb679.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/24/02/24026c1d-945b-4d59-88f4-c8e08c8eb679.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/0d/f2/0df278ca-75f0-4c50-8071-dd7ac5baadb0.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/0d/f2/0df278ca-75f0-4c50-8071-dd7ac5baadb0.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/9f/e7/9fe73476-7d96-4a20-8221-1d2e85b6793d.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/9f/e7/9fe73476-7d96-4a20-8221-1d2e85b6793d.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/dc/6b/dc6bb541-1658-41ef-a9e5-c7998c254281.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/dc/6b/dc6bb541-1658-41ef-a9e5-c7998c254281.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T12:01:59.609207+00:00",
-      "details": {
-        "description": "Enter mankind’s greatest conflict with Battlefield™ V as the series goes back to its roots with a never-before-seen portrayal of World War 2. Fight across the globe in the single-player War Stories campaign. Assemble your Company of customized soldiers, weapons, and vehicles – then take them on an expanding journey through Tides of War. This is the most intense, immersive, and innovative Battlefield yet. You will never be the same.\nIn the cracked version of the game multiplayer mode is OBVIOUSLY NOT AVAILABLE. You can play five mini-campaigns only.",
-        "game_features": [],
-        "repack_features": [
-          "Based on Battlefield.V-CPY ISO release: cpy-b5.iso (54,286,557,184 bytes)",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "Trial .EXE file ripped, NOTHING re-encoded",
-          "Significantly smaller archive size (compressed from 50.6 to 33.2 GB)",
-          "Installation takes: ~30 minutes on 8-threads CPU; ~1 hour on 4-threads CPU",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 50 GB (up to 58 GB during installation)",
-          "Use “Language Selector.exe” in game root to change the game GUI/subtitles language. All characters in the game speak in their mother language, there are no separate voice packs for any language at all",
-          "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },

@@ -4540,8 +4540,10 @@
       "source_url": "https://fitgirl-repacks.site/updates-digest-for-december-11-2026/",
       "classification": "non_game",
       "reason": "updates-digest",
-      "score": 1,
+      "score": 7,
       "signals": [
+        "genres",
+        "repack-size",
         "image"
       ],
       "action": "excluded-new"
@@ -4608,10 +4610,8 @@
       "source_url": "https://fitgirl-repacks.site/updates-digest-for-december-13-2026/",
       "classification": "non_game",
       "reason": "updates-digest",
-      "score": 7,
+      "score": 1,
       "signals": [
-        "genres",
-        "repack-size",
         "image"
       ],
       "action": "excluded-new"
@@ -4634,6 +4634,20 @@
       "id": "updates-digest-for-december-15-2024",
       "title": "Updates Digest for December 15, 2024",
       "source_url": "https://fitgirl-repacks.site/updates-digest-for-december-15-2024/",
+      "classification": "non_game",
+      "reason": "updates-digest",
+      "score": 7,
+      "signals": [
+        "genres",
+        "repack-size",
+        "image"
+      ],
+      "action": "excluded-new"
+    },
+    {
+      "id": "updates-digest-for-december-15-2026",
+      "title": "Updates Digest for December 15, 2026",
+      "source_url": "https://fitgirl-repacks.site/updates-digest-for-december-15-2026/",
       "classification": "non_game",
       "reason": "updates-digest",
       "score": 7,

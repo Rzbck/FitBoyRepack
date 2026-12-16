@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-16T17:29:05.438031+00:00",
+  "generated_at": "2026-12-16T17:30:14.129993+00:00",
   "source_pages": 833,
   "last_full_scan_at": "2026-12-10T00:50:21.544219+00:00",
   "games": [
@@ -16,7 +16,60 @@
         "3D",
         "Horror"
       ],
-      "repack_size": "2 GB"
+      "repack_size": "2 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/92/7c/927c1d4f-df15-47b5-81cf-74014ed2560d.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/92/7c/927c1d4f-df15-47b5-81cf-74014ed2560d.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/fb/9f/fb9feb1d-d806-4f0b-82af-1491f37883de.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/fb/9f/fb9feb1d-d806-4f0b-82af-1491f37883de.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a3/4b/a34b5e4a-2039-4163-bce5-03da41591c2f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a3/4b/a34b5e4a-2039-4163-bce5-03da41591c2f.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/85/92/85929da9-fc0f-43cf-ac0b-c200e1c357f0.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/85/92/85929da9-fc0f-43cf-ac0b-c200e1c357f0.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ae/f7/aef72c4c-b459-4b45-81c5-4bc5e77b44b8.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ae/f7/aef72c4c-b459-4b45-81c5-4bc5e77b44b8.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/f3/54/f354d796-848d-46f4-9a30-56ae3bdc6ab9.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/f3/54/f354d796-848d-46f4-9a30-56ae3bdc6ab9.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-16T17:30:14.128555+00:00",
+      "details": {
+        "description": "‘\nSOMBRAS: negative frames\n’ is a nostalgic narrative game with light horror elements and an engaging photography system exploring themes of youth, art, mixed identity, and dysfunctional family systems.\nShiomi Alterio\n, a Japanese-Spanish photography student, lives with her father in a quaint Japanese town after her parents’ recent divorce, far from the life in Europe she was forced to leave behind.\nOne night, Shiomi is engulfed by a dark dimension made of familiar streets, hungry shadows, and a cast of girls that look just like her…\nHelp Shiomi return home by taking pictures of unusual sights, surviving unsettling encounters, and reuniting every single fragment of her broken self.\nBefriend alternate versions of yourself, get chased by repressed terrors, collect occult trinkets, and unlock the strange doors blocking your path forward.\nNavigate the atmospheric streets of Shiomi’s twisted town: take striking pictures, develop your film roll, and gain enough inspiration to upgrade your camera and uncover the many secrets of this liminal world.\n‘\nSOMBRAS: negative frames\n’ is the second game of\nMaboroshi Artworks\n, the creators of the award-winning game ‘\nLast Time I Saw You\n’.",
+        "game_features": [],
+        "repack_features": [
+          "Based on SOMBRAS_negative_frames-Razor1911 ISO release: rzr-sombrasnegativeframes.iso (3,008,587,776 bytes)",
+          "Game version: v1.0.0.6",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 2.8 to 2 GB)",
+          "Installation takes 1-2 minutes",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 2.9 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-16T17:30:14.128555+00:00"
     },
     {
       "id": "battlefield-v",

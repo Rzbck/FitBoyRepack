@@ -1,9 +1,23 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-16T06:30:07.643116+00:00",
-  "source_pages": 832,
+  "generated_at": "2026-12-16T17:29:05.438031+00:00",
+  "source_pages": 833,
   "last_full_scan_at": "2026-12-10T00:50:21.544219+00:00",
   "games": [
+    {
+      "id": "sombras-negative-frames",
+      "title": "SOMBRAS: negative frames – v1.0.0.6",
+      "source_url": "https://fitgirl-repacks.site/sombras-negative-frames/",
+      "image_url": "https://i5.imageban.ru/out/2026/12/16/b5bb57499a84efebf83a807471aaa82a.jpg",
+      "post_date": "2026-12-16T19:56:45+03:00",
+      "genres": [
+        "Adventure",
+        "First-person",
+        "3D",
+        "Horror"
+      ],
+      "repack_size": "2 GB"
+    },
     {
       "id": "battlefield-v",
       "title": "Battlefield V – v6624722 (Denuvoless)",

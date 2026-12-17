@@ -1,9 +1,114 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-17T20:46:28.244550+00:00",
+  "generated_at": "2026-12-17T23:55:57.323750+00:00",
   "source_pages": 833,
   "last_full_scan_at": "2026-12-10T00:50:21.544219+00:00",
   "games": [
+    {
+      "id": "marvels-midnight-suns",
+      "title": "Marvel’s Midnight Suns: Legendary Edition – Build CL-1335213 (Denuvoless) + 8 DLCs/Bonuses",
+      "source_url": "https://fitgirl-repacks.site/marvels-midnight-suns/",
+      "image_url": "https://i4.imageban.ru/out/2026/12/17/a372d976ccffda6ff50994689b17fcfd.jpg",
+      "post_date": "2026-12-18T02:00:46+03:00",
+      "genres": [
+        "RPG",
+        "Strategy",
+        "Tactics",
+        "Isometric",
+        "Top",
+        "3D",
+        "Turn-based"
+      ],
+      "repack_size": "27.7 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/9a/d4/9ad44549-939f-466d-889e-2fbc62349d34.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/9a/d4/9ad44549-939f-466d-889e-2fbc62349d34.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/82/0a/820ad3f9-968c-4837-a72f-1c6a2e1d8a7b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/82/0a/820ad3f9-968c-4837-a72f-1c6a2e1d8a7b.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/06/5b/065bfce3-7203-4a53-80b0-b0ba1e89759c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/06/5b/065bfce3-7203-4a53-80b0-b0ba1e89759c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/c1/9d/c19d584e-0df9-4b5d-99e9-f65d93b38e69.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c1/9d/c19d584e-0df9-4b5d-99e9-f65d93b38e69.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/75/b9/75b9c8fa-bb96-4c28-94fc-78d713d30392.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/75/b9/75b9c8fa-bb96-4c28-94fc-78d713d30392.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/11/f0/11f0575e-2d49-489c-a837-4d311835ffab.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/11/f0/11f0575e-2d49-489c-a837-4d311835ffab.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
+      "details": {
+        "description": "Marvel’s Midnight Suns is the ultimate crossover event combining the rich story, character relationships, customization and progression of an RPG with the tactical strategy and combat mechanics of a revolutionary new card-based tactics game. Set in the darker side of the Marvel Universe, you will forge unbreakable bonds with legendary Marvel Super Heroes and dangerous supernatural warriors in the fight against the world’s greatest threat yet…the demonic forces of Lilith and the elder god Chthon.",
+        "game_features": [
+          "Your Marvel Adventure – You are the Hunter, the first fully-customizable original hero in the Marvel Universe. Personalize your appearance, choose your reactions to situations, and build friendships with Marvel legends spanning The Avengers, X-Men, Runaways, and more. Decide who to take with you on missions, which missions to embark on, and a host of other options to make this a unique experience.",
+          "Fight and Think like a Super Hero – From the creators of the critically-acclaimed tactical XCOM series comes an engaging and deeply customizable card-based battle system that rewards clever thinking with Super Hero flair. Deploy a squad of Super Heroes on tactical turn-based missions to thwart the forces of evil. Use your environment, move around the battlefield lining up the perfect shot or combo, and then launch devastating hero abilities to gain the advantage in each epic encounter. The comba",
+          "Live Among the Legends – Spend time exploring what Super Heroes do in their off hours. Explore The Abbey – your very own mystical secret base – to discover powerful hidden items and secrets to aid you in the conflict against Lilith and her minions. Befriend and get to really know some of your favorite Marvel heroes as you interact with them in ways beyond the comics or the films.",
+          "Included DLCs/Bonuses",
+          "Doctor Strange Defenders Skin",
+          "The Good, the Bad, and the Undead",
+          "Redemption",
+          "The Hunger",
+          "Blood Storm",
+          "Digital Deluxe+ Edition Skins",
+          "Legendary Edition Skins",
+          "Soundtrack",
+          "Marvel’s Midnight Suns Season Pass is not an actual DLC, and not listed above."
+        ],
+        "repack_features": [
+          "Based on Steam BuildID 11378663 release: 57.2 GB",
+          "Full Russian localization by Larich (1.5 GB) added",
+          "Bonus OST (129 MB) added and included by default, thanks to SittingOnClouds!",
+          "Hypervisor Bypass (INTEL & AMD) by DenuvOwO + Goldberg emu applied over",
+          "Many antiviruses, including Windows Defender are now marking HV files as rootkits, rendering games unplayable. To avoid it either turn off AV completely, or add source/target installation folders to exclusions",
+          "VBS.cmd script v1.5 added",
+          "Custom launcher added for easier HV steps processing",
+          "Game version: Build CL-930465; 8 DLCs/Bonuses are included",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation (ONLY when installed with all voiceovers!)",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of voiceover/language packs you don’t need. English VOs are included by default",
+          "Significantly smaller archive size (compressed from cumulative 58.8 to 28~44.2 GB, depending on selected components)",
+          "Installation takes 15-60 minutes (depending on your system and selected components)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 58.8 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
+    },
+    {
+      "id": "golden-swirl",
+      "title": "Golden Swirl + Bonus OST",
+      "source_url": "https://fitgirl-repacks.site/golden-swirl/",
+      "image_url": "https://i7.imageban.ru/out/2026/12/17/d2193470bd55da06afcd609b6ec6c5ee.jpg",
+      "post_date": "2026-12-18T00:03:03+03:00",
+      "genres": [
+        "Action",
+        "Deck-building",
+        "Isometric",
+        "2D"
+      ],
+      "repack_size": "732 MB"
+    },
     {
       "id": "frostpunk-2",
       "title": "Frostpunk 2: Deluxe Edition, v1.7.0-697602 + 7 DLCs",
@@ -81753,97 +81858,6 @@
           "Installation takes 2-6 minutes (depending on your system)",
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: 9.4 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
-    },
-    {
-      "id": "marvels-midnight-suns",
-      "title": "Marvel’s Midnight Suns: Legendary Edition – Build CL-930465 + 8 DLCs/Bonuses",
-      "source_url": "https://fitgirl-repacks.site/marvels-midnight-suns/",
-      "image_url": "https://i6.imageban.ru/out/2026/04/14/d6628628f897cb325ce28f56e5b5efaa.jpg",
-      "post_date": "2026-04-14T22:16:46+03:00",
-      "genres": [
-        "RPG",
-        "Strategy",
-        "Tactics",
-        "Isometric",
-        "Top",
-        "3D",
-        "Turn-based"
-      ],
-      "repack_size": "28 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/9a/d4/9ad44549-939f-466d-889e-2fbc62349d34.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/9a/d4/9ad44549-939f-466d-889e-2fbc62349d34.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/82/0a/820ad3f9-968c-4837-a72f-1c6a2e1d8a7b.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/82/0a/820ad3f9-968c-4837-a72f-1c6a2e1d8a7b.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/06/5b/065bfce3-7203-4a53-80b0-b0ba1e89759c.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/06/5b/065bfce3-7203-4a53-80b0-b0ba1e89759c.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/c1/9d/c19d584e-0df9-4b5d-99e9-f65d93b38e69.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/c1/9d/c19d584e-0df9-4b5d-99e9-f65d93b38e69.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/75/b9/75b9c8fa-bb96-4c28-94fc-78d713d30392.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/75/b9/75b9c8fa-bb96-4c28-94fc-78d713d30392.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/11/f0/11f0575e-2d49-489c-a837-4d311835ffab.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/11/f0/11f0575e-2d49-489c-a837-4d311835ffab.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
-      "details": {
-        "description": "Marvel’s Midnight Suns is the ultimate crossover event combining the rich story, character relationships, customization and progression of an RPG with the tactical strategy and combat mechanics of a revolutionary new card-based tactics game. Set in the darker side of the Marvel Universe, you will forge unbreakable bonds with legendary Marvel Super Heroes and dangerous supernatural warriors in the fight against the world’s greatest threat yet…the demonic forces of Lilith and the elder god Chthon.",
-        "game_features": [
-          "Your Marvel Adventure – You are the Hunter, the first fully-customizable original hero in the Marvel Universe. Personalize your appearance, choose your reactions to situations, and build friendships with Marvel legends spanning The Avengers, X-Men, Runaways, and more. Decide who to take with you on missions, which missions to embark on, and a host of other options to make this a unique experience.",
-          "Fight and Think like a Super Hero – From the creators of the critically-acclaimed tactical XCOM series comes an engaging and deeply customizable card-based battle system that rewards clever thinking with Super Hero flair. Deploy a squad of Super Heroes on tactical turn-based missions to thwart the forces of evil. Use your environment, move around the battlefield lining up the perfect shot or combo, and then launch devastating hero abilities to gain the advantage in each epic encounter. The comba",
-          "Live Among the Legends – Spend time exploring what Super Heroes do in their off hours. Explore The Abbey – your very own mystical secret base – to discover powerful hidden items and secrets to aid you in the conflict against Lilith and her minions. Befriend and get to really know some of your favorite Marvel heroes as you interact with them in ways beyond the comics or the films.",
-          "Included DLCs/Bonuses",
-          "Doctor Strange Defenders Skin",
-          "The Good, the Bad, and the Undead",
-          "Redemption",
-          "The Hunger",
-          "Blood Storm",
-          "Digital Deluxe+ Edition Skins",
-          "Legendary Edition Skins",
-          "Soundtrack",
-          "Marvel’s Midnight Suns Season Pass is not an actual DLC, and not listed above."
-        ],
-        "repack_features": [
-          "Based on Steam BuildID 11378663 release: 57.2 GB",
-          "Full Russian localization by Larich (1.5 GB) added",
-          "Bonus OST (129 MB) added and included by default, thanks to SittingOnClouds!",
-          "Hypervisor Bypass (INTEL & AMD) by DenuvOwO + Goldberg emu applied over",
-          "Many antiviruses, including Windows Defender are now marking HV files as rootkits, rendering games unplayable. To avoid it either turn off AV completely, or add source/target installation folders to exclusions",
-          "VBS.cmd script v1.5 added",
-          "Custom launcher added for easier HV steps processing",
-          "Game version: Build CL-930465; 8 DLCs/Bonuses are included",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation (ONLY when installed with all voiceovers!)",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Selective Download feature: you may skip downloading and installing of voiceover/language packs you don’t need. English VOs are included by default",
-          "Significantly smaller archive size (compressed from cumulative 58.8 to 28~44.2 GB, depending on selected components)",
-          "Installation takes 15-60 minutes (depending on your system and selected components)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: up to 58.8 GB",
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"

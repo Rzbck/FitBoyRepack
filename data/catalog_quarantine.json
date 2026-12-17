@@ -1716,6 +1716,16 @@
       "action": "excluded-new"
     },
     {
+      "id": "marvels-midnight-suns-repack-updated",
+      "title": "Marvel’s Midnight Suns Repack Updated",
+      "source_url": "https://fitgirl-repacks.site/marvels-midnight-suns-repack-updated/",
+      "classification": "non_game",
+      "reason": "repack-update-post",
+      "score": 0,
+      "signals": [],
+      "action": "excluded-new"
+    },
+    {
       "id": "mass-effect-andromeda-standalone-patch-v1-04-v1-05",
       "title": "Mass Effect: Andromeda – Standalone Patch from v1.04 to v1.05",
       "source_url": "https://fitgirl-repacks.site/mass-effect-andromeda-standalone-patch-v1-04-v1-05/",

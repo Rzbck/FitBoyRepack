@@ -1,9 +1,84 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-16T23:31:18.541404+00:00",
+  "generated_at": "2026-12-17T03:27:24.953529+00:00",
   "source_pages": 833,
   "last_full_scan_at": "2026-12-10T00:50:21.544219+00:00",
   "games": [
+    {
+      "id": "persona-4-arena-ultimax",
+      "title": "Persona 4 Arena Ultimax – Build 9549348",
+      "source_url": "https://fitgirl-repacks.site/persona-4-arena-ultimax/",
+      "image_url": "https://i3.imageban.ru/out/2026/12/17/cb26e1c103b84891e8af880e62c8c521.jpg",
+      "post_date": "2026-12-17T02:20:25+03:00",
+      "genres": [
+        "Arcade",
+        "Fighting",
+        "Side",
+        "3D",
+        "Japanese"
+      ],
+      "repack_size": "6.8 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/f1/a4/f1a4347f-93e4-4621-84e6-0e7c7c6fc452.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/f1/a4/f1a4347f-93e4-4621-84e6-0e7c7c6fc452.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/5c/7f/5c7f4231-da56-4d33-a9e2-47fe2a34b95c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/5c/7f/5c7f4231-da56-4d33-a9e2-47fe2a34b95c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/8f/a1/8fa1337a-71a7-4003-9989-c286983b5843.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/8f/a1/8fa1337a-71a7-4003-9989-c286983b5843.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/af/4a/af4a7f55-fdc6-4ee4-92bd-cf89ac30a851.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/af/4a/af4a7f55-fdc6-4ee4-92bd-cf89ac30a851.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/23/90/23904be6-98a6-4c3b-a227-5970142dcf9b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/23/90/23904be6-98a6-4c3b-a227-5970142dcf9b.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/42/db/42dbbd05-7bfa-4fea-9fa7-b752f6ec58d9.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/42/db/42dbbd05-7bfa-4fea-9fa7-b752f6ec58d9.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
+      "details": {
+        "description": "The stakes are Ultimate, the tension is Maximum, the fight is… the ULTIMAX!\nExperience the latest entry into the beloved Persona 4 series with a thrilling fighting twist.\nJoin the heroes as they combat an army of Shadows in the P-1 CLIMAX!",
+        "game_features": [
+          "Ultimax Version – Includes all previously released Persona 4 Arena Ultimax content, including the original Persona 4 Arena story.",
+          "A Deep Roster of Playable Characters – Persona 3 fan-favorites and “Shadow” versions offer a range of fighting styles to choose from.",
+          "Dual audio – Choose between Japanese and English VO."
+        ],
+        "repack_features": [
+          "Based on Steam BuildID 9549348 release: 21.5 GB",
+          "Hypervisor Bypass (INTEL & AMD) by DenuvOwO + Goldberg emu applied over",
+          "Many antiviruses, including Windows Defender are now marking HV files as rootkits, rendering games unplayable. To avoid it either turn off AV completely, or add source/target installation folders to exclusions",
+          "VBS.cmd script v1.6.2 added",
+          "Custom launcher added for easier HV steps processing",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of Japanese videos",
+          "Significantly smaller archive size (compressed from 21.5 to 6.8/7.9 GB)",
+          "Installation takes 3-12 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 21.5 GB",
+          "Language can be changed in game settings",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
+    },
     {
       "id": "rayman-origins-enhanced-edition",
       "title": "Rayman Origins: Enhanced Edition",
@@ -78066,81 +78141,6 @@
           "HDD space after installation: up to 41.2 GB",
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
-    },
-    {
-      "id": "persona-4-arena-ultimax",
-      "title": "Persona 4 Arena Ultimax – Build 9549348",
-      "source_url": "https://fitgirl-repacks.site/persona-4-arena-ultimax/",
-      "image_url": "https://i4.imageban.ru/out/2026/04/29/e0163031ccaad67d77f05d38fc323dc1.jpg",
-      "post_date": "2026-04-29T21:57:25+03:00",
-      "genres": [
-        "Arcade",
-        "Fighting",
-        "Side",
-        "3D",
-        "Japanese"
-      ],
-      "repack_size": "6.8 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/f1/a4/f1a4347f-93e4-4621-84e6-0e7c7c6fc452.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/f1/a4/f1a4347f-93e4-4621-84e6-0e7c7c6fc452.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/5c/7f/5c7f4231-da56-4d33-a9e2-47fe2a34b95c.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/5c/7f/5c7f4231-da56-4d33-a9e2-47fe2a34b95c.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/8f/a1/8fa1337a-71a7-4003-9989-c286983b5843.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/8f/a1/8fa1337a-71a7-4003-9989-c286983b5843.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/af/4a/af4a7f55-fdc6-4ee4-92bd-cf89ac30a851.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/af/4a/af4a7f55-fdc6-4ee4-92bd-cf89ac30a851.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/23/90/23904be6-98a6-4c3b-a227-5970142dcf9b.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/23/90/23904be6-98a6-4c3b-a227-5970142dcf9b.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/42/db/42dbbd05-7bfa-4fea-9fa7-b752f6ec58d9.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/42/db/42dbbd05-7bfa-4fea-9fa7-b752f6ec58d9.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
-      "details": {
-        "description": "The stakes are Ultimate, the tension is Maximum, the fight is… the ULTIMAX!\nExperience the latest entry into the beloved Persona 4 series with a thrilling fighting twist.\nJoin the heroes as they combat an army of Shadows in the P-1 CLIMAX!",
-        "game_features": [
-          "Ultimax Version – Includes all previously released Persona 4 Arena Ultimax content, including the original Persona 4 Arena story.",
-          "A Deep Roster of Playable Characters – Persona 3 fan-favorites and “Shadow” versions offer a range of fighting styles to choose from.",
-          "Dual audio – Choose between Japanese and English VO."
-        ],
-        "repack_features": [
-          "Based on Steam BuildID 9549348 release: 21.5 GB",
-          "Hypervisor Bypass (INTEL & AMD) by DenuvOwO + Goldberg emu applied over",
-          "Many antiviruses, including Windows Defender are now marking HV files as rootkits, rendering games unplayable. To avoid it either turn off AV completely, or add source/target installation folders to exclusions",
-          "VBS.cmd script v1.6.2 added",
-          "Custom launcher added for easier HV steps processing",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Selective Download feature: you may skip downloading and installing of Japanese videos",
-          "Significantly smaller archive size (compressed from 21.5 to 6.8/7.9 GB)",
-          "Installation takes 3-12 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 21.5 GB",
-          "Language can be changed in game settings",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },

@@ -1,9 +1,83 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-17T03:27:24.953529+00:00",
+  "generated_at": "2026-12-17T20:46:28.244550+00:00",
   "source_pages": 833,
   "last_full_scan_at": "2026-12-10T00:50:21.544219+00:00",
   "games": [
+    {
+      "id": "frostpunk-2",
+      "title": "Frostpunk 2: Deluxe Edition, v1.7.0-697602 + 7 DLCs",
+      "source_url": "https://fitgirl-repacks.site/frostpunk-2/",
+      "image_url": "https://i2.imageban.ru/out/2024/09/17/646bbc6158e4742486697d39675939a6.jpg",
+      "post_date": "2026-12-17T22:30:17+03:00",
+      "genres": [
+        "Managerial",
+        "Strategy",
+        "Isometric",
+        "3D",
+        "Post-apocalypse",
+        "Pausable real-time"
+      ],
+      "repack_size": "11.7 GB",
+      "media": [
+        {
+          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601580/extras/02_GIF1_transparent.gif",
+          "type": "gif"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/db/d0/dbd01fd5-6c8d-4da1-a0ad-db87e8665e19.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/db/d0/dbd01fd5-6c8d-4da1-a0ad-db87e8665e19.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/59/2a/592a1c9d-d2c9-44cb-8f53-78543a34cfe6.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/59/2a/592a1c9d-d2c9-44cb-8f53-78543a34cfe6.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/81/9d/819d2ed4-a311-4141-80d4-5e760585196f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/81/9d/819d2ed4-a311-4141-80d4-5e760585196f.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/f7/76/f776915e-8fd0-4de7-9caf-30fca067d443.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/f7/76/f776915e-8fd0-4de7-9caf-30fca067d443.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/00/40/00400299-feba-4f74-8343-98c3fa575b54.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/00/40/00400299-feba-4f74-8343-98c3fa575b54.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/21/be/21be9544-51c9-40d8-a16a-0a4c5cb9d4a1.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/21/be/21be9544-51c9-40d8-a16a-0a4c5cb9d4a1.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
+      "details": {
+        "description": "Frostpunk 2 elevates the city-survival genre to a new level. Take the role of a Steward and lead your city through a cascade of calamities taking place in a postapocalyptic, snowy setting. Build large city districts with their string of endless needs and demands. Navigate through conflicting interests of factions that populate your metropolis. As the needs of the city grow and factional power at its core rises, only you can steer the society towards an uncertain future.\nThe world is overtaken by an ever present winter, which makes expansion of the city the only way for the survival of mankind. In order to grow, the metropolis needs resources like coal and oil, just like its citizens require food and warmth. In Frostpunk 2, it’s your job to tackle this never ending circle of supply and demand.\nThe number of your citizens steadily grows, making the task of governing them and satisfying their demands all the more challenging. As the Steward you will have to maneuver carefully across the interests of many groups inhabiting the city.\nPeople of your city want to have a voice in how you run things. Each faction has its own ideology and ideas for the future, yet they also have one thing in common – insatiable thirst for power. Choose your allies in the Council Hall wisely.\nThe story of Frostpunk 2 introduces a multi-chapter saga set in the frozen wastes. Spanning across the life of the Steward this campaign lets you feel the burden of leadership as you take the responsibility for thousands of lives. At the same time, the sandbox mode called Utopia Builder with infinite play time leaves you room for boundless social and infrastructural experiments.\nFrostpunk 2 comes with a comprehensive and versatile modding tool. FrostKit will let you create your own maps, models, and scenarios inside the game. Now, only your imagination can limit the destination your city is heading to!\nIncluded DLCs/Bonuses:\nDigital Artbook & “Warm Flesh” Novella\n“Captain’s Hall” In-game Item\nFractured Utopias\nOriginal Soundtrack\nDeluxe Edition Upgrade\nBreach of Trust",
+        "game_features": [],
+        "repack_features": [
+          "Based on Frostpunk.2.Breach.of.Trust-RUNE ISO release: rune-frostpunk.2.breach.of.trust.iso (22,996,746,240 bytes)",
+          "Game version: v1.6.0-636049; 6 DLCs/Bonuses are included",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "Bonus OST in WAV and FLAC formats ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of Chinese tutorial videos and bonus content (ArtBook, Novella + OST in MP3 format)",
+          "Smaller archive size (compressed from 21.4 to 11.2~12.5 GB, depending on selected components)",
+          "Installation takes 6-20 minutes (depending on your system and selected components)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 23.2 GB",
+          "Language can be changed in game settings",
+          "Repack uses compression library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
+    },
     {
       "id": "persona-4-arena-ultimax",
       "title": "Persona 4 Arena Ultimax – Build 9549348",
@@ -56481,80 +56555,6 @@
           "HDD space after installation: 28.1 GB",
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
-    },
-    {
-      "id": "frostpunk-2",
-      "title": "Frostpunk 2: Deluxe Edition, v1.6.0-636049 + 6 DLCs/Bonuses",
-      "source_url": "https://fitgirl-repacks.site/frostpunk-2/",
-      "image_url": "https://i2.imageban.ru/out/2024/09/17/646bbc6158e4742486697d39675939a6.jpg",
-      "post_date": "2026-06-26T02:20:17+03:00",
-      "genres": [
-        "Managerial",
-        "Strategy",
-        "Isometric",
-        "3D",
-        "Post-apocalypse",
-        "Pausable real-time"
-      ],
-      "repack_size": "11.2 GB",
-      "media": [
-        {
-          "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601580/extras/02_GIF1_transparent.gif",
-          "type": "gif"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/db/d0/dbd01fd5-6c8d-4da1-a0ad-db87e8665e19.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/db/d0/dbd01fd5-6c8d-4da1-a0ad-db87e8665e19.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/59/2a/592a1c9d-d2c9-44cb-8f53-78543a34cfe6.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/59/2a/592a1c9d-d2c9-44cb-8f53-78543a34cfe6.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/81/9d/819d2ed4-a311-4141-80d4-5e760585196f.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/81/9d/819d2ed4-a311-4141-80d4-5e760585196f.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/f7/76/f776915e-8fd0-4de7-9caf-30fca067d443.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/f7/76/f776915e-8fd0-4de7-9caf-30fca067d443.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/00/40/00400299-feba-4f74-8343-98c3fa575b54.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/00/40/00400299-feba-4f74-8343-98c3fa575b54.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/21/be/21be9544-51c9-40d8-a16a-0a4c5cb9d4a1.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/21/be/21be9544-51c9-40d8-a16a-0a4c5cb9d4a1.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
-      "details": {
-        "description": "Frostpunk 2 elevates the city-survival genre to a new level. Take the role of a Steward and lead your city through a cascade of calamities taking place in a postapocalyptic, snowy setting. Build large city districts with their string of endless needs and demands. Navigate through conflicting interests of factions that populate your metropolis. As the needs of the city grow and factional power at its core rises, only you can steer the society towards an uncertain future.\nThe world is overtaken by an ever present winter, which makes expansion of the city the only way for the survival of mankind. In order to grow, the metropolis needs resources like coal and oil, just like its citizens require food and warmth. In Frostpunk 2, it’s your job to tackle this never ending circle of supply and demand.\nThe number of your citizens steadily grows, making the task of governing them and satisfying their demands all the more challenging. As the Steward you will have to maneuver carefully across the interests of many groups inhabiting the city.\nPeople of your city want to have a voice in how you run things. Each faction has its own ideology and ideas for the future, yet they also have one thing in common – insatiable thirst for power. Choose your allies in the Council Hall wisely.\nThe story of Frostpunk 2 introduces a multi-chapter saga set in the frozen wastes. Spanning across the life of the Steward this campaign lets you feel the burden of leadership as you take the responsibility for thousands of lives. At the same time, the sandbox mode called Utopia Builder with infinite play time leaves you room for boundless social and infrastructural experiments.\nFrostpunk 2 comes with a comprehensive and versatile modding tool. FrostKit will let you create your own maps, models, and scenarios inside the game. Now, only your imagination can limit the destination your city is heading to!\nIncluded DLCs/Bonuses:\nDigital Artbook & “Warm Flesh” Novella\n“Captain’s Hall” In-game Item\nFractured Utopias\nOriginal Soundtrack\nDeluxe Edition Upgrade\nBreach of Trust",
-        "game_features": [],
-        "repack_features": [
-          "Based on Frostpunk.2.Breach.of.Trust-RUNE ISO release: rune-frostpunk.2.breach.of.trust.iso (22,996,746,240 bytes)",
-          "Game version: v1.6.0-636049; 6 DLCs/Bonuses are included",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "Bonus OST in WAV and FLAC formats ripped, NOTHING re-encoded",
-          "Selective Download feature: you may skip downloading and installing of Chinese tutorial videos and bonus content (ArtBook, Novella + OST in MP3 format)",
-          "Smaller archive size (compressed from 21.4 to 11.2~12.5 GB, depending on selected components)",
-          "Installation takes 6-20 minutes (depending on your system and selected components)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: up to 23.2 GB",
-          "Language can be changed in game settings",
-          "Repack uses compression library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },

@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-17T23:55:57.323750+00:00",
+  "generated_at": "2026-12-17T23:57:03.954497+00:00",
   "source_pages": 833,
   "last_full_scan_at": "2026-12-10T00:50:21.544219+00:00",
   "games": [
@@ -107,7 +107,72 @@
         "Isometric",
         "2D"
       ],
-      "repack_size": "732 MB"
+      "repack_size": "732 MB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/b2/e1/b2e14816-c7be-4c2b-8573-726de9e6a577.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b2/e1/b2e14816-c7be-4c2b-8573-726de9e6a577.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/01/a1/01a18840-fdc6-4da7-9867-70411a516f47.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/01/a1/01a18840-fdc6-4da7-9867-70411a516f47.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/e1/e1/e1e1ca56-bcb9-40f9-9167-03276fcb2d03.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e1/e1/e1e1ca56-bcb9-40f9-9167-03276fcb2d03.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ad/b7/adb7729b-84ea-4125-8802-624fec94c25e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ad/b7/adb7729b-84ea-4125-8802-624fec94c25e.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/88/7f/887f3d51-a93b-4ab1-9b61-b39f2b5a2555.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/88/7f/887f3d51-a93b-4ab1-9b61-b39f2b5a2555.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/2f/ac/2facd4f8-c1d2-4a09-b938-81d5fb766725.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/2f/ac/2facd4f8-c1d2-4a09-b938-81d5fb766725.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-17T23:57:03.952505+00:00",
+      "details": {
+        "description": "This is a deckbuilder, but you survive by strategically dodging every attack.\nThis is not merely a card game. it is a life-and-death struggle. Golden Swirl breaks the mold, seamlessly fusing the depth of deckbuilding strategy with the adrenaline of action-combat evasion.\nCalculated Strategy – Construct your unique deck, equip bizarre relics, and carefully plan your route through the abyss.\nLife-or-Death Execution – Move, dodge, and seize the perfect moment to play your cards amidst the clash of steel and magic.\nMind and reflexes are both essential, a single moment of hesitation, and you will meet your end in the very next room.",
+        "game_features": [
+          "Utilize the timing of every card played to reposition and adjust your attack vectors. Break free from the static, turn-based exchanges of traditional card games!",
+          "Every deck you build dictates your combat rhythm. Strategy and execution! you cannot survive without both.",
+          "The full release features 7 distinct characters, each with their own unique starting relics and card pools.",
+          "Dive deep into character customization, tailor your build to perfectly match your preferred playstyle.",
+          "Over 100 relics, 120 cards, and a rich array of card runes allow you to forge unique builds tailored to each character’s traits.",
+          "Discover deep synergies between cards, triggering these chained mechanisms will exponentially amplify their effects.",
+          "Every choice you make ripples through the “Golden Will.” These events dictate your path forward and silently erode your character’s state, subtly yet fundamentally twisting your deck’s composition.",
+          "Confronted with choices and trials, the whims of fate are tested directly against the deck in your hands. The successes or failures born of calculated risks are a cruel double-edged sword.",
+          "Every expedition generates a unique array of maps, enemies, NPCs, and treasures. Your choices will permanently alter your combat rewards and resource progression.",
+          "Not every soul you encounter is a friend—from maddened merchants to silent swordsmen, over 20 NPCs harbor their own tragic tales, heavily warped by the swirling abyss.",
+          "The ever-shifting, shattered realm ensures no two journeys are ever alike. You will embark on your crusade from disparate starting area, armed with mysterious boons.",
+          "Traversing this abyss of madness and whispers is an extreme trial of endurance. At the end of this grueling gauntlet awaits a mysterious and unspeakable culmination"
+        ],
+        "repack_features": [
+          "Based on Golden.Swirl-TENOKE ISO release: tenoke-golden.swirl.iso (3,397,931,008 bytes)",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "Bonus OST in WAV format recoded to MP3 and nullified, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 3.2 GB to 732 MB)",
+          "Installation takes one minute",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 3.3 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-17T23:57:03.952505+00:00"
     },
     {
       "id": "frostpunk-2",

@@ -1,9 +1,111 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-17T23:57:03.954497+00:00",
+  "generated_at": "2026-12-18T03:14:59.399855+00:00",
   "source_pages": 833,
   "last_full_scan_at": "2026-12-10T00:50:21.544219+00:00",
   "games": [
+    {
+      "id": "carpet-daddy",
+      "title": "Carpet Daddy",
+      "source_url": "https://fitgirl-repacks.site/carpet-daddy/",
+      "image_url": "https://i3.imageban.ru/out/2026/12/18/7bd7bbab36ac893c67709242572de78a.jpg",
+      "post_date": "2026-12-18T04:58:47+03:00",
+      "genres": [
+        "Lifestyle",
+        "First-person",
+        "3D"
+      ],
+      "repack_size": "546 MB"
+    },
+    {
+      "id": "star-wars-squadrons",
+      "title": "STAR WARS: Squadrons – Build 27245789 (Denuvoless)",
+      "source_url": "https://fitgirl-repacks.site/star-wars-squadrons/",
+      "image_url": "https://i4.imageban.ru/out/2025/11/16/88f4c2f99d0eaa2ee50019e2d2c964fa.jpg",
+      "post_date": "2026-12-18T03:20:14+03:00",
+      "genres": [
+        "Action",
+        "First-person",
+        "3D"
+      ],
+      "repack_size": "20.6 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/c1/39/c1398ba3-09d0-4eca-adac-5a28433fba54.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c1/39/c1398ba3-09d0-4eca-adac-5a28433fba54.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/45/32/4532e761-c892-4b14-92ee-2fc04523dad5.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/45/32/4532e761-c892-4b14-92ee-2fc04523dad5.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/e9/11/e911d1da-569a-437a-88e6-70cc0aabf33f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e9/11/e911d1da-569a-437a-88e6-70cc0aabf33f.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/08/35/0835462d-e1f2-4d3b-9b4d-ad63941e9afd.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/08/35/0835462d-e1f2-4d3b-9b4d-ad63941e9afd.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/d1/0a/d10a5ceb-fc18-46bf-964e-240ded99d8f0.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d1/0a/d10a5ceb-fc18-46bf-964e-240ded99d8f0.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/68/8a/688a4894-100d-46d3-8997-1381ae2f23d2.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/68/8a/688a4894-100d-46d3-8997-1381ae2f23d2.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
+      "details": {
+        "description": "Master the art of starfighter combat in the authentic piloting experience STAR WARS: Squadrons. Buckle up and feel the adrenaline of first-person, multiplayer space dogfights alongside your squadron. Pilots who enlist will step into the cockpits of starfighters from both the New Republic and Imperial fleets and fight in strategic 5v5 space battles. Modify your starfighter, and adjust the composition of your squadron to suit varying playstyles and crush the opposition. Pilots will triumph as a team and complete tactical objectives across known and never-before-seen battlefields, including the gas giant of Yavin Prime and the shattered moon of Galitan. Take control of starfighters such as the X-wing and TIE fighter. Customize loadouts and cosmetics. Divert power between weapons, shields, and engines while immersing yourself in the cockpit. In addition, players will have the option to play the entirety of the game in virtual reality (VR)!\nLive your STAR WARS pilot fantasy.\nThe cockpit is your home. Use its dashboards to your advantage and – with just a thin hull of metal and glass between you and the perils of space – feel the intensity of combat from a first-person perspective. Take off in thrilling multiplayer modes and a unique single-player STAR WARS story. Immerse yourself in the pilot’s seat completely with the option to play the entirety of STAR WARS: Squadrons in VR.",
+        "game_features": [
+          "STAR WARS single-player story",
+          "Learn what it means to be a pilot after the events of Return of the Jedi. Seen from alternating perspectives between 2 factions, iconic and emerging leaders on both sides are battling for the galaxy. The New Republic fights for freedom. The Empire demands order. We need you to join the galaxy’s finest.",
+          "All wings report in",
+          "Plan skirmishes with your squadron in the briefing room before taking off to the evolving battlefields across the galaxy. Compete in intense 5v5 multiplayer dogfights, or unite with your squadron to tip the scales in monumental fleet battles. Together, you’re the galaxy’s finest.",
+          "Master legendary starfighters",
+          "Take control of different classes of starfighters from both the New Republic and Imperial fleets – including the agile A-wing and the devastating TIE bomber. Modify your ship, divert the power between its systems, and destroy your opponents in strategic space dogfights.",
+          "The mission is clear",
+          "STAR WARS: Squadrons is a fully self-contained experience from day one, where you earn rewards through play. Climb the ranks and unlock new components like weapons, hulls, engines, shields, and cosmetic items in a clear path for progression that keeps gameplay fresh and engaging."
+        ],
+        "repack_features": [
+          "Based on Star.Wars.Squadrons-voices38 P2P release: voices38-star.wars.squadrons.iso (33,086,044,160 bytes)",
+          "voices38 crack with anadius Origin-emu applied over",
+          "Game version: v1.0.10.39591. Pre-order Edition Content DLC doesn’t work",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded. “Multiplayer” files left intact, as several Frostbite-powered games before had issues mid-game with that data ripped",
+          "Significantly smaller archive size (compressed from 30.8 GB to 20.7 GB)",
+          "Installation takes 7-20 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 31.2 GB",
+          "Language can be changed in “anadius.cfg”",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
+    },
+    {
+      "id": "hela-of-mice-magic",
+      "title": "Hela: of Mice & Magic – v1.2.0.28766",
+      "source_url": "https://fitgirl-repacks.site/hela-of-mice-magic/",
+      "image_url": "https://i6.imageban.ru/out/2026/12/18/f0e90562c3952abcc297a62fa3862c32.jpg",
+      "post_date": "2026-12-18T02:58:49+03:00",
+      "genres": [
+        "Exploration",
+        "Third-person",
+        "3D"
+      ],
+      "repack_size": "N/A"
+    },
     {
       "id": "marvels-midnight-suns",
       "title": "Marvel’s Midnight Suns: Legendary Edition – Build CL-1335213 (Denuvoless) + 8 DLCs/Bonuses",
@@ -121047,82 +121149,6 @@
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: 11.5 GB",
           "Language can be changed in game settings",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
-    },
-    {
-      "id": "star-wars-squadrons",
-      "title": "STAR WARS: Squadrons – v1.0.10.39591",
-      "source_url": "https://fitgirl-repacks.site/star-wars-squadrons/",
-      "image_url": "https://i4.imageban.ru/out/2025/11/16/88f4c2f99d0eaa2ee50019e2d2c964fa.jpg",
-      "post_date": "2025-11-16T13:55:14+03:00",
-      "genres": [
-        "Action",
-        "First-person",
-        "3D"
-      ],
-      "repack_size": "20.7 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/c1/39/c1398ba3-09d0-4eca-adac-5a28433fba54.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/c1/39/c1398ba3-09d0-4eca-adac-5a28433fba54.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/45/32/4532e761-c892-4b14-92ee-2fc04523dad5.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/45/32/4532e761-c892-4b14-92ee-2fc04523dad5.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/e9/11/e911d1da-569a-437a-88e6-70cc0aabf33f.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/e9/11/e911d1da-569a-437a-88e6-70cc0aabf33f.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/08/35/0835462d-e1f2-4d3b-9b4d-ad63941e9afd.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/08/35/0835462d-e1f2-4d3b-9b4d-ad63941e9afd.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/d1/0a/d10a5ceb-fc18-46bf-964e-240ded99d8f0.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/d1/0a/d10a5ceb-fc18-46bf-964e-240ded99d8f0.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/68/8a/688a4894-100d-46d3-8997-1381ae2f23d2.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/68/8a/688a4894-100d-46d3-8997-1381ae2f23d2.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
-      "details": {
-        "description": "Master the art of starfighter combat in the authentic piloting experience STAR WARS: Squadrons. Buckle up and feel the adrenaline of first-person, multiplayer space dogfights alongside your squadron. Pilots who enlist will step into the cockpits of starfighters from both the New Republic and Imperial fleets and fight in strategic 5v5 space battles. Modify your starfighter, and adjust the composition of your squadron to suit varying playstyles and crush the opposition. Pilots will triumph as a team and complete tactical objectives across known and never-before-seen battlefields, including the gas giant of Yavin Prime and the shattered moon of Galitan. Take control of starfighters such as the X-wing and TIE fighter. Customize loadouts and cosmetics. Divert power between weapons, shields, and engines while immersing yourself in the cockpit. In addition, players will have the option to play the entirety of the game in virtual reality (VR)!\nLive your STAR WARS pilot fantasy.\nThe cockpit is your home. Use its dashboards to your advantage and – with just a thin hull of metal and glass between you and the perils of space – feel the intensity of combat from a first-person perspective. Take off in thrilling multiplayer modes and a unique single-player STAR WARS story. Immerse yourself in the pilot’s seat completely with the option to play the entirety of STAR WARS: Squadrons in VR.",
-        "game_features": [
-          "STAR WARS single-player story",
-          "Learn what it means to be a pilot after the events of Return of the Jedi. Seen from alternating perspectives between 2 factions, iconic and emerging leaders on both sides are battling for the galaxy. The New Republic fights for freedom. The Empire demands order. We need you to join the galaxy’s finest.",
-          "All wings report in",
-          "Plan skirmishes with your squadron in the briefing room before taking off to the evolving battlefields across the galaxy. Compete in intense 5v5 multiplayer dogfights, or unite with your squadron to tip the scales in monumental fleet battles. Together, you’re the galaxy’s finest.",
-          "Master legendary starfighters",
-          "Take control of different classes of starfighters from both the New Republic and Imperial fleets – including the agile A-wing and the devastating TIE bomber. Modify your ship, divert the power between its systems, and destroy your opponents in strategic space dogfights.",
-          "The mission is clear",
-          "STAR WARS: Squadrons is a fully self-contained experience from day one, where you earn rewards through play. Climb the ranks and unlock new components like weapons, hulls, engines, shields, and cosmetic items in a clear path for progression that keeps gameplay fresh and engaging."
-        ],
-        "repack_features": [
-          "Based on Star.Wars.Squadrons-voices38 P2P release: voices38-star.wars.squadrons.iso (33,086,044,160 bytes)",
-          "voices38 crack with anadius Origin-emu applied over",
-          "Game version: v1.0.10.39591. Pre-order Edition Content DLC doesn’t work",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded. “Multiplayer” files left intact, as several Frostbite-powered games before had issues mid-game with that data ripped",
-          "Significantly smaller archive size (compressed from 30.8 GB to 20.7 GB)",
-          "Installation takes 7-20 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 31.2 GB",
-          "Language can be changed in “anadius.cfg”",
-          "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },

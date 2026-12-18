@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-18T22:54:49.824023+00:00",
+  "generated_at": "2026-12-18T22:55:40.409561+00:00",
   "source_pages": 833,
   "last_full_scan_at": "2026-12-18T16:12:19.123996+00:00",
   "games": [
@@ -16,7 +16,59 @@
         "Top-down",
         "3D"
       ],
-      "repack_size": "2.3 GB"
+      "repack_size": "2.3 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/97/4b/974ba913-833a-4e17-a0e3-72c64ce9d39a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/97/4b/974ba913-833a-4e17-a0e3-72c64ce9d39a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/31/79/3179aca2-aebc-4718-bfad-097e25f7e065.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/31/79/3179aca2-aebc-4718-bfad-097e25f7e065.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/80/82/80825a25-4196-405a-a1fc-5b5b950da9f6.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/80/82/80825a25-4196-405a-a1fc-5b5b950da9f6.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/67/58/6758fb90-fea1-4bee-8c17-4aabb67574d7.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/67/58/6758fb90-fea1-4bee-8c17-4aabb67574d7.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/5a/87/5a873ece-3178-474b-97ee-10b226061cd3.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/5a/87/5a873ece-3178-474b-97ee-10b226061cd3.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/9c/7c/9c7c3f61-ee6d-4b8a-a02c-1537e6b12bb1.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/9c/7c/9c7c3f61-ee6d-4b8a-a02c-1537e6b12bb1.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-18T22:55:40.408888+00:00",
+      "details": {
+        "description": "“Jyoka” is a castle town building strategy game set in 16th-century Sengoku-era Japan.\nChoose a territory from across Japan to serve as the heart of your castle town, employ capable vassals, gather domain resources, and construct various buildings and fields.\nBy granting land (rice paddies) to your vassals, you impose duties of labor and military service, forging a master-servant bond.\nYour town begins under attack by wildlife and bandits, requiring you to defend it against invasions by neighboring lords and regional daimyo using fences, moats, stone walls, turrets, and keep structures.\nOnce your domain stabilizes, turn the tide and launch siege battles against enemy castles.\nCapture all 70+ enemy castles modeled after real historical fortresses to achieve the unification of Japan.\nThis game is a city-building strategy game that seamlessly integrates these three phases.\nYou can finely adjust the game difficulty; lower the enemy aggressiveness to focus on town building, or increase it to face frequent raids and invasions.\nOnce your domain is stabilized, you can invade neighboring provinces and rule other lands by capturing enemy castles.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Jyoka.Castle.town-TENOKE ISO release: tenoke-jyoka.castle.town.iso (4,371,664,896 bytes)",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 4.1 to 2.3 GB)",
+          "Installation takes 3-10 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 3.8 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 3 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-18T22:55:40.408888+00:00"
     },
     {
       "id": "carpet-daddy",

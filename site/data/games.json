@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-18T03:14:59.399855+00:00",
+  "generated_at": "2026-12-18T03:16:00.204203+00:00",
   "source_pages": 833,
   "last_full_scan_at": "2026-12-10T00:50:21.544219+00:00",
   "games": [
@@ -15,7 +15,58 @@
         "First-person",
         "3D"
       ],
-      "repack_size": "546 MB"
+      "repack_size": "546 MB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/c0/92/c092804e-df62-4b1c-be7c-837e7cf2c02c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c0/92/c092804e-df62-4b1c-be7c-837e7cf2c02c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/8c/cd/8ccd251b-4289-46ae-b9ea-71d5a053774c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/8c/cd/8ccd251b-4289-46ae-b9ea-71d5a053774c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ff/c4/ffc43252-2b41-48be-8f0e-96a2187ce479.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ff/c4/ffc43252-2b41-48be-8f0e-96a2187ce479.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/7e/ba/7ebab419-4e1e-4f41-9c6a-8d9fc77888f8.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/7e/ba/7ebab419-4e1e-4f41-9c6a-8d9fc77888f8.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/e7/8a/e78acaa6-5820-4f1e-9e27-e79983a001a2.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e7/8a/e78acaa6-5820-4f1e-9e27-e79983a001a2.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/2c/8d/2c8d06a5-3bea-402e-9ac4-8bb1c513e61b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/2c/8d/2c8d06a5-3bea-402e-9ac4-8bb1c513e61b.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-18T03:16:00.201660+00:00",
+      "details": {
+        "description": "Carpet Daddy\nis a first-person carpet cleaning simulator where you take on\ncontracts across nine locations\n. Move the furniture, treat the stains and extract the dirt. Watch the foam and dirty water disappear under the head.\nJobs range from a terraced house to a whole primary school. Shift tables in the pub, follow muddy tracks through student halls and clean around the classroom desks. You can\nsave partway through a job\nand carry on later.\nMove the furniture\nto make room for your tools! Put it all back at the end for a better rating!\nIn\nRelaxed\nmode, a vacuum, a spotter and an extractor are all you need.\nRealism\nadds pre-spray and a powered brush.\nVacuum\nup loose grit, crumbs and popcorn before you wet the carpet.\nSpot-treat\nindividual spills with reactive chemicals.\nPre-spray\nthe carpet to help lift the stuck-in dirt from the fibres.\nAgitate\nthe carpet with the CRB Agitator to work the treatment into the fibres.\nExtract\nthe dirty water. Overlap each pass to catch that thin line of dirt between stripes.\nWhen the credits roll, vacuum spilled popcorn from the aisles, then switch to the\nhand extractor\nfor the seat cushions and the stairs to the projection room.\nBack at the workshop, take bookings on the phone and spend your earnings on attachments. For big rooms, fit an extractor head that cleans a\n50% wider strip\n. A\nstronger vacuum motor\npicks up debris from further away.\nLook out for miniature tools hidden around the rooms you clean. Each one unlocks a matching skin for the full-sized tool.\nPlay your own music while you clean.\nOpen the tablet’s Music tab, choose Web player and find a track in the built-in browser. Put the tablet away and the radio keeps playing. Pick it up and take it into the next room.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Carpet.Daddy-TENOKE ISO release: tenoke-carpet.daddy.iso (1,860,681,728 bytes)",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 1.7 GB to 546 MB)",
+          "Installation takes 1-2 minutes",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 1.7 GB",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-18T03:16:00.201660+00:00"
     },
     {
       "id": "star-wars-squadrons",
@@ -104,7 +155,77 @@
         "Third-person",
         "3D"
       ],
-      "repack_size": "N/A"
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/96/7a/967a4e94-a9db-4507-83d0-e0e2d87646a2.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/96/7a/967a4e94-a9db-4507-83d0-e0e2d87646a2.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/e3/6f/e36f2859-5e4e-473b-a621-bff56ed291ce.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e3/6f/e36f2859-5e4e-473b-a621-bff56ed291ce.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/fe/93/fe9376da-638d-4a98-9d4a-5f797db333cd.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/fe/93/fe9376da-638d-4a98-9d4a-5f797db333cd.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/96/1b/961b8bcf-f683-4614-8765-ff73611df330.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/96/1b/961b8bcf-f683-4614-8765-ff73611df330.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/40/8d/408da74d-1832-4067-ad59-6f923a0ea420.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/40/8d/408da74d-1832-4067-ad59-6f923a0ea420.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b0/00/b0004432-173a-4a49-9937-14d53fee39f8.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b0/00/b0004432-173a-4a49-9937-14d53fee39f8.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-18T03:16:00.201660+00:00",
+      "details": {
+        "description": "When the old can no longer protect the land, the small must learn to carry the tune.\nFor as long as anyone can remember, a kind witch has cared for the forest and the creatures who call it home. But now, the world is beginning to fall out of harmony—and the witch who has always protected it is growing ill.\nHer smallest familiars must venture beyond the shelter of home and learn to carry the responsibility that once belonged to her. Though she cannot join them, her magic is never far away—a gentle hand, ready to lift them back to safety.\nPlaying as a brave little mouse, you’ll journey through a vast world shaped by the beauty and wonder of Swedish nature, helping those you meet and restoring harmony one act of kindness at a time.\nHela: of Mice & Magic is a heartfelt 3D open-world adventure about care, courage, and discovering how much even the smallest among us can do. Explore alone or share the journey with friends in local split-screen and online co-op.\nCarry Her Kindness Into the Wild\nThe witch has spent her life caring for the world around her. Now, it is your turn to care for her and to continue the work she can no longer carry alone.\nGather ingredients, brew magical potions, solve environmental puzzles, and lend a helping paw to animals and communities throughout the land. Each small act brings you closer to restoring its harmony and helping the witch who has long cared for you and all the forest’s inhabitants.\nSee the World Through Tiny Eyes\nTravel through a lovingly crafted playground inspired by the landscapes of Northern Sweden, from rugged mountain trails and magical forests to tranquil lakes and misty wetlands.\nTo a mouse, even familiar places become enormous. Everyday objects transform into obstacles, opportunities, and unexpected playgrounds, while hidden paths and story fragments reward those who stop, listen, and look a little closer.\nGlide through the air, climb to new heights, experiment with the world around you, and find your own way through an adventure filled with quiet wonder.\nShare the Journey\nSome adventures are meant to be shared. Experience the full adventure solo, with a friend in local split-screen, or in online co-op for up to four players.\nWork together to explore the landscape, overcome challenges, and discover playful solutions. When you play solo, the Shade System lets you create magical copies of yourself to assist with puzzles and interact with the world, ensuring that every part of the journey remains open to you.\nMeet Froggy\nYour magical Froggy backpack is more than a useful tool, it is your constant companion on the road ahead.\nUse Froggy to leap, swing, glide, gather resources, interact with the environment, and solve puzzles. As your journey continues, you’ll discover new ways for Froggy to help you reach hidden places and navigate a world built for curiosity.",
+        "game_features": [
+          ":",
+          "Explore & Discover:",
+          "Traverse an expansive, lovingly crafted region inspired by Northern Sweden, full of magical forests, tranquil lakes, and misty wetlands.",
+          "Play Your Way:",
+          "Experience the journey solo, with a friend in local split-screen co-op, or in online co-op for up to four players. However you choose to play, explore freely and progress at your own pace.",
+          "Creative Puzzle Solving:",
+          "Use creative thinking, cooperation, and the special properties of your remedies to solve playful challenges woven seamlessly into the world.",
+          "Relaxed Adventure:",
+          "Uncover heartfelt stories that invite you to rediscover the joy of exploration in a world built around small moments, kindness, and wonder.",
+          "Magical Backpack:",
+          "Use your trusty Froggy backpack to interact with the world, collect resources, and solve puzzles.",
+          "Living Playground:",
+          "Step into a world designed for playful exploration, full of interactive objects, winding paths, and challenges that reward curiosity.",
+          "Realistic Physics:",
+          "Experiment with objects governed by realistic physics, opening up a whole range of creative new ways to overcome challenges and solve puzzles."
+        ],
+        "repack_features": [
+          "Based on Hela.of.Mice.and.Magic-RUNE ISO release: rune-hela.of.mice.and.magic.iso (11,246,108,672 bytes)",
+          "Game version: v1.2.0.28766",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of 4K videos",
+          "Significantly smaller archive size (compressed from 10.5 to 6.9/7.7 GB)",
+          "Installation takes 3-11 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 10.6 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-18T03:16:00.201660+00:00"
     },
     {
       "id": "marvels-midnight-suns",

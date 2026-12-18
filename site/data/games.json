@@ -1,9 +1,23 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-18T16:12:19.123996+00:00",
+  "generated_at": "2026-12-18T22:54:49.824023+00:00",
   "source_pages": 833,
   "last_full_scan_at": "2026-12-18T16:12:19.123996+00:00",
   "games": [
+    {
+      "id": "jyoka-castle-town",
+      "title": "Jyoka: Castle Town",
+      "source_url": "https://fitgirl-repacks.site/jyoka-castle-town/",
+      "image_url": "https://i8.imageban.ru/out/2026/12/18/d025f05021917dcfd7411185bc7d4ac2.jpg",
+      "post_date": "2026-12-19T01:51:36+03:00",
+      "genres": [
+        "Managerial",
+        "Strategy",
+        "Top-down",
+        "3D"
+      ],
+      "repack_size": "2.3 GB"
+    },
     {
       "id": "carpet-daddy",
       "title": "Carpet Daddy",

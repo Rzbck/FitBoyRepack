@@ -1,9 +1,23 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-19T16:12:55.139038+00:00",
+  "generated_at": "2026-12-19T18:46:26.365524+00:00",
   "source_pages": 833,
   "last_full_scan_at": "2026-12-19T16:12:55.139038+00:00",
   "games": [
+    {
+      "id": "handmancers",
+      "title": "Handmancers – v1.0.1",
+      "source_url": "https://fitgirl-repacks.site/handmancers/",
+      "image_url": "https://i7.imageban.ru/out/2026/12/19/d5a47f2880bb60cedc914bb0deb3a46f.jpg",
+      "post_date": "2026-12-19T21:33:15+03:00",
+      "genres": [
+        "Card game",
+        "First-person",
+        "3D",
+        "Turn-based"
+      ],
+      "repack_size": "1.2 GB"
+    },
     {
       "id": "battlefield-1-digital-deluxe-edition-update-3-3-dlc",
       "title": "Battlefield 1 – Build 27067632 (Denuvoless)",

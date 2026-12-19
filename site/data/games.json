@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-19T18:46:26.365524+00:00",
+  "generated_at": "2026-12-19T18:47:35.229476+00:00",
   "source_pages": 833,
   "last_full_scan_at": "2026-12-19T16:12:55.139038+00:00",
   "games": [
@@ -16,7 +16,59 @@
         "3D",
         "Turn-based"
       ],
-      "repack_size": "1.2 GB"
+      "repack_size": "1.2 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/f8/f7/f8f73fab-9ad7-4bc5-b8e7-7eb9472af39c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/f8/f7/f8f73fab-9ad7-4bc5-b8e7-7eb9472af39c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/05/80/05804825-1763-43b2-b1e1-706b1d4a48c3.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/05/80/05804825-1763-43b2-b1e1-706b1d4a48c3.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/3b/11/3b11a187-b4e0-4450-8ed3-f56a50c9204c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/3b/11/3b11a187-b4e0-4450-8ed3-f56a50c9204c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/c1/a0/c1a0bac1-6850-41f3-b4d8-828ad1a0be85.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c1/a0/c1a0bac1-6850-41f3-b4d8-828ad1a0be85.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/7d/3e/7d3eff84-e20e-4f9f-b157-0fd8461730b8.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/7d/3e/7d3eff84-e20e-4f9f-b157-0fd8461730b8.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/92/81/9281f31c-5c76-46b5-ad04-cf093bc59105.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/92/81/9281f31c-5c76-46b5-ad04-cf093bc59105.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-19T18:47:35.228040+00:00",
+      "details": {
+        "description": "Powerful plays tire your fingers. Heavy moves raise cramps that limit options until you recover, turning every play into a tradeoff: burst the boss down now, or conserve for a longer fight. Corruption creeps across the map, tempting you with potent rewards while it twists the dangers you face. Choose artifacts, shape your hand, and push deeper into the map where the rules stay simple, but the choices never are.\nPure Rock, Paper, Scissors Combat\nCombat is built around immediate, clear choices: pick a Sign, punish the right target, and capitalize on mistakes. Bait and counter – it’s Rock, Paper, Scissors elevated into tense, combo-driven duels.\nBuild Your Hand\nCards change how Signs behave and interact. Collect, upgrade, and combine cards to craft a hand that solves the problems enemies throw at you. Each upgrade brings you closer to greatness.\nMind Your Moves\nBig moves hurt your fingers. Every heavy play increases cramps and reduces options until you recover, forcing decisions: spend big for a win now, or pace yourself for survival.\nMagic at Your Fingertips\nCorruption offers massive boons at a cost, and artifacts bend the rules in unexpected ways. Be smart about what power to grab – and when it’s best to resist the temptation altogether.\nKey Features:\nRock, Paper, Scissor Combat.\nSimple rules, where each Sign counters another, forming the core of every encounter and shaping all deck and strategy decisions\nFirst Person Deckbuilder Roguelike.\nExperience the tactical depth of a deckbuilder as a duelist, not a person slamming cards on the table\nCustomize Your Hand.\nEach card can have up to three modifiers. Combine it right and turn your gestures into nukes\nPlay in Style.\nPick your faction and solidify your play style: deliver heavy damage with Scissors, play defensively with Rock or stuck buffs with Paper\nReach Into Corruption.\nCorruption disrupts the game, bringing the fourth unbeatable element to the table. This power comes with a hefty price though\nEternity is at your fingertips. Can your hands handle it?",
+        "game_features": [],
+        "repack_features": [
+          "Based on Handmancers-TENOKE ISO release: tenoke-handmancers.iso (8,209,766,400 bytes)",
+          "Game version: v1.0.1",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 7.6 to 1.2 GB)",
+          "Installation takes 1-2 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 7.6 GB",
+          "Language can be changed in game settings",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-19T18:47:35.228040+00:00"
     },
     {
       "id": "battlefield-1-digital-deluxe-edition-update-3-3-dlc",

@@ -1,9 +1,22 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-19T21:16:31.722409+00:00",
+  "generated_at": "2026-12-19T22:49:35.135703+00:00",
   "source_pages": 834,
   "last_full_scan_at": "2026-12-19T16:12:55.139038+00:00",
   "games": [
+    {
+      "id": "funeral-for-the-sun",
+      "title": "Funeral for the Sun + Bonus OST",
+      "source_url": "https://fitgirl-repacks.site/funeral-for-the-sun/",
+      "image_url": "https://i7.imageban.ru/out/2026/12/20/fd88c832d59398ce77547188fca0cfd0.jpg",
+      "post_date": "2026-12-20T01:36:25+03:00",
+      "genres": [
+        "Adventure",
+        "Side",
+        "2D"
+      ],
+      "repack_size": "769 MB"
+    },
     {
       "id": "star-wars-battlefront-2015",
       "title": "STAR WARS: Battlefront (2015) – v1.16.9047 (Denuvoless) + 2 Bonus OSTs",

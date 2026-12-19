@@ -1,9 +1,77 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-18T22:55:40.409561+00:00",
+  "generated_at": "2026-12-19T02:15:46.723159+00:00",
   "source_pages": 833,
   "last_full_scan_at": "2026-12-18T16:12:19.123996+00:00",
   "games": [
+    {
+      "id": "battlefield-1-digital-deluxe-edition-update-3-3-dlc",
+      "title": "Battlefield 1 – Build 27067632 (Denuvoless)",
+      "source_url": "https://fitgirl-repacks.site/battlefield-1-digital-deluxe-edition-update-3-3-dlc/",
+      "image_url": "https://i2.imageban.ru/out/2026/12/19/ab75063a042875384c81cc2204e1a34a.jpg",
+      "post_date": "2026-12-19T04:30:39+03:00",
+      "genres": [
+        "Action",
+        "Shooter",
+        "World War I",
+        "First-person",
+        "3D"
+      ],
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/c3/50/c350bc0f-fba8-46b1-bb9c-289736a2029a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c3/50/c350bc0f-fba8-46b1-bb9c-289736a2029a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/84/9a/849ad344-1c49-4455-95e5-514a4e7c84a2.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/84/9a/849ad344-1c49-4455-95e5-514a4e7c84a2.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ae/85/ae85b312-3010-496d-8538-10c57973ca55.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ae/85/ae85b312-3010-496d-8538-10c57973ca55.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/dc/dc/dcdc629d-44c6-475d-98d1-0438f1cd276e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/dc/dc/dcdc629d-44c6-475d-98d1-0438f1cd276e.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/7e/53/7e5337ef-ae3d-400f-a0f3-648dfcebe058.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/7e/53/7e5337ef-ae3d-400f-a0f3-648dfcebe058.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ac/20/ac2064b2-77b5-483d-9fcd-719d9a0d336a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ac/20/ac2064b2-77b5-483d-9fcd-719d9a0d336a.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T12:02:52.604518+00:00",
+      "details": {
+        "description": "Battlefield™ 1 takes you back to The Great War, WW1, where new technology and worldwide conflict changed the face of warfare forever. Take part in every battle, control every massive vehicle, and execute every maneuver that turns an entire fight around. The whole world is at war – see what’s beyond the trenches.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Battlefield.1-CPY ISO release: cpy-bf1.iso (53,669,455,872 bytes)",
+          "Red Baron Pack, Lawrence of Arabia Pack & 3 Vehicle Skins DLCs included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "Trial Mode executable ripped (useless in pirated copy), NOTHING re-encoded",
+          "Selective Download feature: you can skip downloading and installing of multiplayer files – they are useful only if you install this repack into your Origin as a backup",
+          "Significantly smaller archive size (compressed from 50 to 16.6/25.8 GB, depending on selected components)",
+          "Installation takes from 30 minutes up to 2 hours (depending on your system and selected components)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 31 GB (SP) / 50 GB (SP+MP), up to 82 GB during installation",
+          "Use “Language Selector.exe” in game root to change the game language",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T12:02:52.604518+00:00"
+    },
     {
       "id": "jyoka-castle-town",
       "title": "Jyoka: Castle Town",
@@ -514976,74 +515044,6 @@
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: 6 GB",
           "Use “Language Selector.exe” in game root to change the game language"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T12:02:52.604518+00:00"
-    },
-    {
-      "id": "battlefield-1-digital-deluxe-edition-update-3-3-dlc",
-      "title": "Battlefield 1: Digital Deluxe Edition – Update 3 + 3 DLC",
-      "source_url": "https://fitgirl-repacks.site/battlefield-1-digital-deluxe-edition-update-3-3-dlc/",
-      "image_url": "https://i90.fastpic.ru/big/2017/0208/14/abb89697de54205eb407eb818f244014.jpg",
-      "post_date": "2017-02-08T07:38:39+03:00",
-      "genres": [
-        "Action",
-        "Shooter",
-        "World War I",
-        "First-person",
-        "3D"
-      ],
-      "repack_size": "N/A",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/c3/50/c350bc0f-fba8-46b1-bb9c-289736a2029a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/c3/50/c350bc0f-fba8-46b1-bb9c-289736a2029a.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/84/9a/849ad344-1c49-4455-95e5-514a4e7c84a2.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/84/9a/849ad344-1c49-4455-95e5-514a4e7c84a2.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/ae/85/ae85b312-3010-496d-8538-10c57973ca55.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/ae/85/ae85b312-3010-496d-8538-10c57973ca55.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/dc/dc/dcdc629d-44c6-475d-98d1-0438f1cd276e.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/dc/dc/dcdc629d-44c6-475d-98d1-0438f1cd276e.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/7e/53/7e5337ef-ae3d-400f-a0f3-648dfcebe058.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/7e/53/7e5337ef-ae3d-400f-a0f3-648dfcebe058.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/ac/20/ac2064b2-77b5-483d-9fcd-719d9a0d336a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/ac/20/ac2064b2-77b5-483d-9fcd-719d9a0d336a.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T12:02:52.604518+00:00",
-      "details": {
-        "description": "Battlefield™ 1 takes you back to The Great War, WW1, where new technology and worldwide conflict changed the face of warfare forever. Take part in every battle, control every massive vehicle, and execute every maneuver that turns an entire fight around. The whole world is at war – see what’s beyond the trenches.",
-        "game_features": [],
-        "repack_features": [
-          "Based on Battlefield.1-CPY ISO release: cpy-bf1.iso (53,669,455,872 bytes)",
-          "Red Baron Pack, Lawrence of Arabia Pack & 3 Vehicle Skins DLCs included and activated",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "Trial Mode executable ripped (useless in pirated copy), NOTHING re-encoded",
-          "Selective Download feature: you can skip downloading and installing of multiplayer files – they are useful only if you install this repack into your Origin as a backup",
-          "Significantly smaller archive size (compressed from 50 to 16.6/25.8 GB, depending on selected components)",
-          "Installation takes from 30 minutes up to 2 hours (depending on your system and selected components)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 31 GB (SP) / 50 GB (SP+MP), up to 82 GB during installation",
-          "Use “Language Selector.exe” in game root to change the game language",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },
       "details_version": 1,

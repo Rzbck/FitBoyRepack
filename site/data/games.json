@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-19T22:49:35.135703+00:00",
+  "generated_at": "2026-12-19T22:50:40.746189+00:00",
   "source_pages": 834,
   "last_full_scan_at": "2026-12-19T16:12:55.139038+00:00",
   "games": [
@@ -15,7 +15,58 @@
         "Side",
         "2D"
       ],
-      "repack_size": "769 MB"
+      "repack_size": "769 MB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/6b/b5/6bb54d81-8554-4782-96cc-fe4dccef5293.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/6b/b5/6bb54d81-8554-4782-96cc-fe4dccef5293.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/96/71/9671b46b-cc67-4f2f-a32f-d5731779dced.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/96/71/9671b46b-cc67-4f2f-a32f-d5731779dced.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/84/1c/841c6c1d-4b71-4fec-a2c7-1bb93fd84234.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/84/1c/841c6c1d-4b71-4fec-a2c7-1bb93fd84234.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/52/c1/52c165dd-294f-4a8c-8561-1d2bb85acd46.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/52/c1/52c165dd-294f-4a8c-8561-1d2bb85acd46.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ba/f1/baf11f63-ebf8-41aa-ba9d-f377fd4af44c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ba/f1/baf11f63-ebf8-41aa-ba9d-f377fd4af44c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a3/0d/a30d1ded-b706-454a-a177-ff4987a4e25e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a3/0d/a30d1ded-b706-454a-a177-ff4987a4e25e.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-19T22:50:40.744258+00:00",
+      "details": {
+        "description": "How do 700 people vanish in a single night?\nThe official story says that a fire had destroyed the town, along with all but one of the town’s 724 residents.\nThe official story is false.\nYou’ll search the ashes of the town, and travel through its past to find out what really happened.\nFuneral for the Sun is an 8 hour long detective game rooted in Latin American history that lets you travel back in time and deduce secrets beyond your wildest imaginations.\nExplore 400 years of history\n70+ memories cling to the ashes of Cerro Milagroso. Each one of them is but a small part of a much larger tapestry.\nValidate your findings\nBuild out your web of connections, one clue at a time.\nAssign each character their correct name.\nEstablish relationships in a web of connections.\nSometimes a character’s appearance changes over different parts of their life. Combine portraits together when they represent the same person.\nOver 100+ Portraits to find!\nSOMETHING SLUMBERS UNDERNEATH THE TOWN",
+        "game_features": [],
+        "repack_features": [
+          "Based on Funeral.for.the.Sun-TENOKE ISO release: tenoke-funeral.for.the.sun.iso (3,598,956,544 bytes)",
+          "Bonus OST is included by default",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 3.4 GB to 769 MB)",
+          "Installation takes less than a minute",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 3.4 GB",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-19T22:50:40.744258+00:00"
     },
     {
       "id": "star-wars-battlefront-2015",

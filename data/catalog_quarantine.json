@@ -2615,6 +2615,16 @@
       "action": "excluded-new"
     },
     {
+      "id": "star-wars-battlefront-repack-updated",
+      "title": "STAR WARS: Battlefront Repack Updated",
+      "source_url": "https://fitgirl-repacks.site/star-wars-battlefront-repack-updated/",
+      "classification": "non_game",
+      "reason": "repack-update-post",
+      "score": 0,
+      "signals": [],
+      "action": "excluded-new"
+    },
+    {
       "id": "star-wars-galactic-racer-repack-updated",
       "title": "STAR WARS: Galactic Racer Repack Updated",
       "source_url": "https://fitgirl-repacks.site/star-wars-galactic-racer-repack-updated/",

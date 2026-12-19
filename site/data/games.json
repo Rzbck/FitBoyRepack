@@ -1,9 +1,80 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-19T18:47:35.229476+00:00",
-  "source_pages": 833,
+  "generated_at": "2026-12-19T21:16:31.722409+00:00",
+  "source_pages": 834,
   "last_full_scan_at": "2026-12-19T16:12:55.139038+00:00",
   "games": [
+    {
+      "id": "star-wars-battlefront-2015",
+      "title": "STAR WARS: Battlefront (2015) – v1.16.9047 (Denuvoless) + 2 Bonus OSTs",
+      "source_url": "https://fitgirl-repacks.site/star-wars-battlefront-2015/",
+      "image_url": "https://i7.imageban.ru/out/2024/05/16/82dafaabe0c95bf7832ea43c966960cd.jpg",
+      "post_date": "2026-12-20T00:01:19+03:00",
+      "genres": [
+        "Action",
+        "Shooter",
+        "Vehicular combat",
+        "First-person",
+        "Third-person",
+        "3D"
+      ],
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/80/28/8028d1eb-f28d-465b-a52b-feaaefd908ff.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/80/28/8028d1eb-f28d-465b-a52b-feaaefd908ff.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b6/4b/b64b17a4-280c-4f62-b114-05a8e86aa6ff.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b6/4b/b64b17a4-280c-4f62-b114-05a8e86aa6ff.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a6/02/a60263a6-ea6d-4279-a5f6-6481468d6cc2.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a6/02/a60263a6-ea6d-4279-a5f6-6481468d6cc2.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/2d/52/2d5263a7-e47c-4845-93ab-cb9e860eccbc.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/2d/52/2d5263a7-e47c-4845-93ab-cb9e860eccbc.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/43/e6/43e65bfd-6e7f-47fe-9ff1-020d75ded554.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/43/e6/43e65bfd-6e7f-47fe-9ff1-020d75ded554.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/4d/18/4d1866d2-8645-4052-a355-74eeaeb6f6ad.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/4d/18/4d1866d2-8645-4052-a355-74eeaeb6f6ad.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:20:19.939330+00:00",
+      "details": {
+        "description": "The Star Wars™ Battlefront™ has everything fans need to live out their Star Wars™ battle fantasies. In addition to the Star Wars Battlefront Deluxe Edition, Rebels and Imperials alike will be able to expand their galaxy with the Star Wars Battlefront Season Pass, which includes 4 expansion packs filled with new content and an exclusive Shoot First emote.\nImmersive and Photorealistic Interactive Entertainment\nVisit classic planets from the original Star Wars trilogy, detailed with an unprecedented amount of realism and sense of authenticity that will transport you to a galaxy far, far away. Experience amazing digital replicas of the original Star Wars movie models, brought to lifelike fidelity by DICE’s use of photogrammetry technology.\nGround-based Combat on a Galactic Scale\nEngage in epic battles on iconic planets including Hoth, Endor, and Tatooine. Also, bring the fight to the previously unexplored planet, Sullust. Command a diverse set of ground-based vehicles including nimble speeder bikes, massive AT-ATs, and more.\nMaster the Battlefront with Iconic Star Wars Characters\nPlay as some of the most memorable characters in the Star Wars universe including Darth Vader and Boba Fett. Encounter a variety of beloved characters from the original trilogy such as C-3PO and R2-D2.\nTake to the Skies in Epic Star Wars Dog Fights\nPilot the Millennium Falcon, X-wings, TIE fighters, and more of your favorite vehicles in exhilarating aerial combat.",
+        "game_features": [],
+        "repack_features": [
+          "Based on STAR.WARS.Battlefront-DELUSIONAL release (with Anadius Origin emu): 52.5 GB",
+          "Game version: v1.0.7.64833; Online-tied DLCs are not available, so it’s not an Ultimate Edition",
+          "Two bonus soundtracks added (335 MB), thanks to NoeRIη!",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "Useless trial game EXE ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of bonus sountracks",
+          "Significantly smaller archive size (compressed from cumulative 52.6 to 25.1/25.4 GB)",
+          "Installation takes 4-12 minutes (depending on your system, mostly on drive speed)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 52.6 GB",
+          "Language can be changed in “anadius.cfg” file, “Language” string; VO language can be change in game settings",
+          "Repack uses ZTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:20:19.939330+00:00"
+    },
     {
       "id": "handmancers",
       "title": "Handmancers – v1.0.1",
@@ -264228,77 +264299,6 @@
           "Repack uses compression library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack",
           "Copy contents of “_Windows 7 Fix” folder to the game root to be able to play on Windows 7"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:20:19.939330+00:00"
-    },
-    {
-      "id": "star-wars-battlefront-2015",
-      "title": "STAR WARS: Battlefront (2015) – v1.0.7.64833 + 2 Bonus OSTs",
-      "source_url": "https://fitgirl-repacks.site/star-wars-battlefront-2015/",
-      "image_url": "https://i7.imageban.ru/out/2024/05/16/82dafaabe0c95bf7832ea43c966960cd.jpg",
-      "post_date": "2024-05-16T01:18:19+03:00",
-      "genres": [
-        "Action",
-        "Shooter",
-        "Vehicular combat",
-        "First-person",
-        "Third-person",
-        "3D"
-      ],
-      "repack_size": "N/A",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/80/28/8028d1eb-f28d-465b-a52b-feaaefd908ff.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/80/28/8028d1eb-f28d-465b-a52b-feaaefd908ff.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/b6/4b/b64b17a4-280c-4f62-b114-05a8e86aa6ff.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/b6/4b/b64b17a4-280c-4f62-b114-05a8e86aa6ff.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/a6/02/a60263a6-ea6d-4279-a5f6-6481468d6cc2.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/a6/02/a60263a6-ea6d-4279-a5f6-6481468d6cc2.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/2d/52/2d5263a7-e47c-4845-93ab-cb9e860eccbc.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/2d/52/2d5263a7-e47c-4845-93ab-cb9e860eccbc.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/43/e6/43e65bfd-6e7f-47fe-9ff1-020d75ded554.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/43/e6/43e65bfd-6e7f-47fe-9ff1-020d75ded554.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/4d/18/4d1866d2-8645-4052-a355-74eeaeb6f6ad.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/4d/18/4d1866d2-8645-4052-a355-74eeaeb6f6ad.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:20:19.939330+00:00",
-      "details": {
-        "description": "The Star Wars™ Battlefront™ has everything fans need to live out their Star Wars™ battle fantasies. In addition to the Star Wars Battlefront Deluxe Edition, Rebels and Imperials alike will be able to expand their galaxy with the Star Wars Battlefront Season Pass, which includes 4 expansion packs filled with new content and an exclusive Shoot First emote.\nImmersive and Photorealistic Interactive Entertainment\nVisit classic planets from the original Star Wars trilogy, detailed with an unprecedented amount of realism and sense of authenticity that will transport you to a galaxy far, far away. Experience amazing digital replicas of the original Star Wars movie models, brought to lifelike fidelity by DICE’s use of photogrammetry technology.\nGround-based Combat on a Galactic Scale\nEngage in epic battles on iconic planets including Hoth, Endor, and Tatooine. Also, bring the fight to the previously unexplored planet, Sullust. Command a diverse set of ground-based vehicles including nimble speeder bikes, massive AT-ATs, and more.\nMaster the Battlefront with Iconic Star Wars Characters\nPlay as some of the most memorable characters in the Star Wars universe including Darth Vader and Boba Fett. Encounter a variety of beloved characters from the original trilogy such as C-3PO and R2-D2.\nTake to the Skies in Epic Star Wars Dog Fights\nPilot the Millennium Falcon, X-wings, TIE fighters, and more of your favorite vehicles in exhilarating aerial combat.",
-        "game_features": [],
-        "repack_features": [
-          "Based on STAR.WARS.Battlefront-DELUSIONAL release (with Anadius Origin emu): 52.5 GB",
-          "Game version: v1.0.7.64833; Online-tied DLCs are not available, so it’s not an Ultimate Edition",
-          "Two bonus soundtracks added (335 MB), thanks to NoeRIη!",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "Useless trial game EXE ripped, NOTHING re-encoded",
-          "Selective Download feature: you may skip downloading and installing of bonus sountracks",
-          "Significantly smaller archive size (compressed from cumulative 52.6 to 25.1/25.4 GB)",
-          "Installation takes 4-12 minutes (depending on your system, mostly on drive speed)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: up to 52.6 GB",
-          "Language can be changed in “anadius.cfg” file, “Language” string; VO language can be change in game settings",
-          "Repack uses ZTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },
       "details_version": 1,

@@ -1,9 +1,22 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-20T20:55:14.873816+00:00",
+  "generated_at": "2026-12-20T22:26:34.866854+00:00",
   "source_pages": 834,
   "last_full_scan_at": "2026-12-20T16:22:09.065667+00:00",
   "games": [
+    {
+      "id": "wonderfall",
+      "title": "Wonderfall: Supporter Edition – v1.0.5 + DLC",
+      "source_url": "https://fitgirl-repacks.site/wonderfall/",
+      "image_url": "https://i2.imageban.ru/out/2026/12/20/cdf97da29d5a827e8031e69d1065b6e2.jpg",
+      "post_date": "2026-12-21T01:03:10+03:00",
+      "genres": [
+        "Adventure",
+        "Third-person",
+        "3D"
+      ],
+      "repack_size": "N/A"
+    },
     {
       "id": "utawarerumono-past-and-present-rediscovered",
       "title": "Utawarerumono: Past and Present Rediscovered – v1.08.353437",

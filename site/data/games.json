@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-20T00:17:25.483723+00:00",
+  "generated_at": "2026-12-20T00:18:40.153351+00:00",
   "source_pages": 834,
   "last_full_scan_at": "2026-12-19T16:12:55.139038+00:00",
   "games": [
@@ -17,7 +17,59 @@
         "2D",
         "Horror"
       ],
-      "repack_size": "1.7 GB"
+      "repack_size": "1.7 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/2f/17/2f17ae33-31cd-4e90-a5a3-e575ceaa3484.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/2f/17/2f17ae33-31cd-4e90-a5a3-e575ceaa3484.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/8b/a9/8ba9a8a4-049e-49d3-80a5-63b8706d5f51.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/8b/a9/8ba9a8a4-049e-49d3-80a5-63b8706d5f51.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/9b/7b/9b7bccaa-e41b-42e2-bb86-1f603c35811a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/9b/7b/9b7bccaa-e41b-42e2-bb86-1f603c35811a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ca/9c/ca9c7a27-b242-48e4-b7be-0d51e4f250a5.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ca/9c/ca9c7a27-b242-48e4-b7be-0d51e4f250a5.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/22/b4/22b4ab77-5109-4f57-af5c-df0c80e15857.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/22/b4/22b4ab77-5109-4f57-af5c-df0c80e15857.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/f0/e2/f0e20a67-9f77-4acf-9955-ff8fb9a310dd.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/f0/e2/f0e20a67-9f77-4acf-9955-ff8fb9a310dd.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-20T00:18:40.151731+00:00",
+      "details": {
+        "description": "The unforgettable horror adventure returns, better than you remember.\nSanitarium™ Enhanced\nis an updated edition of the renowned psychological horror adventure\nSanitarium\n, originally developed by DreamForge Intertainment. First released in 1998 on PC and named Adventure Game of the Year, the timeless point-and-click horror now has full controller support for the first time, quality of life improvements, and never-before-seen bonus materials.\nYou awaken disfigured and amnesiac in a decaying asylum, with no memory of who you are or how you got there. Escaping your cell is only the beginning: each chapter pulls you deeper through a chain of nightmare worlds – a village of deformed children, a town of insectoid mutations, a circus of the grotesque – as you piece together the fractured truth of your own identity.\nFEATURES\nWidescreen resolution now supported during gameplay\nOptional hint mode to help find interactables\nController support and Steam Deck optimizations\nExtras gallery with bonus content, including never-before-seen material from the original development team\nQuality-of-life improvements including optional movement speed toggle\nFixes to legacy bugs and issues",
+        "game_features": [],
+        "repack_features": [
+          "Based on Sanitarium.Enhanced-FCKDRM ISO release: fckdrm-sanitarium.enhanced.iso (2,223,898,624 bytes)",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Slightly smaller archive size (compressed from 2.1 to 1.7 GB)",
+          "Installation takes 1-2 minutes",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 2.6 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-20T00:18:40.151731+00:00"
     },
     {
       "id": "high-on-life-2",

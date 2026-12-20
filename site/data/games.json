@@ -1,9 +1,77 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-20T00:18:40.153351+00:00",
+  "generated_at": "2026-12-20T00:58:46.679224+00:00",
   "source_pages": 834,
   "last_full_scan_at": "2026-12-19T16:12:55.139038+00:00",
   "games": [
+    {
+      "id": "carx-street",
+      "title": "CarX Street: Year One Edition, v1.17.0 + 9 DLCs",
+      "source_url": "https://fitgirl-repacks.site/carx-street/",
+      "image_url": "https://i1.imageban.ru/out/2024/08/31/5a982b0c46804e6883a749bdc52a511c.jpg",
+      "post_date": "2026-12-20T03:30:41+03:00",
+      "genres": [
+        "Racing",
+        "First-person",
+        "Third-person",
+        "3D",
+        "Cars"
+      ],
+      "repack_size": "11.5 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/1a/13/1a13f9d2-2636-4730-8256-a17be00b4475.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/1a/13/1a13f9d2-2636-4730-8256-a17be00b4475.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/50/7b/507b9fe7-89a6-4ae3-9c65-c71c9011e531.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/50/7b/507b9fe7-89a6-4ae3-9c65-c71c9011e531.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/74/29/74292b33-0816-4e0c-8fae-abb9a30071c7.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/74/29/74292b33-0816-4e0c-8fae-abb9a30071c7.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a8/3c/a83c4148-9432-427a-ab26-8479e4239819.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a8/3c/a83c4148-9432-427a-ab26-8479e4239819.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a7/09/a709e696-14dc-468a-8b49-7e64258afa46.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a7/09/a709e696-14dc-468a-8b49-7e64258afa46.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/fb/55/fb556fc1-2bf4-4d07-b8ae-e236617d16da.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/fb/55/fb556fc1-2bf4-4d07-b8ae-e236617d16da.jpg.240p.jpg"
+        }
+      ],
+      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
+      "media_version": 7,
+      "details": {
+        "description": "Street racing, high speeds, and adrenaline-pumping action… All of this is waiting for you in Sunset City. Get behind the wheel of a variety of cars, enjoy extensive tuning options, and feel like a real king of the road.\nYou’ll become part of StreetNET. It is a unique network for underground racers. Earn respect among network members, rise to the elite, and build the car collection of your dreams.\nAn open-world racing game from the creators of CarX Drift Racing Online.\nA large open world filled with diverse activities:\nClub races – challenge the bosses of various clubs across unique districts of the city. Show your skills and rise to the elite by taking on the toughest rivals;\nFreedrift rides – get maximum drift points in city parking lots by showing your skills in creating impressive and complex drift combos;\nDrift races – aim for the highest drift points on scenic serpentine roads. These winding tracks offer the perfect environment to sharpen your drift skills and push your limits;\nSprint races – take part in high-speed sprint races through the city’s densely populated districts. Compete against time and other racers to achieve the best results in each race;\nLeaderboard mode allows players to compete for the top positions in the rankings. Participate in various races and climb the leaderboards. Track your progress, compare results with other players, and strive for the top to earn the most exclusive rewards;\nComplete delivery quests scattered across the city to transport cars and parts, giving you a deeper discovering of Sunset City;\nCity exploration – discover the beauty of Sunset City, by exploring its various locations. Enjoy the open world, finding interesting places that await you around every corner.\nExplore a vast selection of cars available in the game. Build the car of your dreams, whether it’s a precision drifting car or a high-powered sports car. In the world of CarX Street, the possibilities are limitless — make your dreams come true!\nCustomize and tune key aspects of your car to achieve optimal performance. Fine-tune your vehicle’s settings for Drift, Sprint, and Club races to ensure it meets your specific racing needs.\nIncredible customization options for your car. Choose from a wide range of parts to create a unique design. Adjust your car’s color with various paint types. Modify rims, add LED lighting for an extra flair, and personalize the interior with different seat and steering wheel options. Build a car that truly reflects your personal style.\nIncluded DLCs:\nDeluxe Cars\nDLC Sunset Speedway\nDrift Cars\nPure Pulse\nBuild Your Car\nPremium Pass: Stage 1\nMidnight Rush",
+        "game_features": [],
+        "repack_features": [
+          "Based on CarX.Street.Midnight.Rush-RUNE ISO release: rune-carx.street.midnight.rush.iso (18,377,015,296 bytes)",
+          "Game version: v1.15.0; 7 DLCs are included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 17.1 to 11.1 GB)",
+          "Installation takes 5-13 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 21.2 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
+    },
     {
       "id": "sanitarium-enhanced",
       "title": "Sanitarium Enhanced",
@@ -35278,74 +35346,6 @@
           "Installation takes 10-25 minutes (depending on your system)",
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: up to 25.9 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
-    },
-    {
-      "id": "carx-street",
-      "title": "CarX Street: Year One Edition, v1.15.0 + 7 DLCs",
-      "source_url": "https://fitgirl-repacks.site/carx-street/",
-      "image_url": "https://i1.imageban.ru/out/2024/08/31/5a982b0c46804e6883a749bdc52a511c.jpg",
-      "post_date": "2026-09-04T21:20:41+03:00",
-      "genres": [
-        "Racing",
-        "First-person",
-        "Third-person",
-        "3D",
-        "Cars"
-      ],
-      "repack_size": "11.1 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/1a/13/1a13f9d2-2636-4730-8256-a17be00b4475.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/1a/13/1a13f9d2-2636-4730-8256-a17be00b4475.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/50/7b/507b9fe7-89a6-4ae3-9c65-c71c9011e531.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/50/7b/507b9fe7-89a6-4ae3-9c65-c71c9011e531.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/74/29/74292b33-0816-4e0c-8fae-abb9a30071c7.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/74/29/74292b33-0816-4e0c-8fae-abb9a30071c7.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/a8/3c/a83c4148-9432-427a-ab26-8479e4239819.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/a8/3c/a83c4148-9432-427a-ab26-8479e4239819.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/a7/09/a709e696-14dc-468a-8b49-7e64258afa46.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/a7/09/a709e696-14dc-468a-8b49-7e64258afa46.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/fb/55/fb556fc1-2bf4-4d07-b8ae-e236617d16da.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/fb/55/fb556fc1-2bf4-4d07-b8ae-e236617d16da.jpg.240p.jpg"
-        }
-      ],
-      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
-      "media_version": 7,
-      "details": {
-        "description": "Street racing, high speeds, and adrenaline-pumping action… All of this is waiting for you in Sunset City. Get behind the wheel of a variety of cars, enjoy extensive tuning options, and feel like a real king of the road.\nYou’ll become part of StreetNET. It is a unique network for underground racers. Earn respect among network members, rise to the elite, and build the car collection of your dreams.\nAn open-world racing game from the creators of CarX Drift Racing Online.\nA large open world filled with diverse activities:\nClub races – challenge the bosses of various clubs across unique districts of the city. Show your skills and rise to the elite by taking on the toughest rivals;\nFreedrift rides – get maximum drift points in city parking lots by showing your skills in creating impressive and complex drift combos;\nDrift races – aim for the highest drift points on scenic serpentine roads. These winding tracks offer the perfect environment to sharpen your drift skills and push your limits;\nSprint races – take part in high-speed sprint races through the city’s densely populated districts. Compete against time and other racers to achieve the best results in each race;\nLeaderboard mode allows players to compete for the top positions in the rankings. Participate in various races and climb the leaderboards. Track your progress, compare results with other players, and strive for the top to earn the most exclusive rewards;\nComplete delivery quests scattered across the city to transport cars and parts, giving you a deeper discovering of Sunset City;\nCity exploration – discover the beauty of Sunset City, by exploring its various locations. Enjoy the open world, finding interesting places that await you around every corner.\nExplore a vast selection of cars available in the game. Build the car of your dreams, whether it’s a precision drifting car or a high-powered sports car. In the world of CarX Street, the possibilities are limitless — make your dreams come true!\nCustomize and tune key aspects of your car to achieve optimal performance. Fine-tune your vehicle’s settings for Drift, Sprint, and Club races to ensure it meets your specific racing needs.\nIncredible customization options for your car. Choose from a wide range of parts to create a unique design. Adjust your car’s color with various paint types. Modify rims, add LED lighting for an extra flair, and personalize the interior with different seat and steering wheel options. Build a car that truly reflects your personal style.\nIncluded DLCs:\nDeluxe Cars\nDLC Sunset Speedway\nDrift Cars\nPure Pulse\nBuild Your Car\nPremium Pass: Stage 1\nMidnight Rush",
-        "game_features": [],
-        "repack_features": [
-          "Based on CarX.Street.Midnight.Rush-RUNE ISO release: rune-carx.street.midnight.rush.iso (18,377,015,296 bytes)",
-          "Game version: v1.15.0; 7 DLCs are included and activated",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Significantly smaller archive size (compressed from 17.1 to 11.1 GB)",
-          "Installation takes 5-13 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 21.2 GB",
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"

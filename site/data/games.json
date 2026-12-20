@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-20T22:26:34.866854+00:00",
+  "generated_at": "2026-12-20T22:27:38.082805+00:00",
   "source_pages": 834,
   "last_full_scan_at": "2026-12-20T16:22:09.065667+00:00",
   "games": [
@@ -15,7 +15,60 @@
         "Third-person",
         "3D"
       ],
-      "repack_size": "N/A"
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/85/d3/85d3113a-3915-495b-9fdf-f4984c26525a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/85/d3/85d3113a-3915-495b-9fdf-f4984c26525a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/54/16/54161e76-8928-4aa0-af26-904e2bddbdbe.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/54/16/54161e76-8928-4aa0-af26-904e2bddbdbe.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/1d/9d/1d9d3dd4-a4b9-424b-9231-e8a867ecd0fe.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/1d/9d/1d9d3dd4-a4b9-424b-9231-e8a867ecd0fe.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/0e/2a/0e2a16cd-f476-43e7-aa33-60c807ab922d.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/0e/2a/0e2a16cd-f476-43e7-aa33-60c807ab922d.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/e9/7c/e97c687d-41d5-4cf3-a64f-240905bce3c7.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e9/7c/e97c687d-41d5-4cf3-a64f-240905bce3c7.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/64/7d/647d396e-b708-4c87-b509-4f4f69ec3b52.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/64/7d/647d396e-b708-4c87-b509-4f4f69ec3b52.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-20T22:27:38.081986+00:00",
+      "details": {
+        "description": "Paris, 1920.\nThe city is collapsing into sand.\nA mysterious force known as Entropy is consuming monuments, streets, and lives. Scientists search for answers. Metallic gardens crystallize around ancient landmarks. No one understands what is happening.\nYou play as Léon, a young orphan able to manipulate sand. As Entropy spreads and Paris falls, you learn to shape the very substance consuming the city. Move through the ruins to uncover what Entropy truly is and what still remains beneath the decay.\nA story-rich narrative adventure set in a collapsing 1920 Paris. A contemplative, character-led experience where exploration, traversal, and environmental puzzles shape the pace and deepen your understanding of what happened to Paris.\nExplore a reimagined 1920 Paris, from crumbling métro tunnels to the sand-covered rooftops of Notre Dame de Paris, across Île de la Cité and its iconic landmarks.\nDistricts shift under Entropy’s influence. Hidden paths and forgotten interiors reveal fragments of the city’s past.\nProgress comes through discovery. Each new area uncovers another piece of the story.\nLéon’s sand-based abilities allow him to reshape part of the environment, slip past corrupted entities, and carve a path through the ruins.\nTraversal sequences and environmental puzzles inspired by classic third-person adventures structure your progression through the Île de la Cité.\nEncounters create moments of tension as you move deeper into a world unraveling beneath your feet.\nWonderfall delivers a character-driven narrative through dialogue, cinematic moments, environmental storytelling, and writtenlogs scattered across the city.\nOver 2,000 lines of dialogue shape a journey about collapse, consequence, and the fragile balance between humanity and nature.\nBy the end, you may not have every answer.\nBut you will understand what was at stake and what truly happened to Paris.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Wonderfall-RUNE ISO release: rune-wonderfall.iso (3,597,238,272 bytes)",
+          "Game version: v1.0.5; Supporter Pack DLC (OST in MP3 + ArtBook) is included as an optional download",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "Bonus OST in WAV and FLAC formats ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 3.4 to 1.1/1.2 GB)",
+          "Installation takes one minute",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 2.1 GB",
+          "Language can be changed in game settings",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack",
+          "Repack uses XTool library by Razor12911"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-20T22:27:38.081986+00:00"
     },
     {
       "id": "utawarerumono-past-and-present-rediscovered",

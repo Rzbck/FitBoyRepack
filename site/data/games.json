@@ -1,9 +1,83 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-20T16:22:09.065667+00:00",
+  "generated_at": "2026-12-20T20:55:14.873816+00:00",
   "source_pages": 834,
   "last_full_scan_at": "2026-12-20T16:22:09.065667+00:00",
   "games": [
+    {
+      "id": "utawarerumono-past-and-present-rediscovered",
+      "title": "Utawarerumono: Past and Present Rediscovered – v1.08.353437",
+      "source_url": "https://fitgirl-repacks.site/utawarerumono-past-and-present-rediscovered/",
+      "image_url": "https://i6.imageban.ru/out/2026/06/02/a4c86f2625191d0015ad86490f2e8fa5.jpg",
+      "post_date": "2026-12-20T22:00:01+03:00",
+      "genres": [
+        "RPG",
+        "Third-person",
+        "3D",
+        "Party-based",
+        "Japanese",
+        "Turn-based"
+      ],
+      "repack_size": "14.3 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/fc/1c/fc1cea4c-d09a-45fa-8236-6f4ea274f525.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/fc/1c/fc1cea4c-d09a-45fa-8236-6f4ea274f525.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/56/72/56720e01-e759-4139-af2c-20a20f1342c1.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/56/72/56720e01-e759-4139-af2c-20a20f1342c1.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/5b/3f/5b3f4753-8064-4e2e-ae1b-3dd26a8e6c17.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/5b/3f/5b3f4753-8064-4e2e-ae1b-3dd26a8e6c17.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/5c/04/5c04ee57-a6ec-4eda-b824-3175952c7691.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/5c/04/5c04ee57-a6ec-4eda-b824-3175952c7691.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/e1/c4/e1c4c0e0-0379-4908-9559-18f0fc502ecb.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e1/c4/e1c4c0e0-0379-4908-9559-18f0fc502ecb.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/5b/81/5b81a0f2-2c71-4eca-a6bf-6f1f211b4b09.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/5b/81/5b81a0f2-2c71-4eca-a6bf-6f1f211b4b09.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
+      "details": {
+        "description": "The Utawarerumono legend reaches a new climax in this sprawling JRPG! As a shadow falls over Yamato once more, Oshtor and friends set out on a new adventure—and somewhere, amid white mists, a long slumber approaches its end.\nSTORY\nLong, long ago, in the distant past… or was it in the far-off future?\nThe mighty empire of Yamato exists at peace under the rule of its god incarnate the Mikado.\nOshtor, Mikazuchi, Munechika, and Shunya have been hailed as heroes ever since they repelled an invasion out of long-lost Arva Shulan.\nYet once more, a shadow falls over the nation.\nMonsters rise in every corner of the land, and disconnected incidents spiral towards one conclusion while old comrades triangulate a response.\nAs their journey begins anew, they have no way of knowing—what awaits them is sung about only in legends.\nSomewhere, white mists still cloud a cradle—but a long, light slumber is about to end.",
+        "game_features": [
+          "A massive traditional JRPG! Explore the sprawling lands of Yamato!",
+          "The Action Ring system returns, bringing tempo and strategy to every turn-based battle!",
+          "Unleash devastating techniques and the power of your masks to defeat deadly enemies!",
+          "Fight and befriend a rich cast including returning Utawarerumono fan favorites!"
+        ],
+        "repack_features": [
+          "Based on Utawarerumono.Past.and.Present.Rediscovered-RUNE ISO release: rune-utawarerumono.past.and.present.rediscovered.iso (51,708,887,040 bytes)",
+          "Game version: v1.04.81402",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation (ONLY when installed with all components!)",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of optional videos pack (contains 4K videos and credits) and Oriental videos pack (contains videos for Japanese and Chinese languages – which can’t be used anyway)",
+          "Significantly smaller archive size (compressed from 48.2 to 14.5~30.8 GB, depending on selected components)",
+          "Installation takes 9-35 minutes (depending on your system and selected components)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 54.6 GB",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
+    },
     {
       "id": "carx-street",
       "title": "CarX Street: Year One Edition, v1.17.0 + 9 DLCs",
@@ -66138,80 +66212,6 @@
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
           "At least 4 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
-    },
-    {
-      "id": "utawarerumono-past-and-present-rediscovered",
-      "title": "Utawarerumono: Past and Present Rediscovered – v1.04.81402",
-      "source_url": "https://fitgirl-repacks.site/utawarerumono-past-and-present-rediscovered/",
-      "image_url": "https://i6.imageban.ru/out/2026/06/02/a4c86f2625191d0015ad86490f2e8fa5.jpg",
-      "post_date": "2026-06-02T22:48:01+03:00",
-      "genres": [
-        "RPG",
-        "Third-person",
-        "3D",
-        "Party-based",
-        "Japanese",
-        "Turn-based"
-      ],
-      "repack_size": "14.5 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/fc/1c/fc1cea4c-d09a-45fa-8236-6f4ea274f525.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/fc/1c/fc1cea4c-d09a-45fa-8236-6f4ea274f525.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/56/72/56720e01-e759-4139-af2c-20a20f1342c1.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/56/72/56720e01-e759-4139-af2c-20a20f1342c1.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/5b/3f/5b3f4753-8064-4e2e-ae1b-3dd26a8e6c17.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/5b/3f/5b3f4753-8064-4e2e-ae1b-3dd26a8e6c17.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/5c/04/5c04ee57-a6ec-4eda-b824-3175952c7691.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/5c/04/5c04ee57-a6ec-4eda-b824-3175952c7691.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/e1/c4/e1c4c0e0-0379-4908-9559-18f0fc502ecb.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/e1/c4/e1c4c0e0-0379-4908-9559-18f0fc502ecb.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/5b/81/5b81a0f2-2c71-4eca-a6bf-6f1f211b4b09.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/5b/81/5b81a0f2-2c71-4eca-a6bf-6f1f211b4b09.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
-      "details": {
-        "description": "The Utawarerumono legend reaches a new climax in this sprawling JRPG! As a shadow falls over Yamato once more, Oshtor and friends set out on a new adventure—and somewhere, amid white mists, a long slumber approaches its end.\nSTORY\nLong, long ago, in the distant past… or was it in the far-off future?\nThe mighty empire of Yamato exists at peace under the rule of its god incarnate the Mikado.\nOshtor, Mikazuchi, Munechika, and Shunya have been hailed as heroes ever since they repelled an invasion out of long-lost Arva Shulan.\nYet once more, a shadow falls over the nation.\nMonsters rise in every corner of the land, and disconnected incidents spiral towards one conclusion while old comrades triangulate a response.\nAs their journey begins anew, they have no way of knowing—what awaits them is sung about only in legends.\nSomewhere, white mists still cloud a cradle—but a long, light slumber is about to end.",
-        "game_features": [
-          "A massive traditional JRPG! Explore the sprawling lands of Yamato!",
-          "The Action Ring system returns, bringing tempo and strategy to every turn-based battle!",
-          "Unleash devastating techniques and the power of your masks to defeat deadly enemies!",
-          "Fight and befriend a rich cast including returning Utawarerumono fan favorites!"
-        ],
-        "repack_features": [
-          "Based on Utawarerumono.Past.and.Present.Rediscovered-RUNE ISO release: rune-utawarerumono.past.and.present.rediscovered.iso (51,708,887,040 bytes)",
-          "Game version: v1.04.81402",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation (ONLY when installed with all components!)",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Selective Download feature: you may skip downloading and installing of optional videos pack (contains 4K videos and credits) and Oriental videos pack (contains videos for Japanese and Chinese languages – which can’t be used anyway)",
-          "Significantly smaller archive size (compressed from 48.2 to 14.5~30.8 GB, depending on selected components)",
-          "Installation takes 9-35 minutes (depending on your system and selected components)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 54.6 GB",
-          "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },
       "details_version": 1,

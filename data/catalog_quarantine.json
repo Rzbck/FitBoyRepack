@@ -4733,10 +4733,8 @@
       "source_url": "https://fitgirl-repacks.site/updates-digest-for-december-16-2026/",
       "classification": "non_game",
       "reason": "updates-digest",
-      "score": 7,
+      "score": 1,
       "signals": [
-        "genres",
-        "repack-size",
         "image"
       ],
       "action": "excluded-new"
@@ -11683,6 +11681,16 @@
         "repack-size",
         "image"
       ],
+      "action": "excluded-new"
+    },
+    {
+      "id": "utawarerumono-past-and-present-rediscovered-repack-updated",
+      "title": "Utawarerumono: Past and Present Rediscovered Repack Updated",
+      "source_url": "https://fitgirl-repacks.site/utawarerumono-past-and-present-rediscovered-repack-updated/",
+      "classification": "non_game",
+      "reason": "repack-update-post",
+      "score": 0,
+      "signals": [],
       "action": "excluded-new"
     },
     {

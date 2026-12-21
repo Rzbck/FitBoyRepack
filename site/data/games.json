@@ -1,9 +1,25 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-21T17:17:57.353030+00:00",
+  "generated_at": "2026-12-21T19:05:33.377434+00:00",
   "source_pages": 834,
   "last_full_scan_at": "2026-12-21T16:27:53.697025+00:00",
   "games": [
+    {
+      "id": "ledgerbound",
+      "title": "Ledgerbound: Deluxe Supporter Edition – v1.1.5 + 4 DLCs/Bonuses",
+      "source_url": "https://fitgirl-repacks.site/ledgerbound/",
+      "image_url": "https://i8.imageban.ru/out/2026/12/21/ca3d2451676ee98e9c447588b8ff869f.jpg",
+      "post_date": "2026-12-21T21:52:04+03:00",
+      "genres": [
+        "RPG",
+        "Strategy",
+        "Tactics",
+        "Side",
+        "2D",
+        "Turn-based"
+      ],
+      "repack_size": "N/A"
+    },
     {
       "id": "heavy-cargo-the-truck-simulator",
       "title": "Heavy Cargo – The Truck Simulator, v1.4.0.20261020 + 4 DLCs",

@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-21T19:05:33.377434+00:00",
+  "generated_at": "2026-12-21T19:06:24.287809+00:00",
   "source_pages": 834,
   "last_full_scan_at": "2026-12-21T16:27:53.697025+00:00",
   "games": [
@@ -18,7 +18,59 @@
         "2D",
         "Turn-based"
       ],
-      "repack_size": "N/A"
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/11/11/111129b2-69e9-4616-8294-f25ebde5532d.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/11/11/111129b2-69e9-4616-8294-f25ebde5532d.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/22/07/22079ef2-aaf5-450f-8ff5-a1f07975b92d.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/22/07/22079ef2-aaf5-450f-8ff5-a1f07975b92d.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/79/d2/79d22103-072e-4b75-a895-716381e6fbaa.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/79/d2/79d22103-072e-4b75-a895-716381e6fbaa.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/4d/50/4d50cb25-11d4-4b58-9c3d-7aabeb623ba1.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/4d/50/4d50cb25-11d4-4b58-9c3d-7aabeb623ba1.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/02/3a/023a918d-89c6-4d3a-bbb0-6571427ddffe.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/02/3a/023a918d-89c6-4d3a-bbb0-6571427ddffe.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/52/75/5275e347-8000-4d06-9d58-f88b4d3d2c7f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/52/75/5275e347-8000-4d06-9d58-f88b4d3d2c7f.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-21T19:06:24.285786+00:00",
+      "details": {
+        "description": "Play as the noblest of fantasy heroes: an insurance adjuster. But when an ancient enemy threatens life as you know it, you must leave your cushy desk behind and step onto the battlefield. Deny a claim. Save the world.\nLedgerbound is a hilarious, narrative-driven tactical RPG/dating sim filled with all your favorite epic fantasy activities: battling evil enemies, filling out paperwork, rescuing your company from financial ruin, pursuing HR-approved relationships, and more!\nDeny an Insurance Claim\nWhen the world’s greatest heroes are cut down by an ancient enemy, your company is on the hook for paying out their life insurance claims. That is, unless you can defeat the enemy yourself, proving that those other heroes were simply underprepared—claim denied, baby!\nExperience a Hilarious Yet Poignant Narrative\nEnjoy punchy dialogue, character-based comedy, and grounded, meaningful conversations that’ll make you fall in love. Or lust. Ideally both.\nBecome a Tactical Genius\nEngage in strategically dense, grid-based combat to overcome a variety of foes. Customize your team with hundreds of unique abilities, equip corporate swag that boosts your stats, and choose your characters’ promotion paths to unlock powerful new skills.\nManage your Time and Burnout\nJust like in real life, time is limited and your choices matter—will you spend your evenings nurturing your blossoming relationships, or will you burn the midnight oil to improve your skills as a tactician? Remember, whatever decisions you make, you’re stuck with forever. FOREVER.\nRomance your Party Members!\nRecruit a ragtag group of weird yet lovable characters, fully voiced by a talented cast of actors who kept saying “wow, this is the horniest thing I’ve ever done.” Then fill out the appropriate HR paperwork so you can get up on them.\nIncluded DLCs:\nDeluxe Supporter Edition\nThe Art & Lore of Ledgerbound\nDay of the Dread\nWeftmas",
+        "game_features": [],
+        "repack_features": [
+          "Based on Ledgerbound-TENOKE ISO release: tenoke-ledgerbound.iso (14,629,832,704 bytes)",
+          "Game version: v1.1.5; 4 DLCs/Bonuses are included",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of bonus content (OST + ArtBook)",
+          "Significantly smaller archive size (compressed from 13.6 to 2.8/3.9 GB)",
+          "Installation takes 3-8 minutes (depending on your system and selected components)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 13.8 GB",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-21T19:06:24.285786+00:00"
     },
     {
       "id": "heavy-cargo-the-truck-simulator",

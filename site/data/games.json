@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-21T22:43:57.115503+00:00",
+  "generated_at": "2026-12-21T22:44:46.181142+00:00",
   "source_pages": 834,
   "last_full_scan_at": "2026-12-21T16:27:53.697025+00:00",
   "games": [
@@ -15,7 +15,58 @@
         "Top-down",
         "3D"
       ],
-      "repack_size": "644 MB"
+      "repack_size": "644 MB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/d1/fd/d1fded8f-2ebc-47dd-a084-d1d4edfbfbcd.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d1/fd/d1fded8f-2ebc-47dd-a084-d1d4edfbfbcd.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/2c/c8/2cc838bf-0702-4644-9ca3-62ffe8022a8a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/2c/c8/2cc838bf-0702-4644-9ca3-62ffe8022a8a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/80/78/807879e6-86bd-4217-8f48-a15b31e949b5.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/80/78/807879e6-86bd-4217-8f48-a15b31e949b5.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/72/2a/722ac62d-a6b9-4274-8c30-25274f2ff32f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/72/2a/722ac62d-a6b9-4274-8c30-25274f2ff32f.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/9c/9f/9c9f28bb-f2a9-440e-a082-6737a1c62e76.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/9c/9f/9c9f28bb-f2a9-440e-a082-6737a1c62e76.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/cc/8f/cc8ffba1-3679-469c-a2d2-3d05130df9ac.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/cc/8f/cc8ffba1-3679-469c-a2d2-3d05130df9ac.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-21T22:44:46.180456+00:00",
+      "details": {
+        "description": "Transform the alien landscape into a thriving industrial colony. Harvest resources, design intricate production lines, and optimize efficiency in a fully destructible world. Every factory, every pipeline, and every outpost you create adapts to your choices…and your challenges.\nYes, there will be conveyor belts. Lots and lots of conveyor belts.\nEvery decision shapes the future of your colony, testing your leadership in the harsh realities of a new frontier. And don’t forget to always provide enough food, shelter, and medicine in the meantime to accommodate the steady influx of new settlers. Can you balance the needs of your settlers with the needs of a growing factory?\nHostile environments demand resilience. Defend your colony against relentless environmental threats and mysterious alien forces while balancing the needs of your settlers. Strategic planning and adaptability are key to ensuring survival.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Dawn.Apart-TENOKE ISO release: tenoke-dawn.apart.iso (3,085,191,168 bytes)",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 2.9 GB to 644 MB)",
+          "Installation takes less than a minute",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 2.9 GB",
+          "Language can be changed in game settings",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-21T22:44:46.180456+00:00"
     },
     {
       "id": "troubleshooter-abandoned-children",

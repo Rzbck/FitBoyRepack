@@ -1,9 +1,22 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-21T19:31:39.437682+00:00",
+  "generated_at": "2026-12-21T21:10:44.512801+00:00",
   "source_pages": 834,
   "last_full_scan_at": "2026-12-21T16:27:53.697025+00:00",
   "games": [
+    {
+      "id": "pba-pro-bowling-2027",
+      "title": "PBA Pro Bowling 2027: Legend Edition – v1.1.2 + 5 DLCs",
+      "source_url": "https://fitgirl-repacks.site/pba-pro-bowling-2027/",
+      "image_url": "https://i2.imageban.ru/out/2026/12/21/2ce541d6c8e237d2323729d665e6f6be.jpg",
+      "post_date": "2026-12-21T23:59:32+03:00",
+      "genres": [
+        "Sports",
+        "Bowling",
+        "3D"
+      ],
+      "repack_size": "10.5 GB"
+    },
     {
       "id": "guilty-gear-strive",
       "title": "GUILTY GEAR -STRIVE- 2.0 Starter Edition, v2.04 + 40 DLC/Bonuses",

@@ -1,9 +1,115 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-20T22:27:38.082805+00:00",
+  "generated_at": "2026-12-21T01:07:28.852362+00:00",
   "source_pages": 834,
   "last_full_scan_at": "2026-12-20T16:22:09.065667+00:00",
   "games": [
+    {
+      "id": "broken-arrow",
+      "title": "Broken Arrow: Complete Bundle – v1.5.0.1 + 5 DLCs/Bonuses",
+      "source_url": "https://fitgirl-repacks.site/broken-arrow/",
+      "image_url": "https://i2.imageban.ru/out/2025/06/17/3bcef7ff03279007b0bc80b34b9e6d5b.jpg",
+      "post_date": "2026-12-21T03:00:11+03:00",
+      "genres": [
+        "Strategy",
+        "Tactics",
+        "Isometric",
+        "3D",
+        "Real-time"
+      ],
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1604270/extras/1_new.gif",
+          "type": "gif"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/60/e8/60e8a238-357e-4315-b59b-ecbaa05d79e7.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/60/e8/60e8a238-357e-4315-b59b-ecbaa05d79e7.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/c6/91/c691eb3d-f765-4209-8566-922c32fc366a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c6/91/c691eb3d-f765-4209-8566-922c32fc366a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/dc/e7/dce728df-cf0b-4a83-bf3c-5ba259a41c84.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/dc/e7/dce728df-cf0b-4a83-bf3c-5ba259a41c84.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/40/b2/40b2bdf9-6abe-42f3-87c6-788364028aa7.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/40/b2/40b2bdf9-6abe-42f3-87c6-788364028aa7.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/f3/0a/f30a2747-5aee-4543-9875-08d3bf0106d9.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/f3/0a/f30a2747-5aee-4543-9875-08d3bf0106d9.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/8b/2d/8b2dba46-39a4-474e-a15a-b6cb9f43a351.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/8b/2d/8b2dba46-39a4-474e-a15a-b6cb9f43a351.jpg.240p.jpg"
+        }
+      ],
+      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
+      "media_version": 7,
+      "details": {
+        "description": "Command Modern Warfare at Scale\nBroken Arrow\nis a large-scale real-time modern warfare tactics game that combines the complexity of joint-forces wargaming with action-packed real-time tactics gameplay.\nFeaturing over 300 realistic military units and technologies, each battle offers an immersive experience with endless replayability.",
+        "game_features": [
+          "Cinematic Single-Player Campaign – Experience a gripping narrative-driven campaign featuring",
+          "19 handcrafted missions",
+          "set in the Baltic region, played from both the",
+          "United States",
+          "and",
+          "Russian",
+          "perspectives. The campaign features a thrilling plot of escalating global tensions, where each mission presents new tactical challenges and story developments. Whether defending key positions with elite units or launching bold combined arms offensives, every mission is designed to test your command skills in dynamic, realistic warfare scenarios.",
+          "Exciting Game Modes – On top of the single-player campaign, engage against AI in the",
+          "Skirmish mode",
+          "on 19 maps based on real life locations, choosing your favourite specializations and difficulty levels. At release, skirmish mode will support 3v3, 4v4 and 5v5 against AI. Team up with your friends and learn the game at your own pace against various AI presets that represent Battlegroups you will face on the battlefield. Balancing for 1v1 and other single player configurations, against and co-operatively with AI are planned for future updates. But if you’d rather face human opponents, hop online",
+          "thrilling 5 vs 5 Multiplayer matches",
+          ". Track your progress as you rise through the leaderboard and you gain experience as a general while you level up and gain new medals. Unleash your creativity with the powerful",
+          "Scenario Editor",
+          ", the same tool used to craft the game’s missions. Design custom scenarios complete with cutscenes and dialogue using a visual scripting system – no coding required. Share your creations with the community via the",
+          "Steam Workshop",
+          "or download them to experience endless user-generated content.",
+          "Customize Your Army – Craft your unique army deck by selecting from a vast array of units, each customizable to suit your strategy. With over 300 units and more than 1,500 possible combinations, you can tailor your forces to match your playstyle. Modify vehicles and aircraft with different weapons, armor packages, and support systems to gain the upper hand on the battlefield.",
+          "Strategic Army Composition – Victory begins with meticulous planning. Broken Arrow offers a diverse range of units categorized into six key roles:",
+          "Recon Units",
+          "Specialized in spotting and marking enemy positions;",
+          "Infantry",
+          "Versatile ground troops equipped with various weapons;",
+          "Fighting Vehicles",
+          "Includes tanks, ATGM carriers, and fire support vehicles;",
+          "Support",
+          "Artillery and anti-aircraft units providing long-range support;",
+          "Helicopters",
+          "Ideal for rapid deployment and hit-and-run tactics;",
+          "Airplanes",
+          "Control the skies with interceptors and ground attack aircraft.",
+          "Action-Packed Combat – Deploy to the battlefield via land, sea and air. Use paratroopers and helicopters to rapidly seize key locations, reinforce them with heavy tanks and break enemy counter attacks with artillery and tactical missile strikes. Infiltrate special forces behind enemy lines to disrupt enemy logistics and provide laser designation for your planes. Use the terrain to your advantage to ambush, out flank and outsmart your enemy.",
+          "Realistic Battlefields – Engage in combat across expansive battlefields inspired by real-world locations. From industrial harbors to sprawling urban centers, each environment offers strategic opportunities and challenges. Utilize terrain features to ambush enemies, secure key positions, and execute flanking maneuvers."
+        ],
+        "repack_features": [
+          "Based on Broken.Arrow.Russian.Guard-RUNE ISO release: rune-broken.arrow.russian.guard.iso (39,241,515,008 bytes)",
+          "Game version: v1.2.0; 4 DLCs (Soundtrack, Vanguard Edition DLC, Baltic Battalion, Russian Guard) are included",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of bonus content",
+          "Significantly smaller archive size (compressed from 36.5 to 19.5/19.9 GB)",
+          "Installation takes 11-30 minutes (depending on your system, especially on a drive speed)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 59.8 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 3 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
+    },
     {
       "id": "wonderfall",
       "title": "Wonderfall: Supporter Edition – v1.0.5 + DLC",
@@ -36020,112 +36126,6 @@
           "Installation takes 5-20 minutes (depending on your system and selected components)",
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: 54.5 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 3 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
-    },
-    {
-      "id": "broken-arrow",
-      "title": "Broken Arrow: Complete Bundle – v1.2.0 + 4 DLCs/Bonuses",
-      "source_url": "https://fitgirl-repacks.site/broken-arrow/",
-      "image_url": "https://i2.imageban.ru/out/2025/06/17/3bcef7ff03279007b0bc80b34b9e6d5b.jpg",
-      "post_date": "2026-09-03T05:10:11+03:00",
-      "genres": [
-        "Strategy",
-        "Tactics",
-        "Isometric",
-        "3D",
-        "Real-time"
-      ],
-      "repack_size": "N/A",
-      "media": [
-        {
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1604270/extras/1_new.gif",
-          "type": "gif"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/60/e8/60e8a238-357e-4315-b59b-ecbaa05d79e7.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/60/e8/60e8a238-357e-4315-b59b-ecbaa05d79e7.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/c6/91/c691eb3d-f765-4209-8566-922c32fc366a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/c6/91/c691eb3d-f765-4209-8566-922c32fc366a.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/dc/e7/dce728df-cf0b-4a83-bf3c-5ba259a41c84.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/dc/e7/dce728df-cf0b-4a83-bf3c-5ba259a41c84.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/40/b2/40b2bdf9-6abe-42f3-87c6-788364028aa7.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/40/b2/40b2bdf9-6abe-42f3-87c6-788364028aa7.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/f3/0a/f30a2747-5aee-4543-9875-08d3bf0106d9.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/f3/0a/f30a2747-5aee-4543-9875-08d3bf0106d9.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/8b/2d/8b2dba46-39a4-474e-a15a-b6cb9f43a351.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/8b/2d/8b2dba46-39a4-474e-a15a-b6cb9f43a351.jpg.240p.jpg"
-        }
-      ],
-      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
-      "media_version": 7,
-      "details": {
-        "description": "Command Modern Warfare at Scale\nBroken Arrow\nis a large-scale real-time modern warfare tactics game that combines the complexity of joint-forces wargaming with action-packed real-time tactics gameplay.\nFeaturing over 300 realistic military units and technologies, each battle offers an immersive experience with endless replayability.",
-        "game_features": [
-          "Cinematic Single-Player Campaign – Experience a gripping narrative-driven campaign featuring",
-          "19 handcrafted missions",
-          "set in the Baltic region, played from both the",
-          "United States",
-          "and",
-          "Russian",
-          "perspectives. The campaign features a thrilling plot of escalating global tensions, where each mission presents new tactical challenges and story developments. Whether defending key positions with elite units or launching bold combined arms offensives, every mission is designed to test your command skills in dynamic, realistic warfare scenarios.",
-          "Exciting Game Modes – On top of the single-player campaign, engage against AI in the",
-          "Skirmish mode",
-          "on 19 maps based on real life locations, choosing your favourite specializations and difficulty levels. At release, skirmish mode will support 3v3, 4v4 and 5v5 against AI. Team up with your friends and learn the game at your own pace against various AI presets that represent Battlegroups you will face on the battlefield. Balancing for 1v1 and other single player configurations, against and co-operatively with AI are planned for future updates. But if you’d rather face human opponents, hop online",
-          "thrilling 5 vs 5 Multiplayer matches",
-          ". Track your progress as you rise through the leaderboard and you gain experience as a general while you level up and gain new medals. Unleash your creativity with the powerful",
-          "Scenario Editor",
-          ", the same tool used to craft the game’s missions. Design custom scenarios complete with cutscenes and dialogue using a visual scripting system – no coding required. Share your creations with the community via the",
-          "Steam Workshop",
-          "or download them to experience endless user-generated content.",
-          "Customize Your Army – Craft your unique army deck by selecting from a vast array of units, each customizable to suit your strategy. With over 300 units and more than 1,500 possible combinations, you can tailor your forces to match your playstyle. Modify vehicles and aircraft with different weapons, armor packages, and support systems to gain the upper hand on the battlefield.",
-          "Strategic Army Composition – Victory begins with meticulous planning. Broken Arrow offers a diverse range of units categorized into six key roles:",
-          "Recon Units",
-          "Specialized in spotting and marking enemy positions;",
-          "Infantry",
-          "Versatile ground troops equipped with various weapons;",
-          "Fighting Vehicles",
-          "Includes tanks, ATGM carriers, and fire support vehicles;",
-          "Support",
-          "Artillery and anti-aircraft units providing long-range support;",
-          "Helicopters",
-          "Ideal for rapid deployment and hit-and-run tactics;",
-          "Airplanes",
-          "Control the skies with interceptors and ground attack aircraft.",
-          "Action-Packed Combat – Deploy to the battlefield via land, sea and air. Use paratroopers and helicopters to rapidly seize key locations, reinforce them with heavy tanks and break enemy counter attacks with artillery and tactical missile strikes. Infiltrate special forces behind enemy lines to disrupt enemy logistics and provide laser designation for your planes. Use the terrain to your advantage to ambush, out flank and outsmart your enemy.",
-          "Realistic Battlefields – Engage in combat across expansive battlefields inspired by real-world locations. From industrial harbors to sprawling urban centers, each environment offers strategic opportunities and challenges. Utilize terrain features to ambush enemies, secure key positions, and execute flanking maneuvers."
-        ],
-        "repack_features": [
-          "Based on Broken.Arrow.Russian.Guard-RUNE ISO release: rune-broken.arrow.russian.guard.iso (39,241,515,008 bytes)",
-          "Game version: v1.2.0; 4 DLCs (Soundtrack, Vanguard Edition DLC, Baltic Battalion, Russian Guard) are included",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Selective Download feature: you may skip downloading and installing of bonus content",
-          "Significantly smaller archive size (compressed from 36.5 to 19.5/19.9 GB)",
-          "Installation takes 11-30 minutes (depending on your system, especially on a drive speed)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: up to 59.8 GB",
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
           "At least 3 GB of free RAM (inc. virtual) required for installing this repack"

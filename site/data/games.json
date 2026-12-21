@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-21T03:48:55.398498+00:00",
+  "generated_at": "2026-12-21T03:50:03.402743+00:00",
   "source_pages": 834,
   "last_full_scan_at": "2026-12-20T16:22:09.065667+00:00",
   "games": [
@@ -17,7 +17,60 @@
         "First-person",
         "3D"
       ],
-      "repack_size": "1.4 GB"
+      "repack_size": "1.4 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/c1/7a/c17a76bc-3099-4da6-9935-f16527998487.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c1/7a/c17a76bc-3099-4da6-9935-f16527998487.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/44/3d/443db517-41df-4ae6-899f-6dc4b83de0f0.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/44/3d/443db517-41df-4ae6-899f-6dc4b83de0f0.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/3d/24/3d24fec8-dc65-4dd7-9a00-8fbaf7f7ba21.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/3d/24/3d24fec8-dc65-4dd7-9a00-8fbaf7f7ba21.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/eb/55/eb55ccce-1360-4c49-9a85-eb44b6df58b2.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/eb/55/eb55ccce-1360-4c49-9a85-eb44b6df58b2.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/09/88/0988af79-18da-4dd5-b069-e8d44d4f83b5.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/09/88/0988af79-18da-4dd5-b069-e8d44d4f83b5.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/2a/e7/2ae76467-b26a-4fde-82c3-e8343fc5a865.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/2a/e7/2ae76467-b26a-4fde-82c3-e8343fc5a865.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-21T03:50:03.401893+00:00",
+      "details": {
+        "description": "3,360 FILES ON THE FLOOR\nNovember 1998. A bunch of inmates broke out of the precinct, and on their way out they went through the archive and dumped every cabinet they could reach. The rest of the department is out rounding them up, so the cleanup is on you.\nEVERY FILE IS SOMEBODY\nA mugshot, what they did, what they got for it. A guy who covered a hospital in posters about infected blood because a doctor wouldn’t write him a prescription. A guy who burned through a vault door with a cutting torch and then got picked up at a teller’s window with the cash. There are 3,358 more like that.\nYou don’t have to read a word. The spine tells you where it goes: the emblem is the cabinet, the color is the shelf, the badge is the slot. Grab an armful, walk it over, slide it in, go back for more.CUT CORNERS\nFilled shelves earn you points. Spend them at the precinct computer on whatever saves your back:\nIntuition\nlights up the right cabinet, shelf and slot.\nDetective’s Instinct\nshows you the matching files in the pile.\nChain Reaction\ngrabs a whole handful off the floor at once.\nPerfect Order\nsends files flying to their shelves by themselves. Yes, really.\nSprint\n, because the second floor is a long way up.\nA SECOND MESS IN THE BASEMENT\nThey hit the evidence cage too. Every tagged piece of evidence got pulled off the shelves. Each one has a case number and exactly one bin. Pick it up, turn it over in your hands, find its bin. It’s a little tidy-up of its own down there.\nSOMEBODY WANTED THIS MESS\nOne of the guys they caught talked. Somebody sent them into the archive to mix up the files. Hidden in the pile are ten gang leaders and the boss they all answer to. You don’t have to go looking. But if you do: develop surveillance film in the darkroom, compare fingerprints, talk to the one inmate who didn’t run. He’ll help if you bring him what he wants. Pin it all to the corkboard. What’s on that board when you’re done decides how it ends.\nNO CLOCK\nThere’s no timer and no game over. Throw files across the room, climb the pile, find something good on the radio. Nobody’s coming to check on you. Well, the sheriff calls in on the radio now and then.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Chief.About.That.File-TENOKE ISO release: tenoke-chief.about.that.file.iso (2,402,304,000 bytes)",
+          "Game version: v1.1.0",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 2.2 GB to 1.4 GB)",
+          "Installation takes one minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 2.2 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 3 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-21T03:50:03.401893+00:00"
     },
     {
       "id": "broken-arrow",

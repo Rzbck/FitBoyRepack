@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-21T21:10:44.512801+00:00",
+  "generated_at": "2026-12-21T21:11:56.477549+00:00",
   "source_pages": 834,
   "last_full_scan_at": "2026-12-21T16:27:53.697025+00:00",
   "games": [
@@ -15,7 +15,59 @@
         "Bowling",
         "3D"
       ],
-      "repack_size": "10.5 GB"
+      "repack_size": "10.5 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/86/55/8655193c-340d-4cbe-8220-e0567be73c1c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/86/55/8655193c-340d-4cbe-8220-e0567be73c1c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b9/af/b9af3714-5e4f-4806-a5d8-592422cd7f9f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b9/af/b9af3714-5e4f-4806-a5d8-592422cd7f9f.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/7e/7b/7e7b0bf8-5c29-4c8d-b0fc-a5c7475721d4.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/7e/7b/7e7b0bf8-5c29-4c8d-b0fc-a5c7475721d4.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/fe/2b/fe2b2abb-5b6c-4398-9d46-3055f3b1e9c2.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/fe/2b/fe2b2abb-5b6c-4398-9d46-3055f3b1e9c2.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/6c/24/6c2496fa-991f-4488-b1c5-51e80ef3309f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/6c/24/6c2496fa-991f-4488-b1c5-51e80ef3309f.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/d2/8b/d28b076e-fcb0-4334-a447-059913d7fc96.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d2/8b/d28b076e-fcb0-4334-a447-059913d7fc96.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-21T21:11:56.476171+00:00",
+      "details": {
+        "description": "BOWLING LIKE NEVER BEFORE\nPBA Pro Bowling 2027 is built on real oil patterns, real lane physics, and a level of depth that rewards genuine skill. Oil carries down the lane as the game goes on, so the shot that worked in frame one won’t always work in frame ten. Read the lane, adjust your line, speed, axis rotation, and rev rate, and choose the right ball for the moment. Conditions are always changing, so you’ll have to adapt if you want to keep up.\nHYPER-REALISTIC BALL AND PIN PHYSICS\nBowling ball and pin physics have been completely overhauled in PBA Pro Bowling 2027 to create the most realistic bowling simulation ever made. Every ball has its own unique core and coverstock so it performs just like in real life.\nDEFINE YOUR BOWLING STYLE\nChoose your bowling style from four options: Stroker, Tweener, Cranker, and Two-Handed, each with its own playstyle, then refine your style with the new Perks system.\nELEVATE YOUR GAMEPLAY WITH PERKS\nGive your bowler a unique competitive edge with Perks! Collect and equip Perks to improve your rev rate, speed, accuracy, and more. Mix and match different Perks to find a winning combo for your style.\nENDLESS PBA TOUR MODE\nPut your skills to the test on the PBA Tour, and prove that you have what it takes to bowl with the greats. Earn PBA points at iconic PBA events and see how you stack up against the pros on the season leaderboard. Once the season wraps, a new one begins, giving you a fresh shot at being crowned Player of the Year. Legends aren’t made in a day, they’re built one season at a time.\nCUSTOMIZE YOUR BALLS WITH RESURFACING AND DRILL LAYOUTS\nCustomize your bowling balls with resurfacing and drill layout options to change how they react on the lane. Add in some colorful grips as well to bowl in style!\nOVER 350+ REAL BOWLING BALLS TO COLLECT\nBuild your arsenal from over 350+ bowling balls from brands like Storm, Motiv, Brunswick, Hammer, and more!\nPRACTICE MODE\nPractice Mode is your private lane with no opponents, no score pressure, and no clock. Work on your release, chase down your spare game, and learn how the ball breaks before you take it onto the lanes.\nLOFT, AXIS-ROTATION, SPEED, AND REV RATE\nFine tune your throw by adjusting variables like loft, axis-rotation, speed, and rev rate to adapt to the ever-changing lanes and hit the pocket every time.\nNEW ADDITIONS\nFeaturing 6 new pros, 50+ new bowling balls, new venues, more PBA events, and all-new commentary from official PBA CW commentators Rick Allen and Kyle Sherman. This game also features vastly improved graphics, animations, and sound quality for a truly immersive experience.\nThe lanes are waiting, and the pins won’t knock themselves down. Whether you’re chasing league night bragging rights, climbing the ranked leaderboard, or chasing the title of Player of the Year in PBA Tour Mode, greatness starts with a single roll. Pick your style, perfect your arsenal, and step up to the line. Welcome to PBA Pro Bowling 2027 – are you ready to strike?\nIncluded DLCs:\nStarter Bundle\nSupporter Pack #1\nSupporter Pack #2\nSupporter Pack #3\nSupporter Pack #4",
+        "game_features": [],
+        "repack_features": [
+          "Based on PBA.Pro.Bowling.2027-RUNE ISO release: rune-pba.pro.bowling.2027.iso (18,987,974,656 bytes)",
+          "Game version: v1.1.2; 5 DLCs are included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 17.7 to 10.5 GB)",
+          "Installation takes 7-20 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 18.5 GB",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-21T21:11:56.476171+00:00"
     },
     {
       "id": "guilty-gear-strive",

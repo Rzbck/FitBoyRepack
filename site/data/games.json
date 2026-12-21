@@ -1,9 +1,24 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-21T01:07:28.852362+00:00",
+  "generated_at": "2026-12-21T03:48:55.398498+00:00",
   "source_pages": 834,
   "last_full_scan_at": "2026-12-20T16:22:09.065667+00:00",
   "games": [
+    {
+      "id": "chief-about-that-file",
+      "title": "Chief? About That File… – v1.1.0",
+      "source_url": "https://fitgirl-repacks.site/chief-about-that-file/",
+      "image_url": "https://i2.imageban.ru/out/2026/12/21/191ed198c04afdf670a87764f6b7d2b3.jpg",
+      "post_date": "2026-12-21T06:44:33+03:00",
+      "genres": [
+        "Lifestyle",
+        "Logic",
+        "Hidden object",
+        "First-person",
+        "3D"
+      ],
+      "repack_size": "1.4 GB"
+    },
     {
       "id": "broken-arrow",
       "title": "Broken Arrow: Complete Bundle – v1.5.0.1 + 5 DLCs/Bonuses",

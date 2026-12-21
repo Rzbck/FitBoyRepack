@@ -1,9 +1,82 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-21T16:27:53.697025+00:00",
+  "generated_at": "2026-12-21T17:17:57.353030+00:00",
   "source_pages": 834,
   "last_full_scan_at": "2026-12-21T16:27:53.697025+00:00",
   "games": [
+    {
+      "id": "heavy-cargo-the-truck-simulator",
+      "title": "Heavy Cargo – The Truck Simulator, v1.4.0.20261020 + 4 DLCs",
+      "source_url": "https://fitgirl-repacks.site/heavy-cargo-the-truck-simulator/",
+      "image_url": "https://i4.imageban.ru/out/2024/10/10/c317db77a085a34ecf009a8f7397337e.jpg",
+      "post_date": "2026-12-21T20:00:17+03:00",
+      "genres": [
+        "Driving",
+        "First person view",
+        "Third person view",
+        "3D",
+        "Trucks"
+      ],
+      "repack_size": "6.1 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/d3/cc/d3ccef68-3e24-497c-b35a-a46551049613.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d3/cc/d3ccef68-3e24-497c-b35a-a46551049613.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/58/0e/580ef09a-88ef-424e-acff-32d50c8c4d4e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/58/0e/580ef09a-88ef-424e-acff-32d50c8c4d4e.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/16/39/1639c82b-b0e9-42fc-9a2f-5f6441da8375.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/16/39/1639c82b-b0e9-42fc-9a2f-5f6441da8375.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/59/a0/59a0f338-1f0a-4059-a7d2-b1668e2dbf66.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/59/a0/59a0f338-1f0a-4059-a7d2-b1668e2dbf66.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a2/e6/a2e69b13-32f6-4077-bce0-9f09df72e8d8.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a2/e6/a2e69b13-32f6-4077-bce0-9f09df72e8d8.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/14/7d/147d2d85-6cbc-418f-8d9d-771310353be4.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/14/7d/147d2d85-6cbc-418f-8d9d-771310353be4.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
+      "details": {
+        "description": "In Heavy Cargo – The Truck Simulator, you transport oversized cargo through an extensive, freely accessible and lively game world, including dynamic weather and day-night cycle. Before you start your journey with your truck and its various trailers and cargo, you often have to explore the route with the spotting vehicle first that you control yourself. If obstacles prevent you from fulfilling your mission, you will have to dismantle crash barriers, cut off road signs, determine bridge heights or lay out plates using a crane in order to transport your heavy cargo from A to B undamaged.\nAre you ready for an exciting time in the world of heavy goods transportation?",
+        "game_features": [
+          "Cooperation – Heavy Cargo – The Truck Simulator was developed in close cooperation with our partner ‘Gruber Logistics’ and presents the work of a company that is specialized in heavy cargo transports in a realistic way. Everything is in your hands – from planning the challenging missions to performing them.",
+          "Missions – Unloading large and heavy freight with the help of cranes is also part of your almost 30 orders in different weight and size classes. Supported by escort vehicles, you drive on country roads, highways and lovingly designed towns and villages in a huge open-world route network. Master motivating missions with a detailed evaluation at the end, to unlock more than 100 add-on parts, over 20 interior decorations, new truck models and new missions. Transport rides with oversize. Oversize tr",
+          "Vehicles – MAN trucks and various trailers/semitrailers based on real-life models (boiler bridges, rotor trailers, low-loaders); Spotting-vehicle (Sprinter class) MAN TGE; Mobile cranes; Truck loading cranes. Truck features such as a compressed air system and retarder are on board. In addition, all wheels and wheel pairs (as with the modular trailers) are individually physically calculated.",
+          "Environment – The 175 km² large, lively game world with a European setting invites you to explore and discover. From large cities and freeways to difficult mountain passages to remote villages, many a journey becomes an adventure tour. Uncover fast travel points and get to the various points on the map more quickly."
+        ],
+        "repack_features": [
+          "Based on Heavy.Cargo.The.Truck.Simulator.Heavy.South-RUNE ISO release: rune-heavy.cargo.the.truck.simulator.heavy.south.iso (11,346,247,680 bytes)",
+          "Game version: v1.3.0.20260727; 3 DLCs (Mission Pack, Heavy South, Classic Paint Jobs) are included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 10.6 to 5.4 GB)",
+          "Installation takes 2-10 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 22.8 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
+    },
     {
       "id": "chief-about-that-file",
       "title": "Chief? About That File… – v1.1.0",
@@ -48015,79 +48088,6 @@
           "Installation takes 2-5 minutes (depending on your system)",
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: 2.4 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
-    },
-    {
-      "id": "heavy-cargo-the-truck-simulator",
-      "title": "Heavy Cargo – The Truck Simulator, v1.3.0.20260727 + 3 DLCs",
-      "source_url": "https://fitgirl-repacks.site/heavy-cargo-the-truck-simulator/",
-      "image_url": "https://i4.imageban.ru/out/2024/10/10/c317db77a085a34ecf009a8f7397337e.jpg",
-      "post_date": "2026-07-29T01:20:17+03:00",
-      "genres": [
-        "Driving",
-        "First person view",
-        "Third person view",
-        "3D",
-        "Trucks"
-      ],
-      "repack_size": "5.4 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/d3/cc/d3ccef68-3e24-497c-b35a-a46551049613.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/d3/cc/d3ccef68-3e24-497c-b35a-a46551049613.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/58/0e/580ef09a-88ef-424e-acff-32d50c8c4d4e.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/58/0e/580ef09a-88ef-424e-acff-32d50c8c4d4e.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/16/39/1639c82b-b0e9-42fc-9a2f-5f6441da8375.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/16/39/1639c82b-b0e9-42fc-9a2f-5f6441da8375.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/59/a0/59a0f338-1f0a-4059-a7d2-b1668e2dbf66.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/59/a0/59a0f338-1f0a-4059-a7d2-b1668e2dbf66.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/a2/e6/a2e69b13-32f6-4077-bce0-9f09df72e8d8.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/a2/e6/a2e69b13-32f6-4077-bce0-9f09df72e8d8.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/14/7d/147d2d85-6cbc-418f-8d9d-771310353be4.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/14/7d/147d2d85-6cbc-418f-8d9d-771310353be4.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
-      "details": {
-        "description": "In Heavy Cargo – The Truck Simulator, you transport oversized cargo through an extensive, freely accessible and lively game world, including dynamic weather and day-night cycle. Before you start your journey with your truck and its various trailers and cargo, you often have to explore the route with the spotting vehicle first that you control yourself. If obstacles prevent you from fulfilling your mission, you will have to dismantle crash barriers, cut off road signs, determine bridge heights or lay out plates using a crane in order to transport your heavy cargo from A to B undamaged.\nAre you ready for an exciting time in the world of heavy goods transportation?",
-        "game_features": [
-          "Cooperation – Heavy Cargo – The Truck Simulator was developed in close cooperation with our partner ‘Gruber Logistics’ and presents the work of a company that is specialized in heavy cargo transports in a realistic way. Everything is in your hands – from planning the challenging missions to performing them.",
-          "Missions – Unloading large and heavy freight with the help of cranes is also part of your almost 30 orders in different weight and size classes. Supported by escort vehicles, you drive on country roads, highways and lovingly designed towns and villages in a huge open-world route network. Master motivating missions with a detailed evaluation at the end, to unlock more than 100 add-on parts, over 20 interior decorations, new truck models and new missions. Transport rides with oversize. Oversize tr",
-          "Vehicles – MAN trucks and various trailers/semitrailers based on real-life models (boiler bridges, rotor trailers, low-loaders); Spotting-vehicle (Sprinter class) MAN TGE; Mobile cranes; Truck loading cranes. Truck features such as a compressed air system and retarder are on board. In addition, all wheels and wheel pairs (as with the modular trailers) are individually physically calculated.",
-          "Environment – The 175 km² large, lively game world with a European setting invites you to explore and discover. From large cities and freeways to difficult mountain passages to remote villages, many a journey becomes an adventure tour. Uncover fast travel points and get to the various points on the map more quickly."
-        ],
-        "repack_features": [
-          "Based on Heavy.Cargo.The.Truck.Simulator.Heavy.South-RUNE ISO release: rune-heavy.cargo.the.truck.simulator.heavy.south.iso (11,346,247,680 bytes)",
-          "Game version: v1.3.0.20260727; 3 DLCs (Mission Pack, Heavy South, Classic Paint Jobs) are included and activated",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Significantly smaller archive size (compressed from 10.6 to 5.4 GB)",
-          "Installation takes 2-10 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 22.8 GB",
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"

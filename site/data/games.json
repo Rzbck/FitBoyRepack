@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-22T21:09:41.750808+00:00",
+  "generated_at": "2026-12-22T21:10:55.295737+00:00",
   "source_pages": 834,
   "last_full_scan_at": "2026-12-22T16:31:02.169298+00:00",
   "games": [
@@ -16,7 +16,60 @@
         "First-person",
         "3D"
       ],
-      "repack_size": "5.8 GB"
+      "repack_size": "5.8 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/2a/81/2a810ecf-2ec5-427f-9392-748fb6f0e7d4.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/2a/81/2a810ecf-2ec5-427f-9392-748fb6f0e7d4.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/84/05/8405fbde-250d-42b1-afe7-0b42425d589e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/84/05/8405fbde-250d-42b1-afe7-0b42425d589e.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a1/04/a1043b1a-4bcf-4c98-84d6-cb3feaf00a08.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a1/04/a1043b1a-4bcf-4c98-84d6-cb3feaf00a08.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/48/44/48445a2b-d5aa-4977-9cb7-b0460cd8a6ca.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/48/44/48445a2b-d5aa-4977-9cb7-b0460cd8a6ca.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/18/bc/18bc3c7c-77b7-42d2-94dd-7475cbc0576f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/18/bc/18bc3c7c-77b7-42d2-94dd-7475cbc0576f.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/6d/1f/6d1f73d3-cd42-44fd-89e1-52a96ee813fb.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/6d/1f/6d1f73d3-cd42-44fd-89e1-52a96ee813fb.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-22T21:10:55.294215+00:00",
+      "details": {
+        "description": "Beneath the underground city of Fathomholm, the stones are alive.\nInherit the declining Vermilion House and work as a lapidary in a Victorian world of strange minerals, forgotten memories, and abyssal horrors. Appraise raw ore, cut precise facets, and craft exquisite jewellery while uncovering the secrets buried deep beneath the city.\nSome stones are worth a fortune.\nOthers stare back.\nMaster the Craft\nExamine raw ore, strip away waste rock, and transform it into precious gemstones.\nEvery mineral behaves differently. Every cut matters.\nCraft for Strange Clients\nSet polished gems into jewellery for the mysterious citizens of Fathomholm.\nThe higher your reputation climbs, the stranger your clients become.\nTouch the Abyss\nCertain minerals should never have been unearthed.\nCrimson veins pulse beneath the stone. Impossible flowers bloom from solid rock. Some ores seem to breathe beneath your tools.\nAs your Perception rises, the hallucinations grow more vivid.\nShapes begin appearing inside the stone.\nWhispers echo through empty rooms.\nSomething waits within the dark.\nExplore Vermilion House\nHidden passages, sealed chambers, forgotten ledgers, and a room that beats like a living heart…\nPiece together the truth behind Vermilion House and the crime buried within its walls.\nThe deeper you carve, the more the abyss reveals.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Abyssal.Lapidary-TENOKE ISO release: tenoke-abyssal.lapidary.iso (8,923,103,232 bytes)",
+          "Game version: v1.0.4",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 8.3 to 5.8 GB)",
+          "Installation takes 2-5 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 8.2 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-22T21:10:55.294215+00:00"
     },
     {
       "id": "simrail-the-railway-simulator",

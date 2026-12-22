@@ -1,9 +1,33 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-21T22:44:46.181142+00:00",
+  "generated_at": "2026-12-22T00:22:45.860577+00:00",
   "source_pages": 834,
   "last_full_scan_at": "2026-12-21T16:27:53.697025+00:00",
   "games": [
+    {
+      "id": "battlefield-hardline",
+      "title": "Battlefield: Hardline – v12.12.04.15P/1.4.0.11 (Denuvoless)",
+      "source_url": "https://fitgirl-repacks.site/battlefield-hardline/",
+      "image_url": "https://i4.imageban.ru/out/2026/12/22/85f3d0405ecd8f7bf0c508ac9509816e.jpg",
+      "post_date": "2026-12-22T03:00:49+03:00",
+      "genres": [
+        "Action",
+        "Shooter",
+        "First-person",
+        "3D"
+      ],
+      "repack_size": "29.4 GB",
+      "media": [],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T12:03:36.380648+00:00",
+      "details": {
+        "description": "",
+        "game_features": [],
+        "repack_features": []
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T12:03:36.380648+00:00"
+    },
     {
       "id": "dawn-apart",
       "title": "Dawn Apart",
@@ -526138,25 +526162,6 @@
       "post_date": "2016-07-19T16:30:26+03:00",
       "genres": [],
       "repack_size": "1.9 GB",
-      "media": [],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T12:03:36.380648+00:00",
-      "details": {
-        "description": "",
-        "game_features": [],
-        "repack_features": []
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T12:03:36.380648+00:00"
-    },
-    {
-      "id": "battlefield-hardline",
-      "title": "Battlefield: Hardline",
-      "source_url": "https://fitgirl-repacks.site/battlefield-hardline/",
-      "image_url": "https://i69.fastpic.ru/big/2015/0822/f1/3019d2a79c2e3081f80bbee8ecafcbf1.jpg",
-      "post_date": "2016-07-19T15:30:49+03:00",
-      "genres": [],
-      "repack_size": "23.3 GB",
       "media": [],
       "media_version": 7,
       "media_checked_at": "2026-10-01T12:03:36.380648+00:00",

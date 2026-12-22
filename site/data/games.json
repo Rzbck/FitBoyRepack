@@ -1,9 +1,93 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-22T16:31:02.169298+00:00",
+  "generated_at": "2026-12-22T19:05:52.307754+00:00",
   "source_pages": 834,
   "last_full_scan_at": "2026-12-22T16:31:02.169298+00:00",
   "games": [
+    {
+      "id": "simrail-the-railway-simulator",
+      "title": "SimRail: The Railway Simulator, v17.12.2026 + 8 DLCs",
+      "source_url": "https://fitgirl-repacks.site/simrail-the-railway-simulator/",
+      "image_url": "https://i5.imageban.ru/out/2024/12/28/fe5c13f42dfe2498d3954255680e68ed.jpg",
+      "post_date": "2026-12-22T21:00:34+03:00",
+      "genres": [
+        "Simulation",
+        "First-person",
+        "3D",
+        "Trains"
+      ],
+      "repack_size": "50.1 GB",
+      "media": [
+        {
+          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1422130/extras/tabor.gif",
+          "type": "gif"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/cc/e1/cce10418-f328-4ebb-8f68-62f44798a72f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/cc/e1/cce10418-f328-4ebb-8f68-62f44798a72f.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/96/97/96974f53-a13d-4b12-b117-660a1dec4c49.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/96/97/96974f53-a13d-4b12-b117-660a1dec4c49.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b2/2e/b22e9af6-df2d-4b44-b8a2-2f9bab5710fc.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b2/2e/b22e9af6-df2d-4b44-b8a2-2f9bab5710fc.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/67/8c/678c406a-a537-4d1a-a02f-71e7e5b14a77.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/67/8c/678c406a-a537-4d1a-a02f-71e7e5b14a77.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/35/ad/35ad5534-3106-413f-a82a-1cecc87ca755.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/35/ad/35ad5534-3106-413f-a82a-1cecc87ca755.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/d9/d8/d9d8c454-5dd9-4bf4-8ec7-b7d1cedfade3.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d9/d8/d9d8c454-5dd9-4bf4-8ec7-b7d1cedfade3.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
+      "details": {
+        "description": "SimRail is new, advanced railway simulator. Master high-speed long-distance EMU, heavy freight hauls and suburban trains. Travel 500 km of geodetic-data based real routes. Become train dispatcher and control the traffic according to the schedule or cooperate with other players on multiplayer mode.",
+        "game_features": [
+          "Join the travel… and visit about 500 km of real routes created with all details. Choose present European high speed, long distance and suburban tracks or travel back in time to ’80 and drive steam train at sand railway of Upper Silesia, Poland – the socialist land of coal and steel.",
+          "Take control of a trains… from different eras and drive safety to the final station on time. Most popular steam, diesel and electric vehicles uses realistic physics based on technology known before only in professional simulators for training drivers.",
+          "Enter signal box… and become train dispatcher. Take a care of your station, prepare the path for the train keeping in mind the rules and schedule. Use devices from different eras, but remember that something can break!",
+          "Enjoy multiplayer… and cooperate with players from around the world as a train driver or a dispatcher with real-time weather and communication. Take over the selected train or signal box and start an adventure unprecedented in other rail simulators. It is our response to the expectations of players.",
+          "The quality of the graphics… thanks to use of Unity game engine allows you to lose yourself in the virtual world. The grass and trees moving depends on the wind, dynamic weather system with puddles and snow drifts, living world with animated passengers connected with scenarios randomization.",
+          "Included DLCs:",
+          "Cargo Pack",
+          "Lodz – Warsaw",
+          "Lodz Junction",
+          "CD 163 Series",
+          "Impuls 2",
+          "Lodz North Region"
+        ],
+        "repack_features": [
+          "Based on SimRail.The.Railway.Simulator.Lodz.North.Region-RUNE ISO release: rune-simrail.the.railway.simulator.lodz.north.region.iso (90,645,266,432 bytes)",
+          "Game version: v12.08.2026; 6 DLCs are included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 84.4 to 46.5 GB)",
+          "Installation takes from 11 minutes (on 32-threads CPU + SSD) up to one hour (on 8-threads CPU + HDD)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 107.4 GB (up to 115.5 GB during installation)",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
+    },
     {
       "id": "battlefield-hardline",
       "title": "Battlefield: Hardline – v12.12.04.15P/1.4.0.11 (Denuvoless)",
@@ -41866,90 +41950,6 @@
           "Installation takes less than a minute",
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: 1.8 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
-    },
-    {
-      "id": "simrail-the-railway-simulator",
-      "title": "SimRail: The Railway Simulator, v12.08.2026 + 6 DLCs",
-      "source_url": "https://fitgirl-repacks.site/simrail-the-railway-simulator/",
-      "image_url": "https://i5.imageban.ru/out/2024/12/28/fe5c13f42dfe2498d3954255680e68ed.jpg",
-      "post_date": "2026-08-16T01:45:34+03:00",
-      "genres": [
-        "Simulation",
-        "First-person",
-        "3D",
-        "Trains"
-      ],
-      "repack_size": "46.5 GB",
-      "media": [
-        {
-          "url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1422130/extras/tabor.gif",
-          "type": "gif"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/cc/e1/cce10418-f328-4ebb-8f68-62f44798a72f.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/cc/e1/cce10418-f328-4ebb-8f68-62f44798a72f.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/96/97/96974f53-a13d-4b12-b117-660a1dec4c49.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/96/97/96974f53-a13d-4b12-b117-660a1dec4c49.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/b2/2e/b22e9af6-df2d-4b44-b8a2-2f9bab5710fc.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/b2/2e/b22e9af6-df2d-4b44-b8a2-2f9bab5710fc.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/67/8c/678c406a-a537-4d1a-a02f-71e7e5b14a77.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/67/8c/678c406a-a537-4d1a-a02f-71e7e5b14a77.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/35/ad/35ad5534-3106-413f-a82a-1cecc87ca755.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/35/ad/35ad5534-3106-413f-a82a-1cecc87ca755.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/d9/d8/d9d8c454-5dd9-4bf4-8ec7-b7d1cedfade3.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/d9/d8/d9d8c454-5dd9-4bf4-8ec7-b7d1cedfade3.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
-      "details": {
-        "description": "SimRail is new, advanced railway simulator. Master high-speed long-distance EMU, heavy freight hauls and suburban trains. Travel 500 km of geodetic-data based real routes. Become train dispatcher and control the traffic according to the schedule or cooperate with other players on multiplayer mode.",
-        "game_features": [
-          "Join the travel… and visit about 500 km of real routes created with all details. Choose present European high speed, long distance and suburban tracks or travel back in time to ’80 and drive steam train at sand railway of Upper Silesia, Poland – the socialist land of coal and steel.",
-          "Take control of a trains… from different eras and drive safety to the final station on time. Most popular steam, diesel and electric vehicles uses realistic physics based on technology known before only in professional simulators for training drivers.",
-          "Enter signal box… and become train dispatcher. Take a care of your station, prepare the path for the train keeping in mind the rules and schedule. Use devices from different eras, but remember that something can break!",
-          "Enjoy multiplayer… and cooperate with players from around the world as a train driver or a dispatcher with real-time weather and communication. Take over the selected train or signal box and start an adventure unprecedented in other rail simulators. It is our response to the expectations of players.",
-          "The quality of the graphics… thanks to use of Unity game engine allows you to lose yourself in the virtual world. The grass and trees moving depends on the wind, dynamic weather system with puddles and snow drifts, living world with animated passengers connected with scenarios randomization.",
-          "Included DLCs:",
-          "Cargo Pack",
-          "Lodz – Warsaw",
-          "Lodz Junction",
-          "CD 163 Series",
-          "Impuls 2",
-          "Lodz North Region"
-        ],
-        "repack_features": [
-          "Based on SimRail.The.Railway.Simulator.Lodz.North.Region-RUNE ISO release: rune-simrail.the.railway.simulator.lodz.north.region.iso (90,645,266,432 bytes)",
-          "Game version: v12.08.2026; 6 DLCs are included and activated",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Significantly smaller archive size (compressed from 84.4 to 46.5 GB)",
-          "Installation takes from 11 minutes (on 32-threads CPU + SSD) up to one hour (on 8-threads CPU + HDD)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 107.4 GB (up to 115.5 GB during installation)",
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"

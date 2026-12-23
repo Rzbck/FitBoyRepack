@@ -48,6 +48,16 @@
       "action": "excluded-new"
     },
     {
+      "id": "ace-combat-8-wings-of-theve-repack-updated",
+      "title": "ACE COMBAT 8: WINGS OF THEVE Repack Updated",
+      "source_url": "https://fitgirl-repacks.site/ace-combat-8-wings-of-theve-repack-updated/",
+      "classification": "non_game",
+      "reason": "repack-update-post",
+      "score": 0,
+      "signals": [],
+      "action": "excluded-new"
+    },
+    {
       "id": "ai-limit-repack-updated-4",
       "title": "AI LIMIT Repack Updated",
       "source_url": "https://fitgirl-repacks.site/ai-limit-repack-updated-4/",
@@ -4866,10 +4876,8 @@
       "source_url": "https://fitgirl-repacks.site/updates-digest-for-december-19-2026/",
       "classification": "non_game",
       "reason": "updates-digest",
-      "score": 7,
+      "score": 1,
       "signals": [
-        "genres",
-        "repack-size",
         "image"
       ],
       "action": "excluded-new"
@@ -4934,6 +4942,20 @@
       "id": "updates-digest-for-december-20-2026",
       "title": "Updates Digest for December 20, 2026",
       "source_url": "https://fitgirl-repacks.site/updates-digest-for-december-20-2026/",
+      "classification": "non_game",
+      "reason": "updates-digest",
+      "score": 7,
+      "signals": [
+        "genres",
+        "repack-size",
+        "image"
+      ],
+      "action": "excluded-new"
+    },
+    {
+      "id": "updates-digest-for-december-22-2026",
+      "title": "Updates Digest for December 22, 2026",
+      "source_url": "https://fitgirl-repacks.site/updates-digest-for-december-22-2026/",
       "classification": "non_game",
       "reason": "updates-digest",
       "score": 7,

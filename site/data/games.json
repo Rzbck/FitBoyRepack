@@ -1,9 +1,81 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-22T21:10:55.295737+00:00",
-  "source_pages": 834,
+  "generated_at": "2026-12-23T00:57:11.189255+00:00",
+  "source_pages": 835,
   "last_full_scan_at": "2026-12-22T16:31:02.169298+00:00",
   "games": [
+    {
+      "id": "ace-combat-8-wings-of-theve",
+      "title": "ACE COMBAT 8: WINGS OF THEVE – Build 26581806 + 4 DLCs [Monkey Repack]",
+      "source_url": "https://fitgirl-repacks.site/ace-combat-8-wings-of-theve/",
+      "image_url": "https://i1.imageban.ru/out/2026/12/23/6dd742134f1d785d2e76f77949dd7788.jpg",
+      "post_date": "2026-12-23T03:00:56+03:00",
+      "genres": [
+        "Action",
+        "First-person",
+        "Third-person",
+        "3D",
+        "Combat aircraft"
+      ],
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/14/88/1488f84c-f7d3-40a9-acd8-8018db4fecfe.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/14/88/1488f84c-f7d3-40a9-acd8-8018db4fecfe.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a3/f5/a3f50923-9fb3-47f8-91b7-430cb54c8795.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a3/f5/a3f50923-9fb3-47f8-91b7-430cb54c8795.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/45/83/45833010-2b82-4f24-ad28-93d58ebacbea.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/45/83/45833010-2b82-4f24-ad28-93d58ebacbea.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/48/71/487168ae-b617-4a63-8e19-a3ad41deb8de.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/48/71/487168ae-b617-4a63-8e19-a3ad41deb8de.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/55/31/5531a57a-0a55-499d-85a4-d699c0687f4a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/55/31/5531a57a-0a55-499d-85a4-d699c0687f4a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/eb/36/eb368ae9-6c27-4274-8f15-ef79d485daf1.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/eb/36/eb368ae9-6c27-4274-8f15-ef79d485daf1.jpg.240p.jpg"
+        }
+      ],
+      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
+      "media_version": 7,
+      "details": {
+        "description": "Step into the cockpit and take flight as an elite pilot across stunning skies. Enter intense dogfights, eliminate threats, and rise through gripping missions to earn your wings in this game developed by PROJECT ACES, the acclaimed team behind the franchise.\nCampaign Mode showcases stunning visuals with dynamic multi-layered cloudscapes that capture the majesty of living skies. Feel the rush of fast-paced arcade-style gameplay while deploying powerful weapons to dominate the battlefield.\nBeyond the chaos in the air, exhilarating first-person scenes reveal your pilot’s story through breathtaking cinematics. Experience the pressure of command, the weight of decisions, and the bonds forged in battle. Between missions, bond with your squad members, rise to meet adversity, and prove yourself as a true ace.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Steam BuildID 25201480 release: 137 GB (main game) + 3.2 GB (standalone DLC game)",
+          "Hypervisor Bypass ACE.COMBAT.8.WINGS.OF.THEVE.Crack.Only-ARTIFACT + Goldberg emu applied over",
+          "Many antiviruses, including Windows Defender are now marking HV files as rootkits, rendering games unplayable. To avoid it either turn off AV completely, or add source/target installation folders to exclusions",
+          "VBS.cmd script v1.9 added",
+          "Custom launcher added for easier HV steps processing",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: ACE COMBAT ZERO: THE BELKAN WAR DLC has a separate repack inside the main repack folder, so you can download/install it with or without AC8",
+          "Slightly smaller archive size (compressed from cumulative 140.2 to 117.9/120.4 GB)",
+          "Installation takes 40-70 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 137 GB + 3.2 GB",
+          "Language can be changed in “Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_settings/configs.user.ini”",
+          "Repack uses XTool library by Razor12911",
+          "At least 4 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
+    },
     {
       "id": "abyssal-lapidary",
       "title": "Abyssal Lapidary – v1.0.4",
@@ -28313,78 +28385,6 @@
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
-    },
-    {
-      "id": "ace-combat-8-wings-of-theve",
-      "title": "ACE COMBAT 8: WINGS OF THEVE + ACZ:TBW DLC",
-      "source_url": "https://fitgirl-repacks.site/ace-combat-8-wings-of-theve/",
-      "image_url": "https://i5.imageban.ru/out/2026/09/29/27ec209e21ff6aeaf68759bed39c5744.jpg",
-      "post_date": "2026-09-29T21:33:56+03:00",
-      "genres": [
-        "Action",
-        "First-person",
-        "Third-person",
-        "3D",
-        "Combat aircraft"
-      ],
-      "repack_size": "117.9 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/14/88/1488f84c-f7d3-40a9-acd8-8018db4fecfe.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/14/88/1488f84c-f7d3-40a9-acd8-8018db4fecfe.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/a3/f5/a3f50923-9fb3-47f8-91b7-430cb54c8795.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/a3/f5/a3f50923-9fb3-47f8-91b7-430cb54c8795.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/45/83/45833010-2b82-4f24-ad28-93d58ebacbea.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/45/83/45833010-2b82-4f24-ad28-93d58ebacbea.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/48/71/487168ae-b617-4a63-8e19-a3ad41deb8de.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/48/71/487168ae-b617-4a63-8e19-a3ad41deb8de.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/55/31/5531a57a-0a55-499d-85a4-d699c0687f4a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/55/31/5531a57a-0a55-499d-85a4-d699c0687f4a.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/eb/36/eb368ae9-6c27-4274-8f15-ef79d485daf1.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/eb/36/eb368ae9-6c27-4274-8f15-ef79d485daf1.jpg.240p.jpg"
-        }
-      ],
-      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
-      "media_version": 7,
-      "details": {
-        "description": "Step into the cockpit and take flight as an elite pilot across stunning skies. Enter intense dogfights, eliminate threats, and rise through gripping missions to earn your wings in this game developed by PROJECT ACES, the acclaimed team behind the franchise.\nCampaign Mode showcases stunning visuals with dynamic multi-layered cloudscapes that capture the majesty of living skies. Feel the rush of fast-paced arcade-style gameplay while deploying powerful weapons to dominate the battlefield.\nBeyond the chaos in the air, exhilarating first-person scenes reveal your pilot’s story through breathtaking cinematics. Experience the pressure of command, the weight of decisions, and the bonds forged in battle. Between missions, bond with your squad members, rise to meet adversity, and prove yourself as a true ace.",
-        "game_features": [],
-        "repack_features": [
-          "Based on Steam BuildID 25201480 release: 137 GB (main game) + 3.2 GB (standalone DLC game)",
-          "Hypervisor Bypass ACE.COMBAT.8.WINGS.OF.THEVE.Crack.Only-ARTIFACT + Goldberg emu applied over",
-          "Many antiviruses, including Windows Defender are now marking HV files as rootkits, rendering games unplayable. To avoid it either turn off AV completely, or add source/target installation folders to exclusions",
-          "VBS.cmd script v1.9 added",
-          "Custom launcher added for easier HV steps processing",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Selective Download feature: ACE COMBAT ZERO: THE BELKAN WAR DLC has a separate repack inside the main repack folder, so you can download/install it with or without AC8",
-          "Slightly smaller archive size (compressed from cumulative 140.2 to 117.9/120.4 GB)",
-          "Installation takes 40-70 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 137 GB + 3.2 GB",
-          "Language can be changed in “Engine/Binaries/ThirdParty/Steamworks/Steamv157/Win64/steam_settings/configs.user.ini”",
-          "Repack uses XTool library by Razor12911",
-          "At least 4 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },
       "details_version": 1,

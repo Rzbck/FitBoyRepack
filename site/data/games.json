@@ -1,9 +1,23 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-24T16:50:52.272263+00:00",
+  "generated_at": "2026-12-24T20:31:36.445302+00:00",
   "source_pages": 835,
   "last_full_scan_at": "2026-12-24T16:50:52.272263+00:00",
   "games": [
+    {
+      "id": "novus-orbis",
+      "title": "Novus Orbis + Bonus OST",
+      "source_url": "https://fitgirl-repacks.site/novus-orbis/",
+      "image_url": "https://i8.imageban.ru/out/2026/12/24/d60b68c7a1e5d943f173fb187d9e7a42.jpg",
+      "post_date": "2026-12-24T23:23:14+03:00",
+      "genres": [
+        "Card game",
+        "Side",
+        "2D",
+        "Turn-based"
+      ],
+      "repack_size": "N/A"
+    },
     {
       "id": "star-wars-battlefront-ii",
       "title": "Star Wars: Battlefront II – v1.1.8.16426 (Denuvoless)",

@@ -76,6 +76,8 @@ jobs:
           p=json.loads(Path('site/data/games.json').read_text(encoding='utf-8'))
           games=p.get('games',[])
           from datetime import datetime, timezone
+          import sys
+          sys.path.insert(0, str(Path('tools').resolve()))
           from enrich_media_clustered import is_candidate
           now=datetime.now(timezone.utc)
           pending=sum(1 for g in games if is_candidate(g, now))

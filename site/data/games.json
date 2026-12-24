@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-24T20:31:36.445302+00:00",
+  "generated_at": "2026-12-24T20:32:42.640311+00:00",
   "source_pages": 835,
   "last_full_scan_at": "2026-12-24T16:50:52.272263+00:00",
   "games": [
@@ -16,7 +16,59 @@
         "2D",
         "Turn-based"
       ],
-      "repack_size": "N/A"
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/08/f8/08f84a8d-01dc-4ae7-80d9-d03961276db1.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/08/f8/08f84a8d-01dc-4ae7-80d9-d03961276db1.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/e9/a7/e9a74cca-cce9-4b24-855d-7ab4ee1bb636.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e9/a7/e9a74cca-cce9-4b24-855d-7ab4ee1bb636.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/8a/9b/8a9bdc1d-522f-40cd-80d9-78c6730b81ab.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/8a/9b/8a9bdc1d-522f-40cd-80d9-78c6730b81ab.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/47/0e/470e5a7f-727e-41bf-8592-dd2b478d9686.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/47/0e/470e5a7f-727e-41bf-8592-dd2b478d9686.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/4a/9d/4a9d0c9e-1ced-4503-9f1e-a620febb0cbd.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/4a/9d/4a9d0c9e-1ced-4503-9f1e-a620febb0cbd.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/50/9e/509ef50b-7372-4580-b918-bc96e5219af9.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/50/9e/509ef50b-7372-4580-b918-bc96e5219af9.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-24T20:32:42.639511+00:00",
+      "details": {
+        "description": "Advance through the last pieces of this broken world, against an entity out of space and time\nNovus Orbis\nis a roguelike deckbuilder that encourages complex builds with deep deck combos, powerful Blessings, and a wealth of secrets to discover. Chain together cards, mitigate enemy intents, and strengthen your might and knowledge to bring order back to your land.\nDEEP DECKBUILDING\nChoose from 3 classes\n(Warrior, Mage and Mechanic), each with their own card pool and vastly different mechanics.\nExperiment with different combinations, develop powerful synergies, and create increasingly ridiculous builds.\nDraft over\n300 Cards\nwith a Mark-system for added abilities, earn\n100 build-altering Blessings\n, and recruit\n10 Pets\nto fight alongside you.\nCHAIN COMBOS\nEvery card has a cost and a combo value.\nThe order in which you play your cards matters!\nChain cards together\nto build up powerful combos and unleash their full potential. Or strategically break the combo at the right time to get a more favorable outcome.\nLearn how your cards interact, plan your sequences, and find creative ways to maximize every turn!\nOUT OF TIME\nCountdown System\n: Enemies will not sit patiently for you to finish your turn.\nEvery card you play brings them 1 step closer to attacking. Ending your turn advances the Countdown by 2.\nPlan your moves to guard against or avoid potential mid-turn attacks\n!\nEnd Turns strategically to effectively manage the Countdown. Do you spend another card setting up a devastating combo, or do you deal with the immediate threat before it’s too late?\nCHOOSE YOUR PATH\nEvery run takes you through a branching world of interconnected paths.\nDynamic Level Difficulty\n: clearing a level increases its difficulty the next time you visit, while losing resets it. Managing your route and chose when and where to push your luck.\nEncounter many events, secrets, and special interactions for added replayability. Every action, choice and path could mean the difference between victory and defeat.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Novus.Orbis-TENOKE ISO release: tenoke-novus.orbis.iso (4,059,906,048 bytes)",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "Bonus OST in WAV format nullified, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of bonus OST in MP3 format",
+          "Significantly smaller archive size (compressed from 3.8 GB to 253/472 MB)",
+          "Installation takes less than a minute",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 3.8 GB",
+          "Language can be changed in game settings",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-24T20:32:42.639511+00:00"
     },
     {
       "id": "star-wars-battlefront-ii",

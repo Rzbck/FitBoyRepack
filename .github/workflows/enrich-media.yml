@@ -75,7 +75,10 @@ jobs:
           from pathlib import Path
           p=json.loads(Path('site/data/games.json').read_text(encoding='utf-8'))
           games=p.get('games',[])
-          pending=sum(1 for g in games if g.get('source_url') and (g.get('media_version') != 7 or g.get('details_version') != 1))
+          from datetime import datetime, timezone
+          from enrich_media_clustered import is_candidate
+          now=datetime.now(timezone.utc)
+          pending=sum(1 for g in games if is_candidate(g, now))
           print(pending)
           PY
             )

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import argparse
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 
 import httpx
 
@@ -13,6 +13,43 @@ DETAILS_VERSION = base.DETAILS_VERSION
 MAX_TOTAL_WORKERS = 24
 DEFAULT_TOTAL_WORKERS = 20
 DEFAULT_GROUPS = 4
+# Empty outcomes are not complete, but repeated requests need a bounded retry delay.
+EMPTY_RETRY_HOURS = 168
+
+
+def has_public_content(game):
+    details = game.get("details") if isinstance(game.get("details"), dict) else {}
+    features = [value for key in ("game_features", "repack_features") for value in (details.get(key) if isinstance(details.get(key), list) else [])]
+    return bool(
+        str(details.get("description") or "").strip()
+        or any(str(value or "").strip() for value in features)
+        or (isinstance(game.get("media"), list) and game["media"])
+    )
+
+
+def retry_due(game, now):
+    if has_public_content(game):
+        return False
+    last = game.get("enrichment_empty_checked_at") or game.get("details_checked_at") or game.get("media_checked_at")
+    if not last:
+        return True
+    try:
+        stamp = datetime.fromisoformat(str(last).replace("Z", "+00:00"))
+        if stamp.tzinfo is None:
+            stamp = stamp.replace(tzinfo=timezone.utc)
+        return now - stamp >= timedelta(hours=EMPTY_RETRY_HOURS)
+    except (ValueError, TypeError):
+        return True
+
+
+def is_candidate(game, now, refresh=False):
+    if not game.get("source_url"):
+        return False
+    return bool(
+        refresh or game.get("media_version") != MEDIA_VERSION
+        or game.get("details_version") != DETAILS_VERSION
+        or retry_due(game, now)
+    )
 
 
 def parse_args():
@@ -81,14 +118,8 @@ def main():
     payload = base.load_catalog()
     games = payload["games"]
 
-    candidates = [
-        game for game in games
-        if game.get("source_url") and (
-            args.refresh
-            or game.get("media_version") != MEDIA_VERSION
-            or game.get("details_version") != DETAILS_VERSION
-        )
-    ]
+    now = datetime.now(timezone.utc)
+    candidates = [game for game in games if is_candidate(game, now, args.refresh)]
     candidates.sort(key=lambda game: game.get("post_date") or "", reverse=True)
     candidates = candidates[: max(1, args.batch)]
     if not candidates:
@@ -130,6 +161,15 @@ def main():
         if game.get("id") not in updates:
             continue
         new_media, new_details = updates[game["id"]]
+        # A failed/empty extraction must never discard content already collected.
+        old_media = game.get("media") if isinstance(game.get("media"), list) else []
+        old_details = game.get("details") if isinstance(game.get("details"), dict) else {}
+        new_media = new_media or old_media
+        new_details = {
+            key: (value if value else old_details.get(key, value))
+            for key, value in new_details.items()
+        }
+        empty_now = not has_public_content({"media": new_media, "details": new_details})
         if (
             game.get("media") != new_media
             or game.get("media_version") != MEDIA_VERSION
@@ -137,6 +177,8 @@ def main():
             or game.get("details_version") != DETAILS_VERSION
             or not game.get("media_checked_at")
             or not game.get("details_checked_at")
+            or (empty_now and not game.get("enrichment_empty_checked_at"))
+            or (not empty_now and game.get("enrichment_empty_checked_at"))
         ):
             game["media"] = new_media
             game["media_version"] = MEDIA_VERSION
@@ -144,6 +186,10 @@ def main():
             game["details"] = new_details
             game["details_version"] = DETAILS_VERSION
             game["details_checked_at"] = checked_at
+            if empty_now:
+                game["enrichment_empty_checked_at"] = checked_at
+            else:
+                game.pop("enrichment_empty_checked_at", None)
             changed += 1
 
     if not changed:

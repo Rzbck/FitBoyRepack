@@ -4,7 +4,7 @@ import { loadCatalogPayload, loadSearchIndexPayload, loadHealthPayload, loadStea
 import { createCardWindow } from './catalog/card-window.js?v=2';
 import { normalized, createQueryScorer } from './catalog/search-score.js';
 import { STORAGE_KEYS, readLibrary, writeLibrary } from './core/storage.js';
-import { initWishlist, setWishlistCatalog, openWishlist, exportWishlist, importWishlist } from './library/wishlist.js';
+import { initWishlist, setWishlistCatalog, setWishlistSteamRatings, openWishlist, exportWishlist, importWishlist } from './library/wishlist.js';
 import {
   displayTitle as identityDisplayTitle,
   editionTitle as identityEditionTitle,
@@ -883,6 +883,7 @@ async function loadCatalog(){
     loadHealthPayload().then(health=>{lastHealthPayload=health;renderHealth(health);}).catch(e=>console.warn('Health unavailable',e));
     loadSteamRatingsPayload().then(payload=>{
       state.steamRatings=new Map(Object.entries(payload.games));
+      setWishlistSteamRatings(payload.games);
       if(els.dialog.open){
         const game=state.byId.get(state.dialogGameId);
         if(game)syncDialogSteamRating(game);

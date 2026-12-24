@@ -38,3 +38,27 @@ assert.equal(findWishlistGame('Anno 117: Pax',games),null,'no incomplete prefix 
 console.log('Wishlist case/accents/whitespace/punctuation: 9 checks OK');
 
 console.log('Wishlist matching: 11 baseline checks OK');
+
+// Steam AppID identity must never override an exact title mismatch.
+import { setWishlistCatalog, setWishlistSteamRatings, importWishlist, exportWishlist } from '../site/assets/wishlist.js';
+const store = new Map();
+globalThis.localStorage = { getItem:key=>store.get(key)??null, setItem:(key,value)=>store.set(key,value) };
+globalThis.document = { querySelector:()=>null, querySelectorAll:()=>[] };
+const steamGames = [
+  { id:'alpha', title:'Example Game I', canonical_title:'Example Game I', post_date:'2026-01-01' },
+  { id:'beta', title:'Example Game II', canonical_title:'Example Game II', post_date:'2026-02-01' },
+];
+setWishlistCatalog(steamGames);
+setWishlistSteamRatings({
+  alpha:{steam_appid:101, store_verified_at:'2026-01-01', status:'rated'},
+  beta:{steam_appid:102, store_verified_at:'2026-01-01', status:'rated'},
+});
+importWishlist([{title:'Example Game I',addedAt:'2026-01-01'}]);
+assert.equal(exportWishlist()[0].steamAppId,101,'verified Steam identifier is persisted');
+setWishlistCatalog([{id:'renamed',title:'Example Game One',post_date:'2026-02-01'}]);
+setWishlistSteamRatings({renamed:{steam_appid:101,store_verified_at:'2026-02-01',status:'rated'}});
+assert.equal(exportWishlist()[0].matchedId,'renamed','verified identifier survives title change');
+setWishlistCatalog([{id:'mismatch',title:'Example Game Three',post_date:'2026-03-01'}]);
+setWishlistSteamRatings({mismatch:{steam_appid:999,store_verified_at:'2026-03-01',status:'mismatch'}});
+assert.equal(exportWishlist()[0].matchedId,'renamed','unverified identifier cannot create a new match');
+console.log('Wishlist verified IDs and safe migration checks OK');

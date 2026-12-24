@@ -10,8 +10,22 @@ let catalog = [];
 let catalogReady = false;
 let byId = new Map();
 let byTitle = new Map();
+let bySteamId = new Map();
+let steamRows = new Map();
 let openGame = null;
 let initialized = false;
+
+function validSteamId(value) {
+  if (value === null || value === undefined || value === '') return null;
+  const id = Number(value);
+  return Number.isInteger(id) && id > 0 && id <= 4294967295 ? id : null;
+}
+
+function verifiedSteamId(game) {
+  const row = steamRows.get(String(game?.id || ''));
+  if (!row || !row.store_verified_at || !['rated', 'pending', 'no_reviews', 'unavailable'].includes(row.status)) return null;
+  return validSteamId(row.steam_appid);
+}
 
 function cleanTitle(value) {
   return String(value || '').replace(/\s+/g, ' ').trim().slice(0, MAX_TITLE_LENGTH);
@@ -61,6 +75,7 @@ function safeEntry(row) {
   if (title.length < 2 || !keyOf(title)) return null;
   return {
     title,
+    steamAppId: validSteamId(row.steamAppId),
     addedAt: typeof row.addedAt === 'string' ? row.addedAt.slice(0, 35) : new Date().toISOString(),
     matchedId: typeof row.matchedId === 'string' ? row.matchedId.slice(0, 180) : '',
     matchedAt: typeof row.matchedAt === 'string' ? row.matchedAt.slice(0, 35) : '',
@@ -94,11 +109,18 @@ function showFeedback(message='', error=false) {
 function buildTitleIndex() {
   byId = new Map(catalog.map(game => [String(game.id), game]));
   byTitle = new Map();
+  bySteamId = new Map();
   for (const game of catalog) for (const key of titleKeysForGame(game)) {
     if (!byTitle.has(key)) byTitle.set(key, []);
     byTitle.get(key).push(game);
   }
-  for (const array of byTitle.values()) array.sort((a,b) => {
+  for (const game of catalog) {
+    const steamId = verifiedSteamId(game);
+    if (!steamId) continue;
+    if (!bySteamId.has(steamId)) bySteamId.set(steamId, []);
+    bySteamId.get(steamId).push(game);
+  }
+  for (const array of [...byTitle.values(), ...bySteamId.values()]) array.sort((a,b) => {
     const aa = Date.parse(a.post_date || '') || 0, bb = Date.parse(b.post_date || '') || 0;
     return bb-aa;
   });
@@ -106,9 +128,15 @@ function buildTitleIndex() {
 function foundGame(item) {
   const key = keyOf(item.title);
   const previous = item.matchedId && byId.get(item.matchedId);
-  // A stale ID alone must not make a renamed/unrelated entry appear available.
+  // A stale ID alone must not make an unrelated entry appear available.
   if (previous && titleKeysForGame(previous).includes(key)) return previous;
-  return byTitle.get(key)?.[0] || null;
+  const exact = byTitle.get(key)?.[0];
+  if (exact) return exact;
+  const steamId = validSteamId(item.steamAppId);
+  if (!steamId) return null;
+  const matching = bySteamId.get(steamId) || [];
+  // Shared Steam IDs across editions must not produce uncertain matches.
+  return matching.length === 1 ? matching[0] : null;
 }
 function syncMatches() {
   if (!catalogReady) return;
@@ -118,6 +146,11 @@ function syncMatches() {
     if (matched && row.matchedId !== String(matched.id)) {
       row.matchedId = String(matched.id);
       row.matchedAt = new Date().toISOString();
+      changed = true;
+    }
+    const steamId = matched && verifiedSteamId(matched);
+    if (steamId && row.steamAppId !== steamId) {
+      row.steamAppId = steamId;
       changed = true;
     }
   }
@@ -191,6 +224,13 @@ function renderWishlist() {
   for (const item of sorted) list.append(rowNode(item));
   const empty = document.querySelector('#wishlistEmpty');
   if (empty) empty.hidden=items.length>0;
+}
+
+export function setWishlistSteamRatings(rows) {
+  steamRows = new Map(Object.entries(rows && typeof rows === 'object' ? rows : {}));
+  buildTitleIndex();
+  syncMatches();
+  renderWishlist();
 }
 
 export function setWishlistCatalog(games) {

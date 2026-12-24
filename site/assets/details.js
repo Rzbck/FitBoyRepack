@@ -390,7 +390,7 @@ function hasRenderableDetails(game) {
   const hasText = Boolean(String(details.description || '').trim());
   const hasGameFeatures = Array.isArray(details.game_features) && details.game_features.some(item => String(item || '').trim());
   const hasRepackFeatures = Array.isArray(details.repack_features) && details.repack_features.some(item => String(item || '').trim());
-  return Boolean(verifiedMetadata(game)) || hasText || hasGameFeatures || hasRepackFeatures || validMedia(game).length > 0;
+  return hasText || hasGameFeatures || hasRepackFeatures || validMedia(game).length > 0;
 }
 
 function setDetailStatus(info, text, state = 'empty') {
@@ -603,6 +603,7 @@ function enhanceDialog(game, gameId, { refresh = false } = {}) {
   if (layout.dataset.enhanced === 'true') return;
 
   if (!hasRenderableDetails(game)) {
+    renderCoverDetails(layout, game);
     layout.classList.remove('dialog-loading');
     info.querySelector('.detail-loading-shell')?.remove();
     const status = info.querySelector('[data-detail-status]');

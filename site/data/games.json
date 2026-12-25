@@ -1,9 +1,86 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-24T20:32:42.640311+00:00",
+  "generated_at": "2026-12-25T12:26:45.371818+00:00",
   "source_pages": 835,
   "last_full_scan_at": "2026-12-24T16:50:52.272263+00:00",
   "games": [
+    {
+      "id": "powerwash-simulator-2",
+      "title": "PowerWash Simulator 2, v1.4.0.41 + 3 DLCs",
+      "source_url": "https://fitgirl-repacks.site/powerwash-simulator-2/",
+      "image_url": "https://i4.imageban.ru/out/2025/10/25/bc66c98d0d2e4805e763b1593c38d3ec.jpg",
+      "post_date": "2026-12-25T12:00:47+03:00",
+      "genres": [
+        "Lifestyle",
+        "First-person",
+        "3D"
+      ],
+      "repack_size": "8.2 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/be/c4/bec49b1a-44e7-42f7-a64d-7d269074354f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/be/c4/bec49b1a-44e7-42f7-a64d-7d269074354f.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/0e/f8/0ef8af29-440b-465e-8f5b-e3173af70bc5.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/0e/f8/0ef8af29-440b-465e-8f5b-e3173af70bc5.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/f8/4e/f84e9cdc-41b7-4e77-a0f6-9a1becb9796f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/f8/4e/f84e9cdc-41b7-4e77-a0f6-9a1becb9796f.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/72/2f/722f15eb-dbd3-40f9-a73b-059c677a642d.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/72/2f/722f15eb-dbd3-40f9-a73b-059c677a642d.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/78/d6/78d65eb2-6349-4653-8c7a-8b77af30689c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/78/d6/78d65eb2-6349-4653-8c7a-8b77af30689c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/dc/6c/dc6c9777-80ba-41aa-9c23-0c6755140c8e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/dc/6c/dc6c9777-80ba-41aa-9c23-0c6755140c8e.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
+      "details": {
+        "description": "PowerWash Simulator is back, satisfaction is a spray away!\nDust off your power washer and relax into pure feel-good fun. Blast away every last speck, smear and splatter of filth to restore Muckingham (and beyond) to gleaming glory.",
+        "game_features": [
+          "Craving more to Clean?",
+          "The jobs and water keep flowing in PowerWash Simulator 2. Play through a fresh new campaign, uncovering more of Muckingham’s mysteries. Plus, venture even further out to brand-new grime-coated locations like Sponge Valley, Power Falls and Lubri City. Alongside new locations and jobs, you’ll also find a new job type. Multi-stage jobs will unlock different areas of a job – from vehicle interiors to entirely different rooms, your to-do list keeps growing.",
+          "Tools of the Trade",
+          "Reach new heights of power washing professionalism with a range of new tools to help you achieve a spectacular sparkle, high and low. Realise even your loftiest cleaning ambitions with the help of an all-new abseiling rig and cherry picker or stay grounded with a grime busting surface cleaner for large areas.",
+          "No Place like your Home-base",
+          "Kick back and relax in your home-base after a hard-days-cleaning. Make the place yours by collecting furniture and trinkets to spruce it up along the way, then invite your power wash pals over to check out your pad. You didn’t think we’d leave your furry friends in the van, did you? Your pretty kitties are the purr-fect distraction for when you’ve pressed paws on work for the day.",
+          "Soap-erior Washing",
+          "Watch your worries melt away with each swipe of your power washer. Cleaning feels even better in PowerWash Simulator 2, with enhanced soap that clings to stubborn stains and annihilates dirt.",
+          "Clean in Split-screen!",
+          "Satisfaction on the double! Share campaign progression online together for the first time. In addition to online play, split-screen co-op has entered the chat. Team up and take on the dirt with twice the wash-power, from the convenience of one screen."
+        ],
+        "repack_features": [
+          "Based on PowerWash.Simulator.2.STAR.WARS.Pack-TENOKE ISO release: tenoke-powerwash.simulator.2.star.wars.pack.iso (11,612,370,944 bytes)",
+          "Game version: v1.3.0.50; 2 DLCs (Adventure Time Pack & STAR WARS Pack) are included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 10.8 to 7.3 GB)",
+          "Installation takes 3-8 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 10.8 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
+    },
     {
       "id": "novus-orbis",
       "title": "Novus Orbis + Bonus OST",
@@ -52541,83 +52618,6 @@
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: up to 2.8 GB",
           "Language can be changed in game settings",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
-    },
-    {
-      "id": "powerwash-simulator-2",
-      "title": "PowerWash Simulator 2, v1.3.0.50 + 2 DLCs",
-      "source_url": "https://fitgirl-repacks.site/powerwash-simulator-2/",
-      "image_url": "https://i4.imageban.ru/out/2025/10/25/bc66c98d0d2e4805e763b1593c38d3ec.jpg",
-      "post_date": "2026-07-18T23:00:47+03:00",
-      "genres": [
-        "Lifestyle",
-        "First-person",
-        "3D"
-      ],
-      "repack_size": "7.3 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/be/c4/bec49b1a-44e7-42f7-a64d-7d269074354f.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/be/c4/bec49b1a-44e7-42f7-a64d-7d269074354f.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/0e/f8/0ef8af29-440b-465e-8f5b-e3173af70bc5.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/0e/f8/0ef8af29-440b-465e-8f5b-e3173af70bc5.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/f8/4e/f84e9cdc-41b7-4e77-a0f6-9a1becb9796f.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/f8/4e/f84e9cdc-41b7-4e77-a0f6-9a1becb9796f.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/72/2f/722f15eb-dbd3-40f9-a73b-059c677a642d.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/72/2f/722f15eb-dbd3-40f9-a73b-059c677a642d.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/78/d6/78d65eb2-6349-4653-8c7a-8b77af30689c.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/78/d6/78d65eb2-6349-4653-8c7a-8b77af30689c.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/dc/6c/dc6c9777-80ba-41aa-9c23-0c6755140c8e.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/dc/6c/dc6c9777-80ba-41aa-9c23-0c6755140c8e.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
-      "details": {
-        "description": "PowerWash Simulator is back, satisfaction is a spray away!\nDust off your power washer and relax into pure feel-good fun. Blast away every last speck, smear and splatter of filth to restore Muckingham (and beyond) to gleaming glory.",
-        "game_features": [
-          "Craving more to Clean?",
-          "The jobs and water keep flowing in PowerWash Simulator 2. Play through a fresh new campaign, uncovering more of Muckingham’s mysteries. Plus, venture even further out to brand-new grime-coated locations like Sponge Valley, Power Falls and Lubri City. Alongside new locations and jobs, you’ll also find a new job type. Multi-stage jobs will unlock different areas of a job – from vehicle interiors to entirely different rooms, your to-do list keeps growing.",
-          "Tools of the Trade",
-          "Reach new heights of power washing professionalism with a range of new tools to help you achieve a spectacular sparkle, high and low. Realise even your loftiest cleaning ambitions with the help of an all-new abseiling rig and cherry picker or stay grounded with a grime busting surface cleaner for large areas.",
-          "No Place like your Home-base",
-          "Kick back and relax in your home-base after a hard-days-cleaning. Make the place yours by collecting furniture and trinkets to spruce it up along the way, then invite your power wash pals over to check out your pad. You didn’t think we’d leave your furry friends in the van, did you? Your pretty kitties are the purr-fect distraction for when you’ve pressed paws on work for the day.",
-          "Soap-erior Washing",
-          "Watch your worries melt away with each swipe of your power washer. Cleaning feels even better in PowerWash Simulator 2, with enhanced soap that clings to stubborn stains and annihilates dirt.",
-          "Clean in Split-screen!",
-          "Satisfaction on the double! Share campaign progression online together for the first time. In addition to online play, split-screen co-op has entered the chat. Team up and take on the dirt with twice the wash-power, from the convenience of one screen."
-        ],
-        "repack_features": [
-          "Based on PowerWash.Simulator.2.STAR.WARS.Pack-TENOKE ISO release: tenoke-powerwash.simulator.2.star.wars.pack.iso (11,612,370,944 bytes)",
-          "Game version: v1.3.0.50; 2 DLCs (Adventure Time Pack & STAR WARS Pack) are included and activated",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Significantly smaller archive size (compressed from 10.8 to 7.3 GB)",
-          "Installation takes 3-8 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 10.8 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },

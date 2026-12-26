@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-26T22:10:31.002896+00:00",
+  "generated_at": "2026-12-26T22:11:39.280940+00:00",
   "source_pages": 835,
   "last_full_scan_at": "2026-12-26T17:08:46.363535+00:00",
   "games": [
@@ -16,7 +16,59 @@
         "Third-person",
         "3D"
       ],
-      "repack_size": "3.9 GB"
+      "repack_size": "3.9 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/57/a8/57a8cad2-ee60-46ab-8f55-5dc3c3319056.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/57/a8/57a8cad2-ee60-46ab-8f55-5dc3c3319056.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/8b/a6/8ba63b22-1025-45fc-bb02-e50d5aa6b6c9.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/8b/a6/8ba63b22-1025-45fc-bb02-e50d5aa6b6c9.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/30/af/30afc694-94ae-42af-9f59-f2131244614c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/30/af/30afc694-94ae-42af-9f59-f2131244614c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/6a/41/6a411a8c-028b-4fc7-b018-9e98e392980a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/6a/41/6a411a8c-028b-4fc7-b018-9e98e392980a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/3b/a6/3ba63256-4bc8-4a11-980a-d05429019011.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/3b/a6/3ba63256-4bc8-4a11-980a-d05429019011.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/65/0a/650ae1a9-a7c6-4fa0-ac37-70fd9e14db34.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/65/0a/650ae1a9-a7c6-4fa0-ac37-70fd9e14db34.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-26T22:11:39.279422+00:00",
+      "details": {
+        "description": "“Always with you”\nis an action-adventure puzzle game where you play as a clever and courageous young girl embarking on a journey to find her mother.\nAn ancient civilization sends out a mysterious call. The protagonist, alongside three uniquely spirited cats, explores ancient ruins, switching between the girl and the cats to push stones, slip through gaps, and overcome numerous challenges together.\nTravel through dense forests, dive into the deep sea, and visit the Alto civilization to uncover hidden secrets.\nOver 40 meticulously designed puzzles and mechanisms will test your wits and observation skills.\nControl three distinct feline companions, utilizing their special abilities to clear obstacles!\nThe guardians of Alto will stand in your way—defeat them with wisdom and courage!\nSwitch between the girl and the cats for a unique gameplay experience.\nEngage in thrilling battles against powerful bosses.\nMake use of the cats’ unique abilities to navigate challenges.\nSolve a variety of intricate puzzles and mechanisms.\nStart your adventure in “Always with you”, travel to the Alto civilization, and help Mia uncover her mother’s whereabouts. A wide range of achievements awaits players—set off on this journey with your three feline companions!",
+        "game_features": [],
+        "repack_features": [
+          "Based on Always_With_You-Razor1911 ISO release: rzr-alwayswithyou.iso (6,039,738,368 bytes)",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "Bonus OST in WAV format ripped, NOTHING re-encoded. Bonus OST in MP3 format is included by default",
+          "Significantly smaller archive size (compressed from 5.6 to 3.9 GB)",
+          "Installation takes 2-7 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 5.5 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 3 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-26T22:11:39.279422+00:00"
     },
     {
       "id": "powerwash-simulator-2",

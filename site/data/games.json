@@ -1,9 +1,85 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-27T20:58:18.455004+00:00",
+  "generated_at": "2026-12-27T21:57:52.088612+00:00",
   "source_pages": 835,
   "last_full_scan_at": "2026-12-27T17:08:26.025729+00:00",
   "games": [
+    {
+      "id": "riders-republic",
+      "title": "Riders Republic: Premium Edition – v1.34.0 + All Offline DLCs",
+      "source_url": "https://fitgirl-repacks.site/riders-republic/",
+      "image_url": "https://i5.imageban.ru/out/2025/02/23/16a938e7ce96e9ccdbda19930086af7b.jpg",
+      "post_date": "2026-12-28T00:30:08+03:00",
+      "genres": [
+        "Racing",
+        "Sports",
+        "Extreme sports",
+        "Winter sports",
+        "Open world",
+        "First-person",
+        "Third-person",
+        "3D",
+        "Bicycles"
+      ],
+      "repack_size": "19.1 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/52/39/52392664-e876-4721-b04c-f3864eb02d11.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/52/39/52392664-e876-4721-b04c-f3864eb02d11.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/45/0a/450a7070-b0ba-4a23-be15-d35a8dc4ff75.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/45/0a/450a7070-b0ba-4a23-be15-d35a8dc4ff75.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/48/61/486147d3-5048-46b1-9351-190a6ca74156.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/48/61/486147d3-5048-46b1-9351-190a6ca74156.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/c7/e7/c7e74c5f-8e7a-4247-93cd-3696c2d23b82.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c7/e7/c7e74c5f-8e7a-4247-93cd-3696c2d23b82.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/37/17/3717aa15-9550-43ff-b8d3-d05a8bcc90a4.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/37/17/3717aa15-9550-43ff-b8d3-d05a8bcc90a4.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:19:11.717875+00:00",
+      "details": {
+        "description": "Shred the Ridge like never before! Hop on your board and ride across brand-new skate parks, looking for the best lines. Try out exclusive new tricks and show other players what riding really means.",
+        "game_features": [
+          "Explore new skate parks filled with opportunities to master your newest tricks.",
+          "Showcase your talent to a crowd of other players who ride around you in real-time.",
+          "Engage in a collection of multiplayer events and enjoy regular content updates.",
+          "Customize your character to show off your style, including a new set of outfits and boards that represent skate culture.",
+          "Find the best spots and tracks in a vibrant open world made of iconic US national parks like Yosemite, Grand Teton, and Bryce Canyon.",
+          "In addition to skating, enjoy a variety of other sports: bike, ski, snowboard, and wingsuit."
+        ],
+        "repack_features": [
+          "Based on Riders.Republic.MULTi3.Offline.Mode.Only-Vorii P2P release: 26.1 GB",
+          "Game version: v1.26.0. Only offline “Zen Mode” is available",
+          "Some DLCs work. The BMX Park and some “Funky” category bikes don’t work, it’s not a bug in the crack but in the game",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of German and French voiceovers. English ones are included by default",
+          "Significantly smaller archive size (compressed from 26.1 to 18.1~18.8 GB, depending on selected components)",
+          "Installation takes 5-15 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 26.1 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:19:11.717875+00:00"
+    },
     {
       "id": "dinghai-the-ocean-pillar",
       "title": "Dinghai: The Ocean Pillar – v1.105.127.185",
@@ -199324,82 +199400,6 @@
           "Installation takes 3-7 minutes (depending on your system)",
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: 6.1 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:19:11.717875+00:00"
-    },
-    {
-      "id": "riders-republic",
-      "title": "Riders Republic – v1.26.0 (Offline Zen Mode Only)",
-      "source_url": "https://fitgirl-repacks.site/riders-republic/",
-      "image_url": "https://i5.imageban.ru/out/2025/02/23/16a938e7ce96e9ccdbda19930086af7b.jpg",
-      "post_date": "2025-02-23T02:53:08+03:00",
-      "genres": [
-        "Racing",
-        "Sports",
-        "Extreme sports",
-        "Winter sports",
-        "Open world",
-        "First-person",
-        "Third-person",
-        "3D",
-        "Bicycles"
-      ],
-      "repack_size": "18.1 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/52/39/52392664-e876-4721-b04c-f3864eb02d11.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/52/39/52392664-e876-4721-b04c-f3864eb02d11.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/45/0a/450a7070-b0ba-4a23-be15-d35a8dc4ff75.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/45/0a/450a7070-b0ba-4a23-be15-d35a8dc4ff75.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/48/61/486147d3-5048-46b1-9351-190a6ca74156.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/48/61/486147d3-5048-46b1-9351-190a6ca74156.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/c7/e7/c7e74c5f-8e7a-4247-93cd-3696c2d23b82.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/c7/e7/c7e74c5f-8e7a-4247-93cd-3696c2d23b82.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/37/17/3717aa15-9550-43ff-b8d3-d05a8bcc90a4.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/37/17/3717aa15-9550-43ff-b8d3-d05a8bcc90a4.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:19:11.717875+00:00",
-      "details": {
-        "description": "Shred the Ridge like never before! Hop on your board and ride across brand-new skate parks, looking for the best lines. Try out exclusive new tricks and show other players what riding really means.",
-        "game_features": [
-          "Explore new skate parks filled with opportunities to master your newest tricks.",
-          "Showcase your talent to a crowd of other players who ride around you in real-time.",
-          "Engage in a collection of multiplayer events and enjoy regular content updates.",
-          "Customize your character to show off your style, including a new set of outfits and boards that represent skate culture.",
-          "Find the best spots and tracks in a vibrant open world made of iconic US national parks like Yosemite, Grand Teton, and Bryce Canyon.",
-          "In addition to skating, enjoy a variety of other sports: bike, ski, snowboard, and wingsuit."
-        ],
-        "repack_features": [
-          "Based on Riders.Republic.MULTi3.Offline.Mode.Only-Vorii P2P release: 26.1 GB",
-          "Game version: v1.26.0. Only offline “Zen Mode” is available",
-          "Some DLCs work. The BMX Park and some “Funky” category bikes don’t work, it’s not a bug in the crack but in the game",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Selective Download feature: you may skip downloading and installing of German and French voiceovers. English ones are included by default",
-          "Significantly smaller archive size (compressed from 26.1 to 18.1~18.8 GB, depending on selected components)",
-          "Installation takes 5-15 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: up to 26.1 GB",
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"

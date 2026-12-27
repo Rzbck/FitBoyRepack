@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-27T20:57:10.345253+00:00",
+  "generated_at": "2026-12-27T20:58:18.455004+00:00",
   "source_pages": 835,
   "last_full_scan_at": "2026-12-27T17:08:26.025729+00:00",
   "games": [
@@ -16,7 +16,61 @@
         "Top-down",
         "3D"
       ],
-      "repack_size": "N/A"
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/9e/62/9e6243e3-7063-4183-8412-2f6299a0b67a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/9e/62/9e6243e3-7063-4183-8412-2f6299a0b67a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/09/80/0980961e-6ad1-4169-a101-f0b46dd4da7e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/09/80/0980961e-6ad1-4169-a101-f0b46dd4da7e.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ba/1e/ba1e5f71-1420-4bf4-abf4-e82e59941fcc.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ba/1e/ba1e5f71-1420-4bf4-abf4-e82e59941fcc.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ae/4a/ae4a96b0-6843-4442-bac3-425dcec8fbe4.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ae/4a/ae4a96b0-6843-4442-bac3-425dcec8fbe4.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/2f/52/2f52811d-c638-4f6b-9302-6468b2a91cfe.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/2f/52/2f52811d-c638-4f6b-9302-6468b2a91cfe.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/d4/ee/d4ee7fb9-82a3-4ceb-8631-5d09a3e1f998.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d4/ee/d4ee7fb9-82a3-4ceb-8631-5d09a3e1f998.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-27T20:58:18.452859+00:00",
+      "details": {
+        "description": "Dinghai: The Ocean Pillar is an action RPG-roguelike\nset in the mythic world of the Classic of Mountains and Seas, where ancient gods, demons, and forgotten powers collide.\nA Soul That Refused to Stay Dead\nBecome the Abyssal Dragon, a legendary general who once served under Emperor Yan, stripped of his name, cast into exile, and slain in battle. For centuries, only a sliver of his soul survived. Now, through a forbidden curse, he seizes the body of Yi, the godson of the flood-taming hero Yu, moments before death claims them both. Reborn in a form none could have predicted, the Abyssal Dragon walks the mortal world again, carrying centuries of unfinished business and a regret that even death could not bury.\nDual Weapon Combat System\nArmed with a dual-weapon combat system, carve your way through gods, demons, and monsters drawn from ancient Eastern mythology. Every run is a fresh trial. Unlock new abilities, discover powerful combinations, and push deeper into a world that grows stranger and more dangerous the further you go. Death is never the end. Each cycle brings new understanding, new strength, and new pieces of a truth that has been buried for ages.\nRe-live in the Mythical World of “Classic of Mountains and Seas”\nExplore a world torn apart by catastrophic floods and divine conflict. Uncover the fate of Yu, the flood hero who has vanished without a trace. And confront the question at the heart of it all: what does a soul that has survived everything still have left to fight for?\nKey Features:\nDual-Weapon Combat\n— Switch freely between two weapon types during combat, building synergies and adapting your style on the go.\nRoguelike Depth\n— Every run brings new choices. Every death is a step toward something stronger.\nMythic World of “Classic of Mountains and Seas”\n— Navigate ancient lands steeped in lore, from storm-lashed mountains to celestial islands hidden beyond the sky.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Dinghai.The.Ocean.Pillar-RUNE ISO release: rune-dinghai.the.ocean.pillar.iso (11,473,027,072 bytes)",
+          "Game version: v1.105.127.185",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of useless PDB debugging file",
+          "Significantly smaller archive size (compressed from 10.7 to 6.6/6.8 GB)",
+          "Installation takes 4-15 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 13.5 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 3 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-27T20:58:18.452859+00:00"
     },
     {
       "id": "second-sun",

@@ -1,9 +1,83 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-26T23:32:55.008390+00:00",
+  "generated_at": "2026-12-27T16:18:17.900234+00:00",
   "source_pages": 835,
   "last_full_scan_at": "2026-12-26T17:08:46.363535+00:00",
   "games": [
+    {
+      "id": "second-sun",
+      "title": "Second Sun – v1.2.8.9 + Blood Brothers DLC",
+      "source_url": "https://fitgirl-repacks.site/second-sun/",
+      "image_url": "https://i3.imageban.ru/out/2025/11/08/997a3ae21f896b366c4df4c9ac28df0d.jpg",
+      "post_date": "2026-12-27T18:00:52+03:00",
+      "genres": [
+        "Action",
+        "Shooter",
+        "Content randomization",
+        "Open world",
+        "First-person",
+        "3D"
+      ],
+      "repack_size": "4.9 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/96/e0/96e0f580-d7c8-4ba0-827e-648f6a147cb1.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/96/e0/96e0f580-d7c8-4ba0-827e-648f6a147cb1.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/16/12/16124408-04ee-468f-84b8-9ad29fe88f1a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/16/12/16124408-04ee-468f-84b8-9ad29fe88f1a.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/95/af/95af1b3e-ab25-4bd3-ac3d-14b017a62696.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/95/af/95af1b3e-ab25-4bd3-ac3d-14b017a62696.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/72/bb/72bbe322-1bdb-4a76-bd93-a506477efac4.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/72/bb/72bbe322-1bdb-4a76-bd93-a506477efac4.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/5c/8e/5c8e6971-cd12-4949-b2d0-8509f0b4a741.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/5c/8e/5c8e6971-cd12-4949-b2d0-8509f0b4a741.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/f1/b1/f1b19e32-3294-4115-b5f8-2cdb4f81dc13.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/f1/b1/f1b19e32-3294-4115-b5f8-2cdb4f81dc13.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
+      "details": {
+        "description": "Second Sun is a Hi-octane FPS with RPG elements, set in an open world, filled with intriguing landmarks, procedurally generated dungeons and tons of loot! Explore a vast, picturesque map and use your abilities to save the Empire from devastation and prevent the world from falling into darkness.\nA civil war rages between the Empire and the Order of the Second Sun. The land has been ravaged and the Empire is on the verge of ruin. Hope is dwindling rapidly, as the Good Sun’s light dims. You are a Sunborn, a warrior with special abilities, tasked with protecting the Empire. All hope is on you to win the war. The Empire expects great things of you.\nTENSE COMBAT\n– Fight off enemies using your class abilities, weapons, and, above all, your skills in this Hi-octane FPS RPG. Combat is fast-paced and relies on movement. Enemies will claw at you, shoot at you, and chase you. Will you be able to fight your way through them before it is too late?\nLOCK & LOAD\n– Kill, loot, and upgrade your gear. Second Sun has a clear progression system which keeps every kill exciting. Every enemy drop and every chest could contain a crucial item for your quest. The stats you want to focus on and how you want to build your Sunborn are up to you.\nVAST WORLD TO EXPLORE\n– A carefully crafted world with an impressionist character. Relish the beautiful surroundings and remember why you’re fighting – to bring the Good Sun’s light back. Second Sun uses a mixture of an open map with elements such as procedurally generated enemy placements, points of interest, loot, and dungeons to make every encounter unique and exciting!",
+        "game_features": [
+          "Enjoy the fast-paced combat.",
+          "Battle your way through the randomly generated dungeons.",
+          "Fight, loot and upgrade your gear and abilities.",
+          "Explore a beautifully crafted open map.",
+          "Customize your character, choose your class and join the Empire!"
+        ],
+        "repack_features": [
+          "Based on Second.Sun-RUNE ISO release: rune-second.sun.iso (8,010,465,280 bytes)",
+          "Game version: v1.0.5b",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 7.5 to 4.8 GB)",
+          "Installation takes 3-5 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 14.1 GB",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
+    },
     {
       "id": "hot-wheels-infinite-rush",
       "title": "HOT WHEELS Infinite Rush – v1909827 + 8 DLCs",
@@ -124343,80 +124417,6 @@
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: 42.4 GB",
           "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
-    },
-    {
-      "id": "second-sun",
-      "title": "Second Sun – v1.0.5b",
-      "source_url": "https://fitgirl-repacks.site/second-sun/",
-      "image_url": "https://i3.imageban.ru/out/2025/11/08/997a3ae21f896b366c4df4c9ac28df0d.jpg",
-      "post_date": "2025-11-08T21:50:52+03:00",
-      "genres": [
-        "Action",
-        "Shooter",
-        "Content randomization",
-        "Open world",
-        "First-person",
-        "3D"
-      ],
-      "repack_size": "4.8 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/96/e0/96e0f580-d7c8-4ba0-827e-648f6a147cb1.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/96/e0/96e0f580-d7c8-4ba0-827e-648f6a147cb1.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/16/12/16124408-04ee-468f-84b8-9ad29fe88f1a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/16/12/16124408-04ee-468f-84b8-9ad29fe88f1a.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/95/af/95af1b3e-ab25-4bd3-ac3d-14b017a62696.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/95/af/95af1b3e-ab25-4bd3-ac3d-14b017a62696.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/72/bb/72bbe322-1bdb-4a76-bd93-a506477efac4.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/72/bb/72bbe322-1bdb-4a76-bd93-a506477efac4.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/5c/8e/5c8e6971-cd12-4949-b2d0-8509f0b4a741.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/5c/8e/5c8e6971-cd12-4949-b2d0-8509f0b4a741.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/f1/b1/f1b19e32-3294-4115-b5f8-2cdb4f81dc13.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/f1/b1/f1b19e32-3294-4115-b5f8-2cdb4f81dc13.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
-      "details": {
-        "description": "Second Sun is a Hi-octane FPS with RPG elements, set in an open world, filled with intriguing landmarks, procedurally generated dungeons and tons of loot! Explore a vast, picturesque map and use your abilities to save the Empire from devastation and prevent the world from falling into darkness.\nA civil war rages between the Empire and the Order of the Second Sun. The land has been ravaged and the Empire is on the verge of ruin. Hope is dwindling rapidly, as the Good Sun’s light dims. You are a Sunborn, a warrior with special abilities, tasked with protecting the Empire. All hope is on you to win the war. The Empire expects great things of you.\nTENSE COMBAT\n– Fight off enemies using your class abilities, weapons, and, above all, your skills in this Hi-octane FPS RPG. Combat is fast-paced and relies on movement. Enemies will claw at you, shoot at you, and chase you. Will you be able to fight your way through them before it is too late?\nLOCK & LOAD\n– Kill, loot, and upgrade your gear. Second Sun has a clear progression system which keeps every kill exciting. Every enemy drop and every chest could contain a crucial item for your quest. The stats you want to focus on and how you want to build your Sunborn are up to you.\nVAST WORLD TO EXPLORE\n– A carefully crafted world with an impressionist character. Relish the beautiful surroundings and remember why you’re fighting – to bring the Good Sun’s light back. Second Sun uses a mixture of an open map with elements such as procedurally generated enemy placements, points of interest, loot, and dungeons to make every encounter unique and exciting!",
-        "game_features": [
-          "Enjoy the fast-paced combat.",
-          "Battle your way through the randomly generated dungeons.",
-          "Fight, loot and upgrade your gear and abilities.",
-          "Explore a beautifully crafted open map.",
-          "Customize your character, choose your class and join the Empire!"
-        ],
-        "repack_features": [
-          "Based on Second.Sun-RUNE ISO release: rune-second.sun.iso (8,010,465,280 bytes)",
-          "Game version: v1.0.5b",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Significantly smaller archive size (compressed from 7.5 to 4.8 GB)",
-          "Installation takes 3-5 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 14.1 GB",
           "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
         ]

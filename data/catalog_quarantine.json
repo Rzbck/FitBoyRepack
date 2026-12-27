@@ -2368,6 +2368,16 @@
       "action": "excluded-new"
     },
     {
+      "id": "riders-republic-repack-updated",
+      "title": "Riders Republic Repack Updated",
+      "source_url": "https://fitgirl-repacks.site/riders-republic-repack-updated/",
+      "classification": "non_game",
+      "reason": "repack-update-post",
+      "score": 0,
+      "signals": [],
+      "action": "excluded-new"
+    },
+    {
       "id": "risk-of-rain-2-repack-updated-5",
       "title": "Risk of Rain 2 Repack Updated",
       "source_url": "https://fitgirl-repacks.site/risk-of-rain-2-repack-updated-5/",
@@ -4916,10 +4926,8 @@
       "source_url": "https://fitgirl-repacks.site/updates-digest-for-december-19-2026/",
       "classification": "non_game",
       "reason": "updates-digest",
-      "score": 7,
+      "score": 1,
       "signals": [
-        "genres",
-        "repack-size",
         "image"
       ],
       "action": "excluded-new"
@@ -5040,8 +5048,10 @@
       "source_url": "https://fitgirl-repacks.site/updates-digest-for-december-23-2026/",
       "classification": "non_game",
       "reason": "updates-digest",
-      "score": 1,
+      "score": 7,
       "signals": [
+        "genres",
+        "repack-size",
         "image"
       ],
       "action": "excluded-new"

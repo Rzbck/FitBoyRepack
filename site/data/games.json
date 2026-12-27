@@ -1,9 +1,23 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-27T17:08:26.025729+00:00",
+  "generated_at": "2026-12-27T20:57:10.345253+00:00",
   "source_pages": 835,
   "last_full_scan_at": "2026-12-27T17:08:26.025729+00:00",
   "games": [
+    {
+      "id": "dinghai-the-ocean-pillar",
+      "title": "Dinghai: The Ocean Pillar – v1.105.127.185",
+      "source_url": "https://fitgirl-repacks.site/dinghai-the-ocean-pillar/",
+      "image_url": "https://i6.imageban.ru/out/2026/12/27/d27b98e54c1b6589bf7c960936725100.jpg",
+      "post_date": "2026-12-27T23:53:08+03:00",
+      "genres": [
+        "RPG",
+        "Action RPG",
+        "Top-down",
+        "3D"
+      ],
+      "repack_size": "N/A"
+    },
     {
       "id": "second-sun",
       "title": "Second Sun – v1.2.8.9 + Blood Brothers DLC",

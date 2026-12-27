@@ -1,9 +1,77 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-27T21:57:52.088612+00:00",
+  "generated_at": "2026-12-27T23:58:14.798402+00:00",
   "source_pages": 835,
   "last_full_scan_at": "2026-12-27T17:08:26.025729+00:00",
   "games": [
+    {
+      "id": "hell-is-us",
+      "title": "Hell is Us: Deluxe Edition – v1.8.125.51687 + 6 DLCs/Bonuses",
+      "source_url": "https://fitgirl-repacks.site/hell-is-us/",
+      "image_url": "https://i4.imageban.ru/out/2025/09/02/e007f50d23c302c05599fbcea1a5ff53.jpg",
+      "post_date": "2026-12-28T02:30:26+03:00",
+      "genres": [
+        "Action",
+        "Third-person",
+        "3D",
+        "Post-apocalypse"
+      ],
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/45/b8/45b819cd-dbd6-42d3-a3d9-0eb0f14bd441.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/45/b8/45b819cd-dbd6-42d3-a3d9-0eb0f14bd441.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/01/98/0198712c-7279-42f1-9d90-c5a5bc618c06.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/01/98/0198712c-7279-42f1-9d90-c5a5bc618c06.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/c8/bd/c8bde6b2-ad64-4bf2-95a3-4f022b78b655.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c8/bd/c8bde6b2-ad64-4bf2-95a3-4f022b78b655.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/16/77/16772717-1eb9-4d6c-b399-d30d03eae1da.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/16/77/16772717-1eb9-4d6c-b399-d30d03eae1da.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/03/ce/03ce2d96-965b-4907-bae9-9e8b0d39cb6b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/03/ce/03ce2d96-965b-4907-bae9-9e8b0d39cb6b.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/0b/af/0baf8432-8a38-40f8-b723-307262df5472.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/0b/af/0baf8432-8a38-40f8-b723-307262df5472.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
+      "details": {
+        "description": "Hell is Us is a 3rd-person action-adventure game that combines intense melee combat with the thrill of exploration. Explore a semi-open world to find answers to your questions and face mysterious creatures all along your journey.\nA HOSTILE WORLD\nAs well as the civil war dividing the country, the region is suffering from a mysterious calamity, which has given rise to supernatural creatures that no modern weapon can defeat. Your drone and sword from a different age are your faithful allies as you cut a path through lands infested with terrifying chimeras and try to unravel the mystery of their appearance.\nA UNIQUE EXPLORATION SYSTEM\nNo map, no compass, no quest markers: following your instincts is part of the adventure. Enjoy a unique experience that uses innovative writing and level design to let you make your own decisions and follow your instincts as you explore. Your discoveries are yours alone.\nCOMBAT AGAINST ORIGINAL CREATURES\nSwords, spears and axes: a wide range of weapons forged specially for fighting these supernatural creatures is available. You will need to learn how to fight these monsters and use your drone wisely to stay alive.\nIncluded DLCs/Bonuses:\nMilitary Pack\nHollow Walker Pack\nPhol Guard Pack\nSecret Code\nArtbook\nSoundtrack",
+        "game_features": [],
+        "repack_features": [
+          "Based on Hell.is.Us.v1.6-RUNE ISO release: rune-hell.is.us.v1.6.iso (25,432,096,768 bytes)",
+          "Game version: v1.6.47.48410; 6 DLCs/Bonuses are included",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "Bonus OST in WAV format ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of bonus content (ArtBook + OST in MP3 format)",
+          "Smaller archive size (compressed from 23.7 to 16/16.5 GB)",
+          "Installation takes from 15 minutes (on 16-threads CPU) up to 30 minutes (on 8-threads CPU)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 24 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 3 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
+    },
     {
       "id": "riders-republic",
       "title": "Riders Republic: Premium Edition – v1.34.0 + All Offline DLCs",
@@ -81056,74 +81124,6 @@
           "HDD space after installation: 12.6 GB",
           "Language can be changed in game settings",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
-    },
-    {
-      "id": "hell-is-us",
-      "title": "Hell is Us: Deluxe Edition – v1.6.47.48410 + 6 DLCs/Bonuses",
-      "source_url": "https://fitgirl-repacks.site/hell-is-us/",
-      "image_url": "https://i4.imageban.ru/out/2025/09/02/e007f50d23c302c05599fbcea1a5ff53.jpg",
-      "post_date": "2026-04-25T22:00:26+03:00",
-      "genres": [
-        "Action",
-        "Third-person",
-        "3D",
-        "Post-apocalypse"
-      ],
-      "repack_size": "N/A",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/45/b8/45b819cd-dbd6-42d3-a3d9-0eb0f14bd441.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/45/b8/45b819cd-dbd6-42d3-a3d9-0eb0f14bd441.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/01/98/0198712c-7279-42f1-9d90-c5a5bc618c06.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/01/98/0198712c-7279-42f1-9d90-c5a5bc618c06.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/c8/bd/c8bde6b2-ad64-4bf2-95a3-4f022b78b655.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/c8/bd/c8bde6b2-ad64-4bf2-95a3-4f022b78b655.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/16/77/16772717-1eb9-4d6c-b399-d30d03eae1da.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/16/77/16772717-1eb9-4d6c-b399-d30d03eae1da.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/03/ce/03ce2d96-965b-4907-bae9-9e8b0d39cb6b.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/03/ce/03ce2d96-965b-4907-bae9-9e8b0d39cb6b.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/0b/af/0baf8432-8a38-40f8-b723-307262df5472.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/0b/af/0baf8432-8a38-40f8-b723-307262df5472.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
-      "details": {
-        "description": "Hell is Us is a 3rd-person action-adventure game that combines intense melee combat with the thrill of exploration. Explore a semi-open world to find answers to your questions and face mysterious creatures all along your journey.\nA HOSTILE WORLD\nAs well as the civil war dividing the country, the region is suffering from a mysterious calamity, which has given rise to supernatural creatures that no modern weapon can defeat. Your drone and sword from a different age are your faithful allies as you cut a path through lands infested with terrifying chimeras and try to unravel the mystery of their appearance.\nA UNIQUE EXPLORATION SYSTEM\nNo map, no compass, no quest markers: following your instincts is part of the adventure. Enjoy a unique experience that uses innovative writing and level design to let you make your own decisions and follow your instincts as you explore. Your discoveries are yours alone.\nCOMBAT AGAINST ORIGINAL CREATURES\nSwords, spears and axes: a wide range of weapons forged specially for fighting these supernatural creatures is available. You will need to learn how to fight these monsters and use your drone wisely to stay alive.\nIncluded DLCs/Bonuses:\nMilitary Pack\nHollow Walker Pack\nPhol Guard Pack\nSecret Code\nArtbook\nSoundtrack",
-        "game_features": [],
-        "repack_features": [
-          "Based on Hell.is.Us.v1.6-RUNE ISO release: rune-hell.is.us.v1.6.iso (25,432,096,768 bytes)",
-          "Game version: v1.6.47.48410; 6 DLCs/Bonuses are included",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "Bonus OST in WAV format ripped, NOTHING re-encoded",
-          "Selective Download feature: you may skip downloading and installing of bonus content (ArtBook + OST in MP3 format)",
-          "Smaller archive size (compressed from 23.7 to 16/16.5 GB)",
-          "Installation takes from 15 minutes (on 16-threads CPU) up to 30 minutes (on 8-threads CPU)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: up to 24 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 3 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },
       "details_version": 1,

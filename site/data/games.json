@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-28T00:39:31.349060+00:00",
+  "generated_at": "2026-12-28T00:40:42.429683+00:00",
   "source_pages": 835,
   "last_full_scan_at": "2026-12-27T17:08:26.025729+00:00",
   "games": [
@@ -16,7 +16,60 @@
         "Third-person",
         "3D"
       ],
-      "repack_size": "2.4 GB"
+      "repack_size": "2.4 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/03/04/0304a8ed-6266-483c-9a90-67f752d8f01c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/03/04/0304a8ed-6266-483c-9a90-67f752d8f01c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/dd/d3/ddd331ec-f607-4518-844e-cc7790537635.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/dd/d3/ddd331ec-f607-4518-844e-cc7790537635.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/0d/dd/0ddd4a65-2dff-41df-91e6-d05cf93bf28f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/0d/dd/0ddd4a65-2dff-41df-91e6-d05cf93bf28f.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/bd/df/bddfc891-a7e2-4de0-9d85-6b3c95c5e6df.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/bd/df/bddfc891-a7e2-4de0-9d85-6b3c95c5e6df.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b3/a4/b3a41fe7-120e-4a4b-8d77-1e26840ad41f.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b3/a4/b3a41fe7-120e-4a4b-8d77-1e26840ad41f.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b0/c0/b0c08e62-0513-412c-8c0b-7357d39f99ed.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b0/c0/b0c08e62-0513-412c-8c0b-7357d39f99ed.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-28T00:40:42.428058+00:00",
+      "details": {
+        "description": "Every Who down in Who-ville is jingling, singing and celebrating. And guess who can’t wait to join them… the Grinch! Now, with a heart three sizes bigger, and a wish to show the Whos he’s changed, could the Grinch’s prize-winning tree be the perfect way to prove it?\nPlay as the Grinch and Jumbo-Jump through snowy 3D worlds, collecting ornaments to make your tree sparkle brighter with every step. Overcome platforming challenges, explore every nook and cranny, and use the clever gadgets you find to get through each level. Unleash the Snowball Maker to freeze mischievous adversaries, launch into action with the Rocket Skates, and reach new heights with the Jetpack.\nEach level is filled with festive adventures. Hop through the Grinch’s Cave, dodging falling stalactites and zipping down watery chutes. Conquer Mt. Crumpit’s slippery ice and giant rolling snowballs. Find your way through Who-wood’s towering trees and springy mushrooms. Then explore Who-ville, leaping across hovering platforms and sneaking into the Whos’ cozy homes. Use your candy canes to break objects and release dazzling ornaments to decorate the Grinch’s Christmas tree and Who-ville Square.\nAdventure solo or team up in local co-op mode. Together with Max, you’ll have fun outsmarting pesky mice, wild forest bats and other curious creatures. Uncover hidden paths and collect every sparkly decoration you can find to make your tree shine.\nMake it a merry day in Who-ville, spread Christmas cheer, and create the most spectacular tree the Whos have ever seen!\nBRING CHEER TO THE WHOS: Embark on a festive journey to craft the most spectacular Christmas tree and decorate Who-ville Square.\nEXPLORE VIBRANT WORLDS: Swing, smash and Jumbo-Jump your way through the Grinch’s Cave, Mt. Crumpit, Who-wood and merry Who-ville.\nUNLEASH GRINCHY GADGETS: Take on every challenge with the help of the Rocket Skates, the Jetpack, the Snowball Maker, and more…\nCO-OP TO SAVE CHRISTMAS: Play solo as the Grinch, or team up with a friend as Max to help you.\nAN ADVENTURE FOR EVERYONE: Embark on a whimsical journey inspired by the original books, offering intuitive mechanics and challenges accessible to all.",
+        "game_features": [],
+        "repack_features": [
+          "Based on The_Grinch_2_Saving_Christmas-Razor1911 ISO release: rzr-thegrinch2savingchristmas.iso (4,326,162,432 bytes)",
+          "Game version: v1.0.0.18.06",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 4 to 2.4 GB)",
+          "Installation takes 1-3 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 3.8 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-28T00:40:42.428058+00:00"
     },
     {
       "id": "hell-is-us",

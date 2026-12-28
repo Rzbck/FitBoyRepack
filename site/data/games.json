@@ -1,9 +1,82 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-28T00:40:42.429683+00:00",
+  "generated_at": "2026-12-28T01:05:38.914953+00:00",
   "source_pages": 835,
   "last_full_scan_at": "2026-12-27T17:08:26.025729+00:00",
   "games": [
+    {
+      "id": "reanimal",
+      "title": "REANIMAL – v376329/13 + 4 DLCs/Bonuses",
+      "source_url": "https://fitgirl-repacks.site/reanimal/",
+      "image_url": "https://i8.imageban.ru/out/2026/02/14/5eb2512a1aebbd11492936d85c55ff57.jpg",
+      "post_date": "2026-12-28T03:45:57+03:00",
+      "genres": [
+        "Arcade",
+        "Platform adventure",
+        "Side",
+        "3D",
+        "Horror"
+      ],
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/84/dd/84ddee1a-5f3a-4be4-9330-7700b60aebe6.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/84/dd/84ddee1a-5f3a-4be4-9330-7700b60aebe6.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/74/be/74be14cc-8698-4eac-8563-c87b4896363c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/74/be/74be14cc-8698-4eac-8563-c87b4896363c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/40/25/4025dcc7-378a-45ad-afa3-2165bd0fb725.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/40/25/4025dcc7-378a-45ad-afa3-2165bd0fb725.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/6a/e6/6ae6a860-33b0-402e-807f-3ea23c881611.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/6a/e6/6ae6a860-33b0-402e-807f-3ea23c881611.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/80/3d/803dfae2-36be-463d-bc30-54db2583bddc.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/80/3d/803dfae2-36be-463d-bc30-54db2583bddc.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/57/d6/57d60e61-afc7-4f13-962b-a58c1467b39a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/57/d6/57d60e61-afc7-4f13-962b-a58c1467b39a.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
+      "details": {
+        "description": "The original creators of Little Nightmares & Little Nightmares II have returned to take you on a more terrifying journey than ever before. In this co-op horror adventure game, you play as a brother & sister who go through hell to rescue their missing friends. Exploring by boat and on land, you must use your wits to survive, work together to escape the hellish island, and the dark secret that haunts you.",
+        "game_features": [
+          "HORROR WITH HOPE – In this unsettling tale, the emphasis is on tension and thick atmosphere, as you join the two orphans on a desperate search for hope and redemption in the direst of circumstances.",
+          "ACROSS A DARK AND TWISTED WORLD – Traverse an intriguing but terrifying world, where the main path is only one part of the fragmented story. Discover all sorts of mysterious locations on your perilous journey, each with its own story to tell.",
+          "A DREAD-FILLED ADVENTURE – Tarsier Studios is bringing their unique visual style to bear on a whole host of new twisted monsters and broken, yet resilient, child characters. Fragments of the children’s troubled past have been used as inspiration for their character design, and for the monsters that now torment them.",
+          "SHARE THE SCARE – Nobody should be forced to go through hell alone! Fully playable in single player and local & online co-op, REANIMAL has a shared, directed camera, designed to maximize claustrophobia and tension."
+        ],
+        "repack_features": [
+          "Based on REANIMAL.The.Prisoner-RUNE ISO release: rune-reanimal.the.prisoner.iso (14,469,726,208 bytes)",
+          "Game version: v367303/10; 2 DLCs Foxhead and Muttonhead Masks & The Prisoner) are included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 13.5 to 9.5 GB)",
+          "Installation takes 11-30 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 15.9 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
+    },
     {
       "id": "the-grinch-2-saving-christmas",
       "title": "The Grinch 2: Saving Christmas – v1.0.0.18.06",
@@ -44396,79 +44469,6 @@
           "Installation takes 1-2 minutes",
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: 2.2 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
-    },
-    {
-      "id": "reanimal",
-      "title": "REANIMAL – v367303/10 + 2 DLCs",
-      "source_url": "https://fitgirl-repacks.site/reanimal/",
-      "image_url": "https://i8.imageban.ru/out/2026/02/14/5eb2512a1aebbd11492936d85c55ff57.jpg",
-      "post_date": "2026-08-10T02:30:57+03:00",
-      "genres": [
-        "Arcade",
-        "Platform adventure",
-        "Side",
-        "3D",
-        "Horror"
-      ],
-      "repack_size": "9.5 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/84/dd/84ddee1a-5f3a-4be4-9330-7700b60aebe6.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/84/dd/84ddee1a-5f3a-4be4-9330-7700b60aebe6.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/74/be/74be14cc-8698-4eac-8563-c87b4896363c.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/74/be/74be14cc-8698-4eac-8563-c87b4896363c.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/40/25/4025dcc7-378a-45ad-afa3-2165bd0fb725.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/40/25/4025dcc7-378a-45ad-afa3-2165bd0fb725.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/6a/e6/6ae6a860-33b0-402e-807f-3ea23c881611.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/6a/e6/6ae6a860-33b0-402e-807f-3ea23c881611.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/80/3d/803dfae2-36be-463d-bc30-54db2583bddc.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/80/3d/803dfae2-36be-463d-bc30-54db2583bddc.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/57/d6/57d60e61-afc7-4f13-962b-a58c1467b39a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/57/d6/57d60e61-afc7-4f13-962b-a58c1467b39a.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
-      "details": {
-        "description": "The original creators of Little Nightmares & Little Nightmares II have returned to take you on a more terrifying journey than ever before. In this co-op horror adventure game, you play as a brother & sister who go through hell to rescue their missing friends. Exploring by boat and on land, you must use your wits to survive, work together to escape the hellish island, and the dark secret that haunts you.",
-        "game_features": [
-          "HORROR WITH HOPE – In this unsettling tale, the emphasis is on tension and thick atmosphere, as you join the two orphans on a desperate search for hope and redemption in the direst of circumstances.",
-          "ACROSS A DARK AND TWISTED WORLD – Traverse an intriguing but terrifying world, where the main path is only one part of the fragmented story. Discover all sorts of mysterious locations on your perilous journey, each with its own story to tell.",
-          "A DREAD-FILLED ADVENTURE – Tarsier Studios is bringing their unique visual style to bear on a whole host of new twisted monsters and broken, yet resilient, child characters. Fragments of the children’s troubled past have been used as inspiration for their character design, and for the monsters that now torment them.",
-          "SHARE THE SCARE – Nobody should be forced to go through hell alone! Fully playable in single player and local & online co-op, REANIMAL has a shared, directed camera, designed to maximize claustrophobia and tension."
-        ],
-        "repack_features": [
-          "Based on REANIMAL.The.Prisoner-RUNE ISO release: rune-reanimal.the.prisoner.iso (14,469,726,208 bytes)",
-          "Game version: v367303/10; 2 DLCs Foxhead and Muttonhead Masks & The Prisoner) are included and activated",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Significantly smaller archive size (compressed from 13.5 to 9.5 GB)",
-          "Installation takes 11-30 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 15.9 GB",
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"

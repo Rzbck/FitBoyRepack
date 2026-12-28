@@ -2258,6 +2258,16 @@
       "action": "excluded-new"
     },
     {
+      "id": "reanimal-repack-updated-3",
+      "title": "REANIMAL Repack Updated",
+      "source_url": "https://fitgirl-repacks.site/reanimal-repack-updated-3/",
+      "classification": "non_game",
+      "reason": "repack-update-post",
+      "score": 0,
+      "signals": [],
+      "action": "excluded-new"
+    },
+    {
       "id": "racing-sir-mostly-racing",
       "title": "Racing, sir. Mostly racing.",
       "source_url": "https://fitgirl-repacks.site/racing-sir-mostly-racing/",

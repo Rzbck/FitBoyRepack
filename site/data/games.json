@@ -1,9 +1,23 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-28T17:13:42.811761+00:00",
+  "generated_at": "2026-12-28T18:17:24.592011+00:00",
   "source_pages": 835,
   "last_full_scan_at": "2026-12-28T17:13:42.811761+00:00",
   "games": [
+    {
+      "id": "cinema-simulator-2027",
+      "title": "Cinema Simulator 2027 – v1.5",
+      "source_url": "https://fitgirl-repacks.site/cinema-simulator-2027/",
+      "image_url": "https://i1.imageban.ru/out/2026/12/28/4b31b5dc15604148f623cd46d7a0b6d7.jpg",
+      "post_date": "2026-12-28T21:15:33+03:00",
+      "genres": [
+        "Lifestyle",
+        "Managerial",
+        "First-person",
+        "3D"
+      ],
+      "repack_size": "1.1 GB"
+    },
     {
       "id": "maseylia-echoes-of-the-past",
       "title": "Maseylia: Echoes of the Past – Build 27448918",

@@ -1,9 +1,23 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-27T23:58:14.798402+00:00",
+  "generated_at": "2026-12-28T00:39:31.349060+00:00",
   "source_pages": 835,
   "last_full_scan_at": "2026-12-27T17:08:26.025729+00:00",
   "games": [
+    {
+      "id": "the-grinch-2-saving-christmas",
+      "title": "The Grinch 2: Saving Christmas – v1.0.0.18.06",
+      "source_url": "https://fitgirl-repacks.site/the-grinch-2-saving-christmas/",
+      "image_url": "https://i3.imageban.ru/out/2026/12/28/6914bbd055120e64601bd82894383508.jpg",
+      "post_date": "2026-12-28T03:28:41+03:00",
+      "genres": [
+        "Arcade",
+        "Jump and run",
+        "Third-person",
+        "3D"
+      ],
+      "repack_size": "2.4 GB"
+    },
     {
       "id": "hell-is-us",
       "title": "Hell is Us: Deluxe Edition – v1.8.125.51687 + 6 DLCs/Bonuses",

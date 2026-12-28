@@ -1,9 +1,87 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-28T18:18:37.781331+00:00",
+  "generated_at": "2026-12-28T19:09:11.352423+00:00",
   "source_pages": 835,
   "last_full_scan_at": "2026-12-28T17:13:42.811761+00:00",
   "games": [
+    {
+      "id": "quarantine-zone-the-last-check",
+      "title": "Quarantine Zone: The Last Check – Deluxe Edition, v2.1.6.2804 + 8 DLCs/Bonuses",
+      "source_url": "https://fitgirl-repacks.site/quarantine-zone-the-last-check/",
+      "image_url": "https://i8.imageban.ru/out/2026/01/13/085ceb7a9e0b8e6131ba688d75875295.jpg",
+      "post_date": "2026-12-28T21:40:05+03:00",
+      "genres": [
+        "Lifestyle",
+        "Management",
+        "Item crafting",
+        "First-person",
+        "3D",
+        "Post-apocalypse",
+        "Zombies"
+      ],
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/34/80/3480207c-96b3-4686-a2c3-c1eb22d6797e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/34/80/3480207c-96b3-4686-a2c3-c1eb22d6797e.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/45/57/45571e42-2b18-4e33-a823-630bcc6d6cba.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/45/57/45571e42-2b18-4e33-a823-630bcc6d6cba.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/bb/0b/bb0ba9ec-ab7a-42b2-9309-9162272796fe.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/bb/0b/bb0ba9ec-ab7a-42b2-9309-9162272796fe.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/48/be/48bee063-a664-42a7-8584-fb571272ec17.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/48/be/48bee063-a664-42a7-8584-fb571272ec17.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/0c/c1/0cc110cb-5e02-4e57-a658-373504cbfd86.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/0c/c1/0cc110cb-5e02-4e57-a658-373504cbfd86.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/16/f1/16f149e9-f9a7-461d-ba15-0d842c0e341a.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/16/f1/16f149e9-f9a7-461d-ba15-0d842c0e341a.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
+      "details": {
+        "description": "Quarantine Zone: The Last Check puts you in charge of a critical checkpoint during a zombie outbreak.\nArmed with advanced screening tools and your own instincts, you must decide who gets through and who stays behind. One wrong choice could let the infection slip past your post.\nBut holding the line is only the beginning. You’ll need to manage scarce resources, reinforce defenses, and keep your camp alive as chaos intensifies with each passing day.",
+        "game_features": [
+          "SEE IT? SORT IT",
+          "Use high-tech tools to uncover signs of infection among the terrified survivors. Identify contraband, forbidden items, and even rare collectables as you work to keep your checkpoint secure. Send those with suspicious symptoms to quarantine for observation, to the lab for additional screening, or save healthy survivors by sending them to the living block. And those who show to be infected… well, they don’t stand a chance anyway.",
+          "COMMAND THE CATASTROPHE",
+          "As the survivor population swells, you’ll be relied upon to provide essentials such as power, food, and medicine. When the alarms are raised, pilot armed drones to ensure the infected don’t breach the compound. The better you manage your ever-expanding base, the more resources, tools, and weapon upgrades you’ll unlock.",
+          "LEARN. ADAPT. SURVIVE.",
+          "When a quarantined survivor becomes an undead predator, all is not lost! Keep newly turned zombies confined to harvest and prepare samples in return for new tools, staff XP, and long-term upgrades. Individuals with unknown symptoms can also be analyzed, but these tests are always fatal to the subject. Will you choose to preserve life? Or will you pursue knowledge at any cost?"
+        ],
+        "repack_features": [
+          "Based on Quarantine.Zone.The.Last.Check-RUNE ISO release: rune-quarantine.zone.the.last.check.iso (8,421,998,592 bytes)",
+          "Game version: v1.0.1176; 5 DLCs (Rat Skin – Raccoon, Military Skin, Scanner Skin, Hammer Skin, Thermopulse) are included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of useless PDB debugging files",
+          "Significantly smaller archive size (compressed from 7.8 to 5/5.2 GB)",
+          "Installation takes 1-3 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 11 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 3 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
+    },
     {
       "id": "cinema-simulator-2027",
       "title": "Cinema Simulator 2027 – v1.5",
@@ -108677,84 +108755,6 @@
           "HDD space after installation: 2 GB",
           "Language can be changed in game settings",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
-    },
-    {
-      "id": "quarantine-zone-the-last-check",
-      "title": "Quarantine Zone: The Last Check – v1.0.1176 + 5 DLCs",
-      "source_url": "https://fitgirl-repacks.site/quarantine-zone-the-last-check/",
-      "image_url": "https://i8.imageban.ru/out/2026/01/13/085ceb7a9e0b8e6131ba688d75875295.jpg",
-      "post_date": "2026-01-13T07:09:05+03:00",
-      "genres": [
-        "Lifestyle",
-        "Management",
-        "Item crafting",
-        "First-person",
-        "3D",
-        "Post-apocalypse",
-        "Zombies"
-      ],
-      "repack_size": "N/A",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/34/80/3480207c-96b3-4686-a2c3-c1eb22d6797e.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/34/80/3480207c-96b3-4686-a2c3-c1eb22d6797e.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/45/57/45571e42-2b18-4e33-a823-630bcc6d6cba.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/45/57/45571e42-2b18-4e33-a823-630bcc6d6cba.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/bb/0b/bb0ba9ec-ab7a-42b2-9309-9162272796fe.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/bb/0b/bb0ba9ec-ab7a-42b2-9309-9162272796fe.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/48/be/48bee063-a664-42a7-8584-fb571272ec17.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/48/be/48bee063-a664-42a7-8584-fb571272ec17.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/0c/c1/0cc110cb-5e02-4e57-a658-373504cbfd86.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/0c/c1/0cc110cb-5e02-4e57-a658-373504cbfd86.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/16/f1/16f149e9-f9a7-461d-ba15-0d842c0e341a.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/16/f1/16f149e9-f9a7-461d-ba15-0d842c0e341a.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
-      "details": {
-        "description": "Quarantine Zone: The Last Check puts you in charge of a critical checkpoint during a zombie outbreak.\nArmed with advanced screening tools and your own instincts, you must decide who gets through and who stays behind. One wrong choice could let the infection slip past your post.\nBut holding the line is only the beginning. You’ll need to manage scarce resources, reinforce defenses, and keep your camp alive as chaos intensifies with each passing day.",
-        "game_features": [
-          "SEE IT? SORT IT",
-          "Use high-tech tools to uncover signs of infection among the terrified survivors. Identify contraband, forbidden items, and even rare collectables as you work to keep your checkpoint secure. Send those with suspicious symptoms to quarantine for observation, to the lab for additional screening, or save healthy survivors by sending them to the living block. And those who show to be infected… well, they don’t stand a chance anyway.",
-          "COMMAND THE CATASTROPHE",
-          "As the survivor population swells, you’ll be relied upon to provide essentials such as power, food, and medicine. When the alarms are raised, pilot armed drones to ensure the infected don’t breach the compound. The better you manage your ever-expanding base, the more resources, tools, and weapon upgrades you’ll unlock.",
-          "LEARN. ADAPT. SURVIVE.",
-          "When a quarantined survivor becomes an undead predator, all is not lost! Keep newly turned zombies confined to harvest and prepare samples in return for new tools, staff XP, and long-term upgrades. Individuals with unknown symptoms can also be analyzed, but these tests are always fatal to the subject. Will you choose to preserve life? Or will you pursue knowledge at any cost?"
-        ],
-        "repack_features": [
-          "Based on Quarantine.Zone.The.Last.Check-RUNE ISO release: rune-quarantine.zone.the.last.check.iso (8,421,998,592 bytes)",
-          "Game version: v1.0.1176; 5 DLCs (Rat Skin – Raccoon, Military Skin, Scanner Skin, Hammer Skin, Thermopulse) are included and activated",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Selective Download feature: you may skip downloading and installing of useless PDB debugging files",
-          "Significantly smaller archive size (compressed from 7.8 to 5/5.2 GB)",
-          "Installation takes 1-3 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: up to 11 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 3 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },
       "details_version": 1,

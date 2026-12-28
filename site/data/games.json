@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-28T18:17:24.592011+00:00",
+  "generated_at": "2026-12-28T18:18:37.781331+00:00",
   "source_pages": 835,
   "last_full_scan_at": "2026-12-28T17:13:42.811761+00:00",
   "games": [
@@ -16,7 +16,60 @@
         "First-person",
         "3D"
       ],
-      "repack_size": "1.1 GB"
+      "repack_size": "1.1 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/70/cc/70cc7abd-d696-4318-bb4d-e4b615591199.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/70/cc/70cc7abd-d696-4318-bb4d-e4b615591199.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/5c/4a/5c4a4730-10a6-4894-899c-69920e4e0399.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/5c/4a/5c4a4730-10a6-4894-899c-69920e4e0399.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/38/28/3828c19b-5500-499c-a1d4-fed198c7c637.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/38/28/3828c19b-5500-499c-a1d4-fed198c7c637.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ed/14/ed145d0a-f91e-4b5f-b807-a0547109d187.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ed/14/ed145d0a-f91e-4b5f-b807-a0547109d187.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b2/b0/b2b0fd60-807f-4a68-b60d-06aae79c3859.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b2/b0/b2b0fd60-807f-4a68-b60d-06aae79c3859.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/e4/d9/e4d92e88-9b43-432a-988a-1b3f00324907.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e4/d9/e4d92e88-9b43-432a-988a-1b3f00324907.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-28T18:18:37.780085+00:00",
+      "details": {
+        "description": "Showtimes\nLicense the movies you want to show, then drag them into each theater’s schedule. Exclusive movies go to auction. You can also pay to enter a film festival, or screen your own video files.\nBox office\nCustomers tell you which movie they want, how many seats they need and which row they’d like. Pick the seats, take cash or card and give back the right change. There’s a line behind them, and people do leave.\nPopcorn and drinks\nStart the popcorn machine, fill the boxes and hand them over the counter. Drinks have a fill line, and the game rates every pour.\nKeep order\nSome people light up in the middle of the movie, others film the screen. Find them on the security cameras, then go in and slap them. Or hire a guard.\nCleaning, repairs and staff\nFloors get dirty and machines break down. At first you’re the one holding the mop and the wrench. Later you can hire cashiers, snack bar staff, cleaners, technicians and guards.\nWalls, floors and signs\nPaint the walls, change the floors and choose a sign for the front of the building. Then type in your cinema’s name and pick its color.\nTheater themes\nDecorate each theater for horror, romance, action, war or sci-fi. The seats can be upgraded too.\nArcade\nUnlock the arcade area and put in claw machines, arcade cabinets and a boxing machine. Customers stop by to play.\nDrive-in\nCars buy their tickets at the booth and park in front of the big outdoor screen. When they order food, take it over yourself or send a waiter.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Cinema.Simulator.2027-TENOKE ISO release: tenoke-cinema.simulator.2027.iso (2,918,639,616 bytes)",
+          "Cinema.Simulator.2027.Update.v1.2-TENOKE (74 MB) & Cinema.Simulator.2027.Update.v1.5-TENOKE (767 MB) applied over",
+          "Game version: v1.5",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from cumulative 3.5 to 1.1 GB)",
+          "Installation takes less than a minute",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 3.1 GB",
+          "Language can be changed in game settings",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-28T18:18:37.780085+00:00"
     },
     {
       "id": "maseylia-echoes-of-the-past",

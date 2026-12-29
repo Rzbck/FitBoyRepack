@@ -1,9 +1,89 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-28T19:09:11.352423+00:00",
-  "source_pages": 835,
+  "generated_at": "2026-12-29T05:11:24.279504+00:00",
+  "source_pages": 836,
   "last_full_scan_at": "2026-12-28T17:13:42.811761+00:00",
   "games": [
+    {
+      "id": "hatsune-miku-project-diva-mega-mix",
+      "title": "Hatsune Miku: Project DIVA Mega Mix+: VIP Edition – v1.04 + 2 DLCs",
+      "source_url": "https://fitgirl-repacks.site/hatsune-miku-project-diva-mega-mix/",
+      "image_url": "https://i7.imageban.ru/out/2026/12/29/a996d4741242cd7bc849d897da78f795.jpg",
+      "post_date": "2026-12-29T07:00:23+03:00",
+      "genres": [
+        "Arcade",
+        "Rhythm",
+        "3D"
+      ],
+      "repack_size": "23 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/a2/05/a20523f1-8d0f-4e3f-b59d-f7771815f64b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a2/05/a20523f1-8d0f-4e3f-b59d-f7771815f64b.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/5c/04/5c0462db-1644-4243-957d-69a427d6c6c2.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/5c/04/5c0462db-1644-4243-957d-69a427d6c6c2.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/da/fb/dafb91bf-a677-4739-a7ec-15ec11f1edb4.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/da/fb/dafb91bf-a677-4739-a7ec-15ec11f1edb4.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a5/04/a5049901-2bdc-48bd-955c-f02ce1814306.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a5/04/a5049901-2bdc-48bd-955c-f02ce1814306.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b8/2e/b82e5d1a-555a-4f08-8473-7fee986482d1.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b8/2e/b82e5d1a-555a-4f08-8473-7fee986482d1.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ce/e7/cee7692e-572d-4b9d-803b-ba5842fec075.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ce/e7/cee7692e-572d-4b9d-803b-ba5842fec075.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
+      "details": {
+        "description": "Take center stage in Hatsune Miku’s premier rhythm game starring the world’s #1 virtual pop star! From a stunner setlist of songs to an enormous wardrobe to style, this is the ultimate tour with Hatsune Miku, Kagamine Rin and Len, Megurine Luka, MEIKO and KAITO – all it needs is you.\nStart by choosing a song, then tap and hold buttons at the right time with the icons on-screen. It’s simple to grasp, and challenging to master. Vibe with the music videos on Easy or aim for a high score on Extreme! Button inputs can be configured to harmonize with playstyle and accessibility preferences, supported by Steam-compatible controllers.",
+        "game_features": [
+          "Over 170 Songs",
+          "Project DIVA debuts on PC with over 170 playable songs, each accompanied by a unique music video. Get into classics like “Melt” and “Cendrillon” plus new favorites like “Catch The Wave”!",
+          "Endless Customization",
+          "Dress Miku and friends from head to toe in over 500 dazzling hairstyles, costumes, and accessories. Costumes can be tailored to every music video, making for endless possibilities.",
+          "Swap Visual Styles in One Click",
+          "Switch between two visual styles for different experiences. Enjoy the pop of the “Mega Mix” style or the gloss of the high-fidelity “Future Tone” style, and change it up anytime.",
+          "Custom T-Shirt Editor",
+          "Let Miku kickstart your fashion designer career on the big stage! Draw your own T-shirt from front to back, then debut it in a performance.",
+          "Custom Playlists",
+          "You’re the director of this concert! Curate a playlist to perfection, hit play, and let the customized music videos roll in this cinematic experience."
+        ],
+        "repack_features": [
+          "Based on Steam BuildID 11004484 release: 32.8 GB",
+          "Hypervisor Bypass (INTEL & AMD) by DenuvOwO + Goldberg emu applied over",
+          "VBS.cmd script v1.4 added",
+          "Custom launcher added for easier HV steps processing",
+          "Game version: v1.04; 2 DLCs (Item Unlock Key & Extra Song Pack) are included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 32.8 to 23.1 GB)",
+          "Installation takes 4-15 minutes (depending on your system, mostly on drive speed)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 32.8 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 4 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
+    },
     {
       "id": "quarantine-zone-the-last-check",
       "title": "Quarantine Zone: The Last Check – Deluxe Edition, v2.1.6.2804 + 8 DLCs/Bonuses",
@@ -87888,86 +87968,6 @@
           "Language can be changed in “engine\\source\\bin\\x64\\tenoke.ini”",
           "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
-    },
-    {
-      "id": "hatsune-miku-project-diva-mega-mix",
-      "title": "Hatsune Miku: Project DIVA Mega Mix+: VIP Edition – v1.04 + 2 DLCs",
-      "source_url": "https://fitgirl-repacks.site/hatsune-miku-project-diva-mega-mix/",
-      "image_url": "https://i8.imageban.ru/out/2026/03/29/924bff8fbdd2cd2e46278f072db2d1eb.jpg",
-      "post_date": "2026-03-29T22:47:23+03:00",
-      "genres": [
-        "Arcade",
-        "Rhythm",
-        "3D"
-      ],
-      "repack_size": "23.1 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/a2/05/a20523f1-8d0f-4e3f-b59d-f7771815f64b.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/a2/05/a20523f1-8d0f-4e3f-b59d-f7771815f64b.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/5c/04/5c0462db-1644-4243-957d-69a427d6c6c2.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/5c/04/5c0462db-1644-4243-957d-69a427d6c6c2.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/da/fb/dafb91bf-a677-4739-a7ec-15ec11f1edb4.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/da/fb/dafb91bf-a677-4739-a7ec-15ec11f1edb4.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/a5/04/a5049901-2bdc-48bd-955c-f02ce1814306.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/a5/04/a5049901-2bdc-48bd-955c-f02ce1814306.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/b8/2e/b82e5d1a-555a-4f08-8473-7fee986482d1.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/b8/2e/b82e5d1a-555a-4f08-8473-7fee986482d1.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/ce/e7/cee7692e-572d-4b9d-803b-ba5842fec075.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/ce/e7/cee7692e-572d-4b9d-803b-ba5842fec075.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
-      "details": {
-        "description": "Take center stage in Hatsune Miku’s premier rhythm game starring the world’s #1 virtual pop star! From a stunner setlist of songs to an enormous wardrobe to style, this is the ultimate tour with Hatsune Miku, Kagamine Rin and Len, Megurine Luka, MEIKO and KAITO – all it needs is you.\nStart by choosing a song, then tap and hold buttons at the right time with the icons on-screen. It’s simple to grasp, and challenging to master. Vibe with the music videos on Easy or aim for a high score on Extreme! Button inputs can be configured to harmonize with playstyle and accessibility preferences, supported by Steam-compatible controllers.",
-        "game_features": [
-          "Over 170 Songs",
-          "Project DIVA debuts on PC with over 170 playable songs, each accompanied by a unique music video. Get into classics like “Melt” and “Cendrillon” plus new favorites like “Catch The Wave”!",
-          "Endless Customization",
-          "Dress Miku and friends from head to toe in over 500 dazzling hairstyles, costumes, and accessories. Costumes can be tailored to every music video, making for endless possibilities.",
-          "Swap Visual Styles in One Click",
-          "Switch between two visual styles for different experiences. Enjoy the pop of the “Mega Mix” style or the gloss of the high-fidelity “Future Tone” style, and change it up anytime.",
-          "Custom T-Shirt Editor",
-          "Let Miku kickstart your fashion designer career on the big stage! Draw your own T-shirt from front to back, then debut it in a performance.",
-          "Custom Playlists",
-          "You’re the director of this concert! Curate a playlist to perfection, hit play, and let the customized music videos roll in this cinematic experience."
-        ],
-        "repack_features": [
-          "Based on Steam BuildID 11004484 release: 32.8 GB",
-          "Hypervisor Bypass (INTEL & AMD) by DenuvOwO + Goldberg emu applied over",
-          "VBS.cmd script v1.4 added",
-          "Custom launcher added for easier HV steps processing",
-          "Game version: v1.04; 2 DLCs (Item Unlock Key & Extra Song Pack) are included and activated",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Significantly smaller archive size (compressed from 32.8 to 23.1 GB)",
-          "Installation takes 4-15 minutes (depending on your system, mostly on drive speed)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 32.8 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 4 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },
       "details_version": 1,

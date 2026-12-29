@@ -1348,6 +1348,16 @@
       "action": "excluded-new"
     },
     {
+      "id": "hatsune-miku-project-diva-mega-mix-repack-updated",
+      "title": "Hatsune Miku: Project DIVA Mega Mix+ Repack Updated",
+      "source_url": "https://fitgirl-repacks.site/hatsune-miku-project-diva-mega-mix-repack-updated/",
+      "classification": "non_game",
+      "reason": "repack-update-post",
+      "score": 0,
+      "signals": [],
+      "action": "excluded-new"
+    },
+    {
       "id": "heads-will-roll-reforged-repack-updated-4",
       "title": "Heads Will Roll: Reforged Repack Updated",
       "source_url": "https://fitgirl-repacks.site/heads-will-roll-reforged-repack-updated-4/",
@@ -5037,8 +5047,10 @@
       "source_url": "https://fitgirl-repacks.site/updates-digest-for-december-22-2026/",
       "classification": "non_game",
       "reason": "updates-digest",
-      "score": 1,
+      "score": 7,
       "signals": [
+        "genres",
+        "repack-size",
         "image"
       ],
       "action": "excluded-new"
@@ -5077,10 +5089,8 @@
       "source_url": "https://fitgirl-repacks.site/updates-digest-for-december-23-2026/",
       "classification": "non_game",
       "reason": "updates-digest",
-      "score": 7,
+      "score": 1,
       "signals": [
-        "genres",
-        "repack-size",
         "image"
       ],
       "action": "excluded-new"

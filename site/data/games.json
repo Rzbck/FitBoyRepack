@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-29T06:41:37.902339+00:00",
+  "generated_at": "2026-12-29T06:42:44.969984+00:00",
   "source_pages": 836,
   "last_full_scan_at": "2026-12-28T17:13:42.811761+00:00",
   "games": [
@@ -15,7 +15,60 @@
         "First-person",
         "3D"
       ],
-      "repack_size": "3.5 GB"
+      "repack_size": "3.5 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/a5/04/a5049f2e-9b51-41f3-9641-e4dbd2d243ce.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a5/04/a5049f2e-9b51-41f3-9641-e4dbd2d243ce.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/d2/7e/d27e859d-4b46-45e9-b652-be5b0b95735b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d2/7e/d27e859d-4b46-45e9-b652-be5b0b95735b.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/43/72/4372f999-ba78-4b19-b83a-b31de8bf3ccb.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/43/72/4372f999-ba78-4b19-b83a-b31de8bf3ccb.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/16/18/1618653a-3d2b-4330-9aad-3530778f61ef.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/16/18/1618653a-3d2b-4330-9aad-3530778f61ef.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a5/e0/a5e057ba-e117-44db-8c8c-b6c804a44dd6.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a5/e0/a5e057ba-e117-44db-8c8c-b6c804a44dd6.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/08/dc/08dc16f1-3f7f-4c82-aa80-0b0ae9486920.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/08/dc/08dc16f1-3f7f-4c82-aa80-0b0ae9486920.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-29T06:42:44.968240+00:00",
+      "details": {
+        "description": "Welcome to Miami Beach\n. Sun, sand, and money are in the air. You start with empty pockets and work your way up in this laid-back first-person simulation. Collect cash, improve your reputation, and enjoy fun, slightly chaotic gameplay with hustles and amusing minigames. In the end, only one thing matters:\nCash is King\nand you want the crown.\nBuild your own street empire\nYou buy and place vending machines, sell lemonade on the beach, and invest your earnings to steadily expand your own little empire.\nCasual gameplay with a feel-good vibe\nWith hard work, a bit of luck, and a pinch of chaos, you fill your cash register, level up your business, and enjoy that good feeling when your balance grows faster than your sunburn.\nImprove your reputation & keep the neighborhood clean\nYour rise depends on your reputation. Keep the neighborhood clean, remove graffiti, and help people stay cool under the sun. The more popular you become, the more opportunities open up for you.\nFun minigames & charming chaos\nWater gun, broom, or newspaper stand: every minigame brings variety, cash, or popularity, plus that wonderful “Just one quick thing …” effect that keeps you playing longer than you planned.\nUnique characters & quirky jobs\nColorful personalities like Siggi Sunshine, Rico Cartón, Selma Slots, and Lenny accompany you on your journey and bring you jobs, tips, and new opportunities in the streets of the Sunshine State.\nFurnish your apartment\nEarn enough cash for your own apartment, shop for furniture at Sofa King, and make your home just the way you like it.\nYour wealth\nStore your earnings safely in the safe, plan new investments, and keep an eye on every dollar as you rise from a small-time beach hustler to a local mini mogul.\nNow go restock the newspapers, grab your broom and water gun, head out into the streets, leave your mark on this city, and never forget:\nCash is King\n.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Cash_is-King_Business_Simulator-Razor1911 ISO release: rzr-cashisking.iso (6,336,151,552 bytes)",
+          "Game version: v1.2.1; 2 DLCs (Supporter Pack + The Official Book) are included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 5.9 GB to 3.5 GB)",
+          "Installation takes 2-4 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 12.3 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-29T06:42:44.968240+00:00"
     },
     {
       "id": "hatsune-miku-project-diva-mega-mix",

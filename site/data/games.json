@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-29T21:32:52.056879+00:00",
+  "generated_at": "2026-12-29T21:33:56.277520+00:00",
   "source_pages": 836,
   "last_full_scan_at": "2026-12-29T17:20:58.374278+00:00",
   "games": [
@@ -14,7 +14,60 @@
         "Incremental game",
         "3D"
       ],
-      "repack_size": "736 MB"
+      "repack_size": "736 MB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/6a/66/6a66ccd5-856c-4e02-810b-fd59d702cebf.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/6a/66/6a66ccd5-856c-4e02-810b-fd59d702cebf.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/1e/43/1e431e08-13fa-46d1-b4c8-0274ffee3b88.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/1e/43/1e431e08-13fa-46d1-b4c8-0274ffee3b88.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/e0/ee/e0ee666b-1fb8-4050-af78-74b95e83b5fa.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e0/ee/e0ee666b-1fb8-4050-af78-74b95e83b5fa.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ad/6d/ad6dccd9-52a3-4ace-bfc2-e7e9b0f6be72.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ad/6d/ad6dccd9-52a3-4ace-bfc2-e7e9b0f6be72.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ea/4e/ea4e5b34-7b8f-4390-be6e-3912f482cf48.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ea/4e/ea4e5b34-7b8f-4390-be6e-3912f482cf48.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/fe/ee/feee1023-740d-4d00-a71b-5849ab440e8d.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/fe/ee/feee1023-740d-4d00-a71b-5849ab440e8d.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-29T21:33:56.276718+00:00",
+      "details": {
+        "description": "Chill with You : Lo-Fi Story is a Lo-Fi Productivity Visual Novel game where you work at your desk alongside Satone, an imaginative girl who loves writing novels. Customize the Lofi music, ambient sounds, and scenery that reflect Satone’s emotions to enhance your focus! The more time you spend working together, the deeper your bond will grow—perhaps you’ll even connect with Satone on a deeper level…?\nEmotionally Expressive Music to Maximize Focus\nWhether you want to relax and work at a leisurely pace or boost your motivation with emotionally engaging melodies,\nChill Talk\noffers a variety of original songs tailored for different work scenarios.\nImmerse yourself in deep focus while listening to high-quality music from talented sound artists.\nA Wide Variety of Nature Sounds to Awaken Your Instincts\nSometimes, it’s best to turn off the music and listen to the soothing sounds of nature. Let the sound of wind, rain, and other natural elements sharpen your senses and create a deeply immersive work environment.\nCustomize the ambient sounds to suit your preferences.\nPomodoro Timer for Maximum Productivity\nSet up a Pomodoro timer before you start working to manage your break times effectively. Taking short, regular breaks helps maintain maximum concentration and efficiency.\nSatone’s Hidden Feelings\nDuring your break, take time to interact with Satone. The “precious moments” you share while working together will deepen your relationship, and if you build enough trust, she may eventually open her heart to you.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Chill.with.You.Lo-Fi.Story.The.Dream.Ahead.of.Us-TENOKE ISO release: tenoke-chill.with.you.lo-fi.story.the.dream.ahead.of.us.iso (3,437,520,896 bytes)",
+          "Game version: v2.0.1",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "Bonus OST in WAV format nullified, NOTHING re-encoded. Bonus OST in MP3 format is included by default",
+          "Significantly smaller archive size (compressed from 3.2 GB to 736 MB)",
+          "Installation takes 1-2 minutes",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 3.2 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-29T21:33:56.276718+00:00"
     },
     {
       "id": "little-corners",

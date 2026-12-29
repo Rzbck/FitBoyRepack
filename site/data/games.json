@@ -1,9 +1,22 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-29T05:11:24.279504+00:00",
+  "generated_at": "2026-12-29T06:41:37.902339+00:00",
   "source_pages": 836,
   "last_full_scan_at": "2026-12-28T17:13:42.811761+00:00",
   "games": [
+    {
+      "id": "cash-is-king-business-simulator",
+      "title": "Cash is King! Business Simulator: Supporter Edition – v1.2.1 + 2 DLCs",
+      "source_url": "https://fitgirl-repacks.site/cash-is-king-business-simulator/",
+      "image_url": "https://i1.imageban.ru/out/2026/12/29/4506178546b5b72fe50624f96761ac34.jpg",
+      "post_date": "2026-12-29T09:40:23+03:00",
+      "genres": [
+        "Lifestyle",
+        "First-person",
+        "3D"
+      ],
+      "repack_size": "3.5 GB"
+    },
     {
       "id": "hatsune-miku-project-diva-mega-mix",
       "title": "Hatsune Miku: Project DIVA Mega Mix+: VIP Edition – v1.04 + 2 DLCs",

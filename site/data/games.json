@@ -1,9 +1,89 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-29T06:42:44.969984+00:00",
+  "generated_at": "2026-12-29T09:22:06.029559+00:00",
   "source_pages": 836,
   "last_full_scan_at": "2026-12-28T17:13:42.811761+00:00",
   "games": [
+    {
+      "id": "crimson-desert",
+      "title": "Crimson Desert Enhanced: Deluxe Edition, v2.07.01 + 6 DLCs/Bonuses",
+      "source_url": "https://fitgirl-repacks.site/crimson-desert/",
+      "image_url": "https://i4.imageban.ru/out/2026/12/29/47259ec4db0e744aad5b3c9881dce563.jpg",
+      "post_date": "2026-12-29T11:30:31+03:00",
+      "genres": [
+        "RPG",
+        "Open world",
+        "Third-person",
+        "3D"
+      ],
+      "repack_size": "81.1 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/31/9f/319f3003-0618-4d0d-853f-f3f7c455724e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/31/9f/319f3003-0618-4d0d-853f-f3f7c455724e.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ab/0a/ab0a87d8-b85e-48b2-91c2-5dfa468edc30.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ab/0a/ab0a87d8-b85e-48b2-91c2-5dfa468edc30.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b8/bc/b8bccaeb-92e2-4dfe-bf86-532b5846f9bc.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b8/bc/b8bccaeb-92e2-4dfe-bf86-532b5846f9bc.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/0d/f1/0df19b8a-7ff3-40d4-89a3-061fe0f96ffb.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/0d/f1/0df19b8a-7ff3-40d4-89a3-061fe0f96ffb.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b7/a7/b7a7d4b2-9c68-46a5-a08a-0d9c78fa1f55.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b7/a7/b7a7d4b2-9c68-46a5-a08a-0d9c78fa1f55.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/21/1b/211b7e85-9898-4126-8622-96d9529c4834.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/21/1b/211b7e85-9898-4126-8622-96d9529c4834.jpg.240p.jpg"
+        }
+      ],
+      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
+      "media_version": 7,
+      "details": {
+        "description": "Crimson Desert is an open-world action-adventure set on the continent of Pywel. Join Kliff on his journey to rebuild the Greymane faction and to save the land from a looming threat. From vast wilderness and cities to ruins and the mysterious Abyss, forge your path through battles and discovery.\nOn the continent of Pywel, the rival factions of Pailune maintained a tense balance. At Kliff’s side stood his steadfast Greymane comrades, but a devastating ambush in the deep of night by their sworn enemies the Black Bears leaves members of the Greymanes dead or scattered across the continent.\nKliff – having lost his family in all but name – is determined to reunite with the survivors and rebuild the faction. But on a journey where alliances are forged, dangers abound, and mysterious factions are uncovered, Kliff will meet those who seek to upend the very order of the continent and face a mission unlike any he has ever known.",
+        "game_features": [
+          "EXPLORE A WORLD OF DISCOVERY",
+          "Welcome to Pywel. Here you’ll find stretches of natural beauty and wilderness – from green plains and woods to arid deserts and rugged mountains – alongside bustling cities and quiet hamlets inhabited by residents from all walks of life. Between destinations, you will come across landmarks, ancient ruins, hidden treasures, and other points of interest that will draw your curiosity to wander. Your journey will also inevitably take you skyward to the mysterious realm known as the Abyss, where a my",
+          "FORGE YOUR OWN COMBAT",
+          "On the unforgiving battlefields of Crimson Desert, there is no single path to victory.​ Grow your arsenal of skills, weapons, and equipment – and decide how you want to use them. Powerful weapon skills can be paired with hard-hitting bare-hand hits and kicks, as well as a wide range of grapples to create seamless chains of attacks. Acquire weapons like swords, spears, greatswords, axes, dual wields, various ranged weapons, and more, and unleash powerful abilities and elemental enhancements throu",
+          "LIFE IN PYWEL",
+          "Pywel isn’t just a continent of battles and exploration. It’s a world where many of the smaller moments also shape your journey and make up your day-to-day life. Upgrade the Greymane camp, the starting point in the path to reclaiming the Greymanes’ lost homeland of Pailune. Gather resources, cook, fish, hunt, and partake in the other various activities of Pywel for stat replenishment, making your equipment stronger, and more. Along the way, enjoy some leisure time by playing minigames with the l"
+        ],
+        "repack_features": [
+          "Based on Steam BuildID 24934353 release: 147.8 GB",
+          "Hypervisor Bypass (INTEL & AMD) by DenuvOwO + Goldberg emu applied over",
+          "Many antiviruses, including Windows Defender are now marking HV files as rootkits, rendering games unplayable. To avoid it either turn off AV completely, or add source/target installation folders to exclusions",
+          "VBS.cmd script v1.9 added",
+          "Custom launcher added for easier HV steps processing",
+          "Game version: v2.00.00 (Enhanced Edition); 4 DLCs (Pre Order Pack, Deluxe Pack, Ultimate Pack, Soundtrack) are included",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of non-English voiceover packs & bonus soundtrack. English VOs are included by default",
+          "Chinese & Korean voiceovers must be installed by default as well – don’t skip them!",
+          "Significantly smaller archive size (compressed from 147.8 to 68.4~80.1 GB, depending on selected components)",
+          "Installation takes 7-25 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up tp 147.8 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
+    },
     {
       "id": "cash-is-king-business-simulator",
       "title": "Cash is King! Business Simulator: Supporter Edition – v1.2.1 + 2 DLCs",
@@ -39333,86 +39413,6 @@
           "Installation takes 3-10 minutes (depending on your system)",
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: 39.8 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
-    },
-    {
-      "id": "crimson-desert",
-      "title": "Crimson Desert Enhanced: Deluxe Edition, v2.00.00 + 4 DLCs/Bonuses",
-      "source_url": "https://fitgirl-repacks.site/crimson-desert/",
-      "image_url": "https://i5.imageban.ru/out/2026/08/28/c8461a7c987aa673d61f8862086bd1a7.jpg",
-      "post_date": "2026-08-28T03:30:31+03:00",
-      "genres": [
-        "RPG",
-        "Open world",
-        "Third-person",
-        "3D"
-      ],
-      "repack_size": "68.4 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/31/9f/319f3003-0618-4d0d-853f-f3f7c455724e.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/31/9f/319f3003-0618-4d0d-853f-f3f7c455724e.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/ab/0a/ab0a87d8-b85e-48b2-91c2-5dfa468edc30.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/ab/0a/ab0a87d8-b85e-48b2-91c2-5dfa468edc30.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/b8/bc/b8bccaeb-92e2-4dfe-bf86-532b5846f9bc.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/b8/bc/b8bccaeb-92e2-4dfe-bf86-532b5846f9bc.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/0d/f1/0df19b8a-7ff3-40d4-89a3-061fe0f96ffb.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/0d/f1/0df19b8a-7ff3-40d4-89a3-061fe0f96ffb.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/b7/a7/b7a7d4b2-9c68-46a5-a08a-0d9c78fa1f55.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/b7/a7/b7a7d4b2-9c68-46a5-a08a-0d9c78fa1f55.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/21/1b/211b7e85-9898-4126-8622-96d9529c4834.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/21/1b/211b7e85-9898-4126-8622-96d9529c4834.jpg.240p.jpg"
-        }
-      ],
-      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
-      "media_version": 7,
-      "details": {
-        "description": "Crimson Desert is an open-world action-adventure set on the continent of Pywel. Join Kliff on his journey to rebuild the Greymane faction and to save the land from a looming threat. From vast wilderness and cities to ruins and the mysterious Abyss, forge your path through battles and discovery.\nOn the continent of Pywel, the rival factions of Pailune maintained a tense balance. At Kliff’s side stood his steadfast Greymane comrades, but a devastating ambush in the deep of night by their sworn enemies the Black Bears leaves members of the Greymanes dead or scattered across the continent.\nKliff – having lost his family in all but name – is determined to reunite with the survivors and rebuild the faction. But on a journey where alliances are forged, dangers abound, and mysterious factions are uncovered, Kliff will meet those who seek to upend the very order of the continent and face a mission unlike any he has ever known.",
-        "game_features": [
-          "EXPLORE A WORLD OF DISCOVERY",
-          "Welcome to Pywel. Here you’ll find stretches of natural beauty and wilderness – from green plains and woods to arid deserts and rugged mountains – alongside bustling cities and quiet hamlets inhabited by residents from all walks of life. Between destinations, you will come across landmarks, ancient ruins, hidden treasures, and other points of interest that will draw your curiosity to wander. Your journey will also inevitably take you skyward to the mysterious realm known as the Abyss, where a my",
-          "FORGE YOUR OWN COMBAT",
-          "On the unforgiving battlefields of Crimson Desert, there is no single path to victory.​ Grow your arsenal of skills, weapons, and equipment – and decide how you want to use them. Powerful weapon skills can be paired with hard-hitting bare-hand hits and kicks, as well as a wide range of grapples to create seamless chains of attacks. Acquire weapons like swords, spears, greatswords, axes, dual wields, various ranged weapons, and more, and unleash powerful abilities and elemental enhancements throu",
-          "LIFE IN PYWEL",
-          "Pywel isn’t just a continent of battles and exploration. It’s a world where many of the smaller moments also shape your journey and make up your day-to-day life. Upgrade the Greymane camp, the starting point in the path to reclaiming the Greymanes’ lost homeland of Pailune. Gather resources, cook, fish, hunt, and partake in the other various activities of Pywel for stat replenishment, making your equipment stronger, and more. Along the way, enjoy some leisure time by playing minigames with the l"
-        ],
-        "repack_features": [
-          "Based on Steam BuildID 24934353 release: 147.8 GB",
-          "Hypervisor Bypass (INTEL & AMD) by DenuvOwO + Goldberg emu applied over",
-          "Many antiviruses, including Windows Defender are now marking HV files as rootkits, rendering games unplayable. To avoid it either turn off AV completely, or add source/target installation folders to exclusions",
-          "VBS.cmd script v1.9 added",
-          "Custom launcher added for easier HV steps processing",
-          "Game version: v2.00.00 (Enhanced Edition); 4 DLCs (Pre Order Pack, Deluxe Pack, Ultimate Pack, Soundtrack) are included",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Selective Download feature: you may skip downloading and installing of non-English voiceover packs & bonus soundtrack. English VOs are included by default",
-          "Chinese & Korean voiceovers must be installed by default as well – don’t skip them!",
-          "Significantly smaller archive size (compressed from 147.8 to 68.4~80.1 GB, depending on selected components)",
-          "Installation takes 7-25 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: up tp 147.8 GB",
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"

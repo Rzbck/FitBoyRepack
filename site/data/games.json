@@ -1,9 +1,85 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-29T21:33:56.277520+00:00",
+  "generated_at": "2026-12-29T22:25:14.769136+00:00",
   "source_pages": 836,
   "last_full_scan_at": "2026-12-29T17:20:58.374278+00:00",
   "games": [
+    {
+      "id": "dispatch",
+      "title": "Dispatch: Complete Bundle, v1.0.19512 + 2 DLC/Bonuses",
+      "source_url": "https://fitgirl-repacks.site/dispatch/",
+      "image_url": "https://i2.imageban.ru/out/2025/11/13/70765125cfafff2b870cbdb4c0921876.jpg",
+      "post_date": "2026-12-30T01:01:45+03:00",
+      "genres": [
+        "Adventure",
+        "Strategy",
+        "3D"
+      ],
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/3d/5d/3d5da774-d9d8-45cc-9f27-0f40f55717b2.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/3d/5d/3d5da774-d9d8-45cc-9f27-0f40f55717b2.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/98/7d/987d83ce-a492-4b90-851e-529c54eccaab.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/98/7d/987d83ce-a492-4b90-851e-529c54eccaab.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/9e/ba/9ebac1b9-aaea-44ce-9c00-e25c001c04fd.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/9e/ba/9ebac1b9-aaea-44ce-9c00-e25c001c04fd.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/47/d7/47d7a252-abf4-493b-8274-7b6b99a2bf70.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/47/d7/47d7a252-abf4-493b-8274-7b6b99a2bf70.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/93/33/9333d09a-956b-497b-aeb7-5682307fe4fd.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/93/33/9333d09a-956b-497b-aeb7-5682307fe4fd.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/17/ba/17ba762f-6811-425b-8937-c3647cc16007.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/17/ba/17ba762f-6811-425b-8937-c3647cc16007.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
+      "details": {
+        "description": "Dispatch\nis a superhero workplace comedy where choices matter. Manage a dysfunctional team of misfit heroes and strategize who to send to emergencies around the city, all while balancing office politics, personal relationships, and your own quest to become a hero.\nYou play as Robert Robertson, AKA Mecha Man, whose mech-suit is destroyed in a battle against his nemesis, forcing him to take a job at a superhero dispatch center: not as a hero, but a dispatcher. In charge of rehabilitating a group of ex-supervillains, you must manage your roster while navigating office relationships and rebuilding your suit for a shot at revenge.\nBlending narrative, strategy, and humor,\nDispatch\nexplores what it means to be a hero, whether you’re wearing a cape or behind a desk.",
+        "game_features": [
+          "SHAPE YOUR STORY",
+          "In",
+          "Dispatch",
+          ", every decision you make influences the unfolding narrative. From banter in the breakroom to life-or-death situations in the field, your choices affect your relationships with the heroes, their allegiances, and the path your own story takes.",
+          "DEPLOY YOUR HEROES",
+          "Use the strategy map to review ongoing emergencies and deploy the right (or wrong) heroes to deal with them. Balance the risks and rewards as you make tactical decisions, knowing that each choice can have lasting consequences for your team and the city.",
+          "MANAGE YOUR ROSTER",
+          "Managing heroes sometimes goes beyond their powers. Each hero comes with quirks, flaws, and baggage you’ll need to navigate to keep the team together. Upgrade their skills and unlock abilities to boost their effectiveness in the field."
+        ],
+        "repack_features": [
+          "Based on Dispatch.Complete-RUNE ISO release: rune-dispatch.complete.iso (17,569,480,704 bytes)",
+          "Game version: v1.0.16218; All 8 Episodes & Bonus “Digital Deluxe Edition Upgrade DLC” & Soundtrack are included",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "Bonus OST in WAV format ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of bonus OST in MP3 format. Bonus ArtBook & Comics are included in-game by default",
+          "Smaller archive size (compressed from 16.4 to 11.7/12.1 GB)",
+          "Installation takes 3-9 minutes (depending on your system and selected components)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 14.9 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 3 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
+    },
     {
       "id": "chill-with-you-lo-fi-story",
       "title": "Chill with You: Lo-Fi Story – v2.0.1 + Bonus OST",
@@ -123836,82 +123912,6 @@
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
-    },
-    {
-      "id": "dispatch",
-      "title": "Dispatch: Digital Deluxe Edition & Soundtrack – v1.0.16218 + All 8 Episodes + Bonus DLCs",
-      "source_url": "https://fitgirl-repacks.site/dispatch/",
-      "image_url": "https://i2.imageban.ru/out/2025/11/13/70765125cfafff2b870cbdb4c0921876.jpg",
-      "post_date": "2025-11-13T07:17:45+03:00",
-      "genres": [
-        "Adventure",
-        "Strategy",
-        "3D"
-      ],
-      "repack_size": "N/A",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/3d/5d/3d5da774-d9d8-45cc-9f27-0f40f55717b2.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/3d/5d/3d5da774-d9d8-45cc-9f27-0f40f55717b2.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/98/7d/987d83ce-a492-4b90-851e-529c54eccaab.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/98/7d/987d83ce-a492-4b90-851e-529c54eccaab.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/9e/ba/9ebac1b9-aaea-44ce-9c00-e25c001c04fd.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/9e/ba/9ebac1b9-aaea-44ce-9c00-e25c001c04fd.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/47/d7/47d7a252-abf4-493b-8274-7b6b99a2bf70.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/47/d7/47d7a252-abf4-493b-8274-7b6b99a2bf70.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/93/33/9333d09a-956b-497b-aeb7-5682307fe4fd.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/93/33/9333d09a-956b-497b-aeb7-5682307fe4fd.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/17/ba/17ba762f-6811-425b-8937-c3647cc16007.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/17/ba/17ba762f-6811-425b-8937-c3647cc16007.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
-      "details": {
-        "description": "Dispatch\nis a superhero workplace comedy where choices matter. Manage a dysfunctional team of misfit heroes and strategize who to send to emergencies around the city, all while balancing office politics, personal relationships, and your own quest to become a hero.\nYou play as Robert Robertson, AKA Mecha Man, whose mech-suit is destroyed in a battle against his nemesis, forcing him to take a job at a superhero dispatch center: not as a hero, but a dispatcher. In charge of rehabilitating a group of ex-supervillains, you must manage your roster while navigating office relationships and rebuilding your suit for a shot at revenge.\nBlending narrative, strategy, and humor,\nDispatch\nexplores what it means to be a hero, whether you’re wearing a cape or behind a desk.",
-        "game_features": [
-          "SHAPE YOUR STORY",
-          "In",
-          "Dispatch",
-          ", every decision you make influences the unfolding narrative. From banter in the breakroom to life-or-death situations in the field, your choices affect your relationships with the heroes, their allegiances, and the path your own story takes.",
-          "DEPLOY YOUR HEROES",
-          "Use the strategy map to review ongoing emergencies and deploy the right (or wrong) heroes to deal with them. Balance the risks and rewards as you make tactical decisions, knowing that each choice can have lasting consequences for your team and the city.",
-          "MANAGE YOUR ROSTER",
-          "Managing heroes sometimes goes beyond their powers. Each hero comes with quirks, flaws, and baggage you’ll need to navigate to keep the team together. Upgrade their skills and unlock abilities to boost their effectiveness in the field."
-        ],
-        "repack_features": [
-          "Based on Dispatch.Complete-RUNE ISO release: rune-dispatch.complete.iso (17,569,480,704 bytes)",
-          "Game version: v1.0.16218; All 8 Episodes & Bonus “Digital Deluxe Edition Upgrade DLC” & Soundtrack are included",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "Bonus OST in WAV format ripped, NOTHING re-encoded",
-          "Selective Download feature: you may skip downloading and installing of bonus OST in MP3 format. Bonus ArtBook & Comics are included in-game by default",
-          "Smaller archive size (compressed from 16.4 to 11.7/12.1 GB)",
-          "Installation takes 3-9 minutes (depending on your system and selected components)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: up to 14.9 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 3 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },
       "details_version": 1,

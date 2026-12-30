@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-30T18:15:50.080552+00:00",
+  "generated_at": "2026-12-30T18:17:02.611114+00:00",
   "source_pages": 836,
   "last_full_scan_at": "2026-12-30T17:31:48.845898+00:00",
   "games": [
@@ -17,7 +17,71 @@
         "Retro look",
         "Turn-based"
       ],
-      "repack_size": "1.6 GB"
+      "repack_size": "1.6 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/28/d4/28d43965-10a8-4bdd-9ba3-54c6d3274c10.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/28/d4/28d43965-10a8-4bdd-9ba3-54c6d3274c10.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a7/cf/a7cf5cf8-add8-4115-b514-a112553a54bc.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a7/cf/a7cf5cf8-add8-4115-b514-a112553a54bc.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/58/65/5865d3ec-28ea-4a18-ae57-542992d971bf.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/58/65/5865d3ec-28ea-4a18-ae57-542992d971bf.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/c3/2d/c32dff56-ebe0-476b-9ef1-62a986d9ec6d.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c3/2d/c32dff56-ebe0-476b-9ef1-62a986d9ec6d.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/f2/dd/f2ddd80d-3c69-43bb-9d2a-e7d2ea2f4a1c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/f2/dd/f2ddd80d-3c69-43bb-9d2a-e7d2ea2f4a1c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/96/dc/96dc914a-87f4-48f4-a11c-ae4c8b803658.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/96/dc/96dc914a-87f4-48f4-a11c-ae4c8b803658.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-30T18:17:02.609740+00:00",
+      "details": {
+        "description": "Many years have passed since a threat of old, which now seems distant and unreal. But with a stranger’s appearance, everything will change. Airic O’Fory brings grim tidings, a warning of impending peril: another Dark Foray that is said to consume the world of Solitas forever. This is a danger that Erika cannot escape—for only the descendants of the Elemental Clans wield the power to face it, but not on their own. Only united will they succeed.\nIf they fail, Solitas, the world as they know it, is certain to perish. Embark on a journey into the unknown, face unimaginable fears and grim forces, and wield the power of the elements to thwart the Dark Foray once and for all.\nStep into Erika’s shoes and join her on her seemingly futile mission: to find all those who have been chosen to face this dark threat. Assemble a powerful team of distinct characters who not only support each other in battle, but also help one another overcome a plethora of challenges within the game world.\nFace unspeakable creatures that are out to hunt you down. In tactical, turn-based battles, it’s up to you to find the right path to victory and utilize your party’s abilities to your advantage. But it’s not just hostile creatures and enemies that await you—sometimes it’s just as important to face your own fears.\nAlong the way, Erika, Lia, Maline, and Karen will encounter a vast cast of characters. Some will have quests for the party, others will be intent on achieving their own selfish goals—and some will offer their own perspective on the events happening in Solitas. Only one thing is certain: each of them might steer the story in a completely new direction, though which one remains to be seen.\nKey Features:\nA massive story:\nwith over 70 hours of gameplay, Elements Destiny captivates players with an emotional narrative that places a strong emphasis on character development.\nProfessional German Voice Acting:\nThe",
+        "game_features": [
+          "a cast of over 40 well-known actors who lend their voices—and their personalities—to the characters in the game world. And the cool thing is, just like Japanese in the good old days, the German voice acting is available for each language.",
+          "Classic & Modern:",
+          "Elements Destiny combines gameplay mechanics from the golden age of JRPGs with modern quality-of-life features and tight controls, complemented by a retro pixel art style featuring high-quality hand-drawn artwork.",
+          "Take a Turn",
+          ": Face off against a rich variety of creatures, enemies, and perhaps even friends in tactical, turn-based battles that remain filled with action throughout the game and never get boring!",
+          "Mechanics:",
+          "But wait, there’s more! RPG enthusiasts will find plenty to keep busy—and there’s always the classic crafting of weapons, potions, and trinkets!",
+          "Listen up!:",
+          "The game’s epic soundtrack by well-known and new composers features over 100 different tracks to underscore every situation— perfectly mixed to fit the gameplay."
+        ],
+        "repack_features": [
+          "Based on Elements_Destiny-Razor1911 ISO release: rzr-elementsdestiny.iso (3,451,815,936 bytes)",
+          "3 updates (Elements_Destiny_Update_v1.0.32-RazorDOX, Elements_Destiny_Update_v1.0.36-RazorDOX, Elements_Destiny_Update_v1.0.37-RazorDOX – 119 MB) applied over",
+          "Game version: v1.0.37",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from cumulative 3.3 to 1.6 GB)",
+          "Installation takes 2-5 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 12.5 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-30T18:17:02.609740+00:00"
     },
     {
       "id": "deck-of-haunts",

@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-30T22:39:44.922261+00:00",
+  "generated_at": "2026-12-30T22:40:57.529593+00:00",
   "source_pages": 836,
   "last_full_scan_at": "2026-12-30T17:31:48.845898+00:00",
   "games": [
@@ -18,7 +18,61 @@
         "Post-apocalypse",
         "Civilian ships"
       ],
-      "repack_size": "8.9 GB"
+      "repack_size": "8.9 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/6e/56/6e563851-6cbb-4392-8371-3f63e52f7163.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/6e/56/6e563851-6cbb-4392-8371-3f63e52f7163.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/9d/dd/9ddd022a-a41b-405a-812a-4e8c78084b6e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/9d/dd/9ddd022a-a41b-405a-812a-4e8c78084b6e.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a0/e8/a0e814fc-dc7e-4f9b-8538-cc7331bb3eb5.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a0/e8/a0e814fc-dc7e-4f9b-8538-cc7331bb3eb5.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/de/b2/deb2a470-be2a-4e77-b329-a79334537229.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/de/b2/deb2a470-be2a-4e77-b329-a79334537229.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/86/e4/86e481c3-96c4-4bb9-a7e0-3dcbd053f2c1.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/86/e4/86e481c3-96c4-4bb9-a7e0-3dcbd053f2c1.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/8c/5d/8c5db7e5-fad6-41d7-8805-52d0a19f632b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/8c/5d/8c5db7e5-fad6-41d7-8805-52d0a19f632b.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-30T22:40:57.528085+00:00",
+      "details": {
+        "description": "Become a sea captain on a post-apocalyptic Earth completely covered in water and go on an adventure in a huge open world. Sail through storms, fight and trade, capture other people’s boats or build your own, extract resources from the bottom of the ocean, reveal the secrets of the Age of Water world.\nWater post-apocalypse\nThe ocean destroyed a once great civilization, but people survived and adapted. They built settlements on the roofs of tall buildings and the tops of other man-made structures. People travel across the ocean in tiny boats and huge combat vessels. The ocean provides everything they need, including extractable resources on the seabed. And yet, the dream of real land is still alive.\nTrue open world\nExplore the world at your own pace, discover new settlements and meet their inhabitants. Complete tasks, search for and extract valuable resources from the bottom of the ocean, earn money on trade or simply sell the artifacts you have obtained, and when you get the idea of how this world works, build your own base.\nHundreds of unique ships\nBuild boats from scratch or modify existing ones. Players have access to dozens of hulls and hundreds of parts, from which they can assemble anything ranging from a small boat to a hefty vessel 30 meters long, and then install equipment, armor and weapons. It’s important not to forget to gather a team of good crewmembers so that there is someone to stand behind machine guns and cannons or do other work on board.\nFierce naval battles\nPirates are always waiting for you at sea, and in some cases more aggressive players even start to chase you, so do not forget to install enough guns on your deck. You can destroy an enemy vessel, or you can capture it in battle and take it for yourself forever. Adventures might also get you into storming enemy fortresses and defending allied settlements!\nPersonal naval base\nThis shelter is reliably protected from enemies, and it allows a player to organize the production of everything that the captain may need on it. Build factories for the production of equipment, weapons, hulls for boats of all sizes, as well as the necessary resources.\nFlexible balance between PvE and PvP\nAt first, you will only meet computer opponents, but later you can challenge other players if you are confident enough in your skills and gear. Always be on the lookout: if your task is to transport illegal goods, then other players may well take the quest to hunt smugglers. In Age of Water, everyone decides for themself who they are today – a peaceful traveler or a bloodthirsty pirate.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Age.of.Water-RUNE ISO release: rune-age.of.water.iso (16,115,564,544 bytes)",
+          "Game version: v1.0.229.3919; DLCs are tied to online and don’t work in offline mode",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of Russian & Chinese voiceovers",
+          "Significantly smaller archive size (compressed from 15 to 8.9~9.4 GB, depending on selected components)",
+          "Installation takes 3-10 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 16.8 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-30T22:40:57.528085+00:00"
     },
     {
       "id": "demonologist",

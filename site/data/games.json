@@ -1,9 +1,93 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-30T18:17:02.611114+00:00",
+  "generated_at": "2026-12-30T19:34:02.045270+00:00",
   "source_pages": 836,
   "last_full_scan_at": "2026-12-30T17:31:48.845898+00:00",
   "games": [
+    {
+      "id": "shin-megami-tensei-v-vengeance-pc",
+      "title": "Shin Megami Tensei V: Vengeance – Digital Deluxe Edition, v1.0.3a + 7 DLCs",
+      "source_url": "https://fitgirl-repacks.site/shin-megami-tensei-v-vengeance-pc/",
+      "image_url": "https://i1.imageban.ru/out/2026/03/27/0a33595a7b35edc395761f145a5f2c93.jpg",
+      "post_date": "2026-12-30T22:10:42+03:00",
+      "genres": [
+        "RPG",
+        "Third-person",
+        "3D",
+        "Post-apocalypse",
+        "Japanese"
+      ],
+      "repack_size": "25.1 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/78/03/78035f56-565b-40f1-9304-90e219428380.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/78/03/78035f56-565b-40f1-9304-90e219428380.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/fa/90/fa90f197-3cf2-4347-9278-789fcd55c7b0.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/fa/90/fa90f197-3cf2-4347-9278-789fcd55c7b0.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/68/3f/683f62a4-24db-49de-bc57-ef1ca83ad18c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/68/3f/683f62a4-24db-49de-bc57-ef1ca83ad18c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/d3/c4/d3c4504f-4ca6-4330-9629-00c14f627da8.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d3/c4/d3c4504f-4ca6-4330-9629-00c14f627da8.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/96/c4/96c4b2cf-6cfc-4fb0-a6a4-c49f0331a5a2.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/96/c4/96c4b2cf-6cfc-4fb0-a6a4-c49f0331a5a2.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/bd/7b/bd7ba9c0-8fc9-47b2-9430-c6e3ad771863.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/bd/7b/bd7ba9c0-8fc9-47b2-9430-c6e3ad771863.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
+      "details": {
+        "description": "Become a mighty demigod and battle through a decimated Tokyo in a war between angels and demons. Make new allies along your journey, engage in intense, turn-based combat, recruit hundreds of demons and forge your own path to dictate the fate of all existence.\nA TALE OF VENGEANCE OR CREATION – Experience two complete story paths in Shin Megami Tensei V: Vengeance, both filled with conflicting and tragic choices, forcing you to confront which ideologies you are willing to fight for. As order and chaos crumble around you, forge your own path to dictate the fate of humanity. “Canon of Vengeance” – a dramatic tale of revenge by the fallen, centered around new characters and an enigmatic cohort of demons, the Qadištu, who plot their own dark designs apart from the war of those who fight to maintain order and those who seek to defy it. “Canon of Creation” – an eternal conflict between angels and demons, in which the protagonist fights for the world’s fate.\nEXPLORE A POST-APOCALYPTIC WORLD – Battle through a decimated Tokyo, reduced to an expansive wasteland and overrun by mythical demons. Roam across wide, open areas and explore new locations for life-saving items or encounter a multitude of demons to battle or befriend as allies, including dozens of newly added demons to this game.\nTHE DEFINITIVE VERSION OF SHIN MEGAMI TENSEI V – Fully evolved with stunning visuals for modern consoles, the dark lore, unnerving atmosphere, and beautiful and monstrous demons are back and better than ever. Massively expanded with new areas, demons, and music, Shin Megami Tensei V: Vengeance features more accessible gameplay, an improved battle system, new demon experiences, and greater field exploration.",
+        "game_features": [
+          "Intense, Turn-Based Combat System",
+          "Over 270 Demons to Recruit and Command",
+          "Explore a New Post-Apocalyptic Tokyo",
+          "Make New Allies Along Your Journey",
+          "Included DLCs:",
+          "2 Sacred Treasure Sets",
+          "Safety Difficulty",
+          "Mitama Dance of Wealth",
+          "Mitama Dance of EXP",
+          "Mitama Dance of Miracles",
+          "Demon Subquest – Sakura Cinders of the East",
+          "Demon Subquest – Holy Will and Profane Dissent"
+        ],
+        "repack_features": [
+          "Based on Steam BuildID 17140961 release: 30.4 GB",
+          "Hypervisor Bypass (INTEL & AMD) by DenuvOwO + Goldberg emu applied over",
+          "VBS.cmd script v1.4 added",
+          "Custom launcher added for easier HV steps processing",
+          "Game version: v1.0.3; 7 DLCs are included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Slightly smaller archive size (compressed from 30.4 to 25.1 GB)",
+          "Installation takes 12-28 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 30.4 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
+    },
     {
       "id": "elements-destiny",
       "title": "Elements Destiny – v1.0.37",
@@ -88874,90 +88958,6 @@
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: 129.2 GB",
           "Language can be changed in “coldclient/steam_settings/configs.user.ini”",
-          "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
-    },
-    {
-      "id": "shin-megami-tensei-v-vengeance-pc",
-      "title": "Shin Megami Tensei V: Vengeance – Digital Deluxe Edition, v1.0.3a + 7 DLCs",
-      "source_url": "https://fitgirl-repacks.site/shin-megami-tensei-v-vengeance-pc/",
-      "image_url": "https://i1.imageban.ru/out/2026/03/27/0a33595a7b35edc395761f145a5f2c93.jpg",
-      "post_date": "2026-03-27T21:52:42+03:00",
-      "genres": [
-        "RPG",
-        "Third-person",
-        "3D",
-        "Post-apocalypse",
-        "Japanese"
-      ],
-      "repack_size": "25.1 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/78/03/78035f56-565b-40f1-9304-90e219428380.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/78/03/78035f56-565b-40f1-9304-90e219428380.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/fa/90/fa90f197-3cf2-4347-9278-789fcd55c7b0.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/fa/90/fa90f197-3cf2-4347-9278-789fcd55c7b0.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/68/3f/683f62a4-24db-49de-bc57-ef1ca83ad18c.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/68/3f/683f62a4-24db-49de-bc57-ef1ca83ad18c.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/d3/c4/d3c4504f-4ca6-4330-9629-00c14f627da8.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/d3/c4/d3c4504f-4ca6-4330-9629-00c14f627da8.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/96/c4/96c4b2cf-6cfc-4fb0-a6a4-c49f0331a5a2.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/96/c4/96c4b2cf-6cfc-4fb0-a6a4-c49f0331a5a2.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/bd/7b/bd7ba9c0-8fc9-47b2-9430-c6e3ad771863.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/bd/7b/bd7ba9c0-8fc9-47b2-9430-c6e3ad771863.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
-      "details": {
-        "description": "Become a mighty demigod and battle through a decimated Tokyo in a war between angels and demons. Make new allies along your journey, engage in intense, turn-based combat, recruit hundreds of demons and forge your own path to dictate the fate of all existence.\nA TALE OF VENGEANCE OR CREATION – Experience two complete story paths in Shin Megami Tensei V: Vengeance, both filled with conflicting and tragic choices, forcing you to confront which ideologies you are willing to fight for. As order and chaos crumble around you, forge your own path to dictate the fate of humanity. “Canon of Vengeance” – a dramatic tale of revenge by the fallen, centered around new characters and an enigmatic cohort of demons, the Qadištu, who plot their own dark designs apart from the war of those who fight to maintain order and those who seek to defy it. “Canon of Creation” – an eternal conflict between angels and demons, in which the protagonist fights for the world’s fate.\nEXPLORE A POST-APOCALYPTIC WORLD – Battle through a decimated Tokyo, reduced to an expansive wasteland and overrun by mythical demons. Roam across wide, open areas and explore new locations for life-saving items or encounter a multitude of demons to battle or befriend as allies, including dozens of newly added demons to this game.\nTHE DEFINITIVE VERSION OF SHIN MEGAMI TENSEI V – Fully evolved with stunning visuals for modern consoles, the dark lore, unnerving atmosphere, and beautiful and monstrous demons are back and better than ever. Massively expanded with new areas, demons, and music, Shin Megami Tensei V: Vengeance features more accessible gameplay, an improved battle system, new demon experiences, and greater field exploration.",
-        "game_features": [
-          "Intense, Turn-Based Combat System",
-          "Over 270 Demons to Recruit and Command",
-          "Explore a New Post-Apocalyptic Tokyo",
-          "Make New Allies Along Your Journey",
-          "Included DLCs:",
-          "2 Sacred Treasure Sets",
-          "Safety Difficulty",
-          "Mitama Dance of Wealth",
-          "Mitama Dance of EXP",
-          "Mitama Dance of Miracles",
-          "Demon Subquest – Sakura Cinders of the East",
-          "Demon Subquest – Holy Will and Profane Dissent"
-        ],
-        "repack_features": [
-          "Based on Steam BuildID 17140961 release: 30.4 GB",
-          "Hypervisor Bypass (INTEL & AMD) by DenuvOwO + Goldberg emu applied over",
-          "VBS.cmd script v1.4 added",
-          "Custom launcher added for easier HV steps processing",
-          "Game version: v1.0.3; 7 DLCs are included and activated",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Slightly smaller archive size (compressed from 30.4 to 25.1 GB)",
-          "Installation takes 12-28 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 30.4 GB",
-          "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
         ]

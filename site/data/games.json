@@ -1,9 +1,24 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-30T17:31:48.845898+00:00",
+  "generated_at": "2026-12-30T18:15:50.080552+00:00",
   "source_pages": 836,
   "last_full_scan_at": "2026-12-30T17:31:48.845898+00:00",
   "games": [
+    {
+      "id": "elements-destiny",
+      "title": "Elements Destiny – v1.0.37",
+      "source_url": "https://fitgirl-repacks.site/elements-destiny/",
+      "image_url": "https://i1.imageban.ru/out/2026/12/30/f54d96cd5d2457c032ffc3ff29592cd2.jpg",
+      "post_date": "2026-12-30T21:05:43+03:00",
+      "genres": [
+        "RPG",
+        "Top-down",
+        "2D",
+        "Retro look",
+        "Turn-based"
+      ],
+      "repack_size": "1.6 GB"
+    },
     {
       "id": "deck-of-haunts",
       "title": "Deck of Haunts: Golden Heart Edition – v1.47b + DLC",

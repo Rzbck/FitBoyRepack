@@ -1,9 +1,25 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-30T21:01:29.023648+00:00",
+  "generated_at": "2026-12-30T22:39:44.922261+00:00",
   "source_pages": 836,
   "last_full_scan_at": "2026-12-30T17:31:48.845898+00:00",
   "games": [
+    {
+      "id": "age-of-water",
+      "title": "Age of Water – v1.0.229.3919",
+      "source_url": "https://fitgirl-repacks.site/age-of-water/",
+      "image_url": "https://i4.imageban.ru/out/2026/12/31/3c06a7503acca21ca6dcae7a52cbaa16.jpg",
+      "post_date": "2026-12-31T01:31:17+03:00",
+      "genres": [
+        "RPG",
+        "Open world",
+        "Third-person",
+        "3D",
+        "Post-apocalypse",
+        "Civilian ships"
+      ],
+      "repack_size": "8.9 GB"
+    },
     {
       "id": "demonologist",
       "title": "Demonologist – v2.4.3",

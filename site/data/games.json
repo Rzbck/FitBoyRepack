@@ -1,9 +1,77 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-30T19:49:19.662914+00:00",
+  "generated_at": "2026-12-30T21:01:29.023648+00:00",
   "source_pages": 836,
   "last_full_scan_at": "2026-12-30T17:31:48.845898+00:00",
   "games": [
+    {
+      "id": "demonologist",
+      "title": "Demonologist – v2.4.3",
+      "source_url": "https://fitgirl-repacks.site/demonologist/",
+      "image_url": "https://i1.imageban.ru/out/2023/09/30/b1473360fc052bfe60e2fc86a7699eb2.jpg",
+      "post_date": "2026-12-30T23:30:27+03:00",
+      "genres": [
+        "Action",
+        "First-person",
+        "3D",
+        "Horror"
+      ],
+      "repack_size": "31 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/44/03/44030b04-2141-45ed-a678-27e93db730f3.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/44/03/44030b04-2141-45ed-a678-27e93db730f3.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a0/a4/a0a459bf-a849-4f15-8dd7-65c5d6a93c8b.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a0/a4/a0a459bf-a849-4f15-8dd7-65c5d6a93c8b.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/27/9d/279dfd5c-7958-48c3-ab01-519608b465ca.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/27/9d/279dfd5c-7958-48c3-ab01-519608b465ca.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/8c/59/8c5923f0-6899-4c81-856c-003d5fb510a5.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/8c/59/8c5923f0-6899-4c81-856c-003d5fb510a5.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/d4/f9/d4f97c73-43f3-4b5e-88c7-cf27aa306ca4.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d4/f9/d4f97c73-43f3-4b5e-88c7-cf27aa306ca4.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/23/6e/236e0488-3e8f-4584-bc81-3b6b0e4ecf8c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/23/6e/236e0488-3e8f-4584-bc81-3b6b0e4ecf8c.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
+      "details": {
+        "description": "Demonologist is a Co-Op horror game that can be played with at least 1 and up to 4 players. Your goal is to identify the type of evil spirit in cursed places and exorcise it using your equipment, either alone or with your team.\nThe best graphics in the co-op horror genre you’ll ever play. Developed with Unreal Engine 5.\nYou will encounter random events and ghosts in every game.\nBesides talking to ghosts, be careful what you speak, cursed places will react accordingly(One word you say can open a secret door).\nYou will be able to invite other people to your safe house and you will be able to select paranormal places to play. You will have a showcase where you can show your achievements.\nWith the money you earn, you can improve your safe house or buy a new safe house. You can buy a pet that will stand with you in the safe house.\nMultiple maps and equipment to play with. Daily and weekly tasks. Unique events & missions on special dates.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Demonologist.v2.0.3-TENOKE ISO release: tenoke-demonologist.v2.0.3.iso (32,705,937,408 bytes)",
+          "Game version: v2.0.3",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 30.5 to 20.5 GB)",
+          "Installation takes 10-35 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 30.3 GB",
+          "Language can be changed in game settings",
+          "Repack uses compression library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack",
+          "Repack uses XTool library by Razor12911"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
+    },
     {
       "id": "shin-megami-tensei-v-vengeance-pc",
       "title": "Shin Megami Tensei V: Vengeance – Digital Deluxe Edition, v1.0.3a + 7 DLCs",
@@ -79636,74 +79704,6 @@
           "HDD space after installation: 55.4 GB",
           "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
-    },
-    {
-      "id": "demonologist",
-      "title": "Demonologist – v2.0.3",
-      "source_url": "https://fitgirl-repacks.site/demonologist/",
-      "image_url": "https://i1.imageban.ru/out/2023/09/30/b1473360fc052bfe60e2fc86a7699eb2.jpg",
-      "post_date": "2026-05-03T23:00:27+03:00",
-      "genres": [
-        "Action",
-        "First-person",
-        "3D",
-        "Horror"
-      ],
-      "repack_size": "20.5 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/44/03/44030b04-2141-45ed-a678-27e93db730f3.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/44/03/44030b04-2141-45ed-a678-27e93db730f3.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/a0/a4/a0a459bf-a849-4f15-8dd7-65c5d6a93c8b.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/a0/a4/a0a459bf-a849-4f15-8dd7-65c5d6a93c8b.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/27/9d/279dfd5c-7958-48c3-ab01-519608b465ca.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/27/9d/279dfd5c-7958-48c3-ab01-519608b465ca.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/8c/59/8c5923f0-6899-4c81-856c-003d5fb510a5.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/8c/59/8c5923f0-6899-4c81-856c-003d5fb510a5.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/d4/f9/d4f97c73-43f3-4b5e-88c7-cf27aa306ca4.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/d4/f9/d4f97c73-43f3-4b5e-88c7-cf27aa306ca4.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/23/6e/236e0488-3e8f-4584-bc81-3b6b0e4ecf8c.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/23/6e/236e0488-3e8f-4584-bc81-3b6b0e4ecf8c.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
-      "details": {
-        "description": "Demonologist is a Co-Op horror game that can be played with at least 1 and up to 4 players. Your goal is to identify the type of evil spirit in cursed places and exorcise it using your equipment, either alone or with your team.\nThe best graphics in the co-op horror genre you’ll ever play. Developed with Unreal Engine 5.\nYou will encounter random events and ghosts in every game.\nBesides talking to ghosts, be careful what you speak, cursed places will react accordingly(One word you say can open a secret door).\nYou will be able to invite other people to your safe house and you will be able to select paranormal places to play. You will have a showcase where you can show your achievements.\nWith the money you earn, you can improve your safe house or buy a new safe house. You can buy a pet that will stand with you in the safe house.\nMultiple maps and equipment to play with. Daily and weekly tasks. Unique events & missions on special dates.",
-        "game_features": [],
-        "repack_features": [
-          "Based on Demonologist.v2.0.3-TENOKE ISO release: tenoke-demonologist.v2.0.3.iso (32,705,937,408 bytes)",
-          "Game version: v2.0.3",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Significantly smaller archive size (compressed from 30.5 to 20.5 GB)",
-          "Installation takes 10-35 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 30.3 GB",
-          "Language can be changed in game settings",
-          "Repack uses compression library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack",
-          "Repack uses XTool library by Razor12911"
         ]
       },
       "details_version": 1,

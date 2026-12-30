@@ -736,6 +736,16 @@
       "action": "excluded-new"
     },
     {
+      "id": "demonologist-repack-updated-3",
+      "title": "Demonologist Repack Updated",
+      "source_url": "https://fitgirl-repacks.site/demonologist-repack-updated-3/",
+      "classification": "non_game",
+      "reason": "repack-update-post",
+      "score": 0,
+      "signals": [],
+      "action": "excluded-new"
+    },
+    {
       "id": "denuvo-versus-voksi",
       "title": "Denuvo versus Voksi",
       "source_url": "https://fitgirl-repacks.site/denuvo-versus-voksi/",
@@ -5143,10 +5153,8 @@
       "source_url": "https://fitgirl-repacks.site/updates-digest-for-december-23-2026/",
       "classification": "non_game",
       "reason": "updates-digest",
-      "score": 7,
+      "score": 1,
       "signals": [
-        "genres",
-        "repack-size",
         "image"
       ],
       "action": "excluded-new"
@@ -5269,10 +5277,8 @@
       "source_url": "https://fitgirl-repacks.site/updates-digest-for-december-28-2026/",
       "classification": "non_game",
       "reason": "updates-digest",
-      "score": 7,
+      "score": 1,
       "signals": [
-        "genres",
-        "repack-size",
         "image"
       ],
       "action": "excluded-new"

@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-31T20:17:52.254894+00:00",
+  "generated_at": "2026-12-31T20:19:31.933681+00:00",
   "source_pages": 836,
   "last_full_scan_at": "2026-12-31T17:33:08.301668+00:00",
   "games": [
@@ -15,7 +15,61 @@
         "2D",
         "Turn-based"
       ],
-      "repack_size": "640 MB"
+      "repack_size": "640 MB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/09/95/09954c44-a45a-440c-94a7-7f29ac096236.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/09/95/09954c44-a45a-440c-94a7-7f29ac096236.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/39/b8/39b85a2f-c525-406f-9e66-75ac75c0cd04.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/39/b8/39b85a2f-c525-406f-9e66-75ac75c0cd04.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/de/71/de718ff9-672c-4f46-b670-5b8f288e347e.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/de/71/de718ff9-672c-4f46-b670-5b8f288e347e.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/77/34/77342625-671e-4f77-9c6a-fa4e06251804.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/77/34/77342625-671e-4f77-9c6a-fa4e06251804.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/f1/ce/f1ce3d0a-f171-47ff-8319-e6e6e46f12d7.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/f1/ce/f1ce3d0a-f171-47ff-8319-e6e6e46f12d7.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/d1/39/d139835c-e544-4655-8b52-a4f91f299377.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d1/39/d139835c-e544-4655-8b52-a4f91f299377.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-12-31T20:19:31.931857+00:00",
+      "details": {
+        "description": "Card Cultivation is a card-based simulation game set in a cultivation world. In this game, everything from characters, monsters, magical artifacts, and materials are represented by cards. Even abstract concepts such as memories, insights, and inner demons are visualized as cards. You will need to manage these various cards to re-cultivate and achieve immortality within the game.\nBy dragging cards onto the operation table, you can execute different commands to create new cards. For example: combining materials to obtain magical artifacts, or combining insights to acquire mental techniques.\nThe game will include over 500 cards:\n100+ different magical artifacts\n200+ different rare materials\n50+ different mental techniques\nCraft magical artifacts and prepare for adventures in the martial world!\nWield your sword to slay monsters and gather rare materials.\nDiscover unparalleled magical artifacts and overpower gods and demons!\nYour memory is lost. Throughout the game, each action gives you the chance to retrieve lost memory fragments, uncovering parts of your lost memories, and reliving that past experience.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Card.Cultivation.v2.4.0.1-TENOKE ISO release: tenoke-card.cultivation.v2.4.0.1.iso (1,826,738,176 bytes)",
+          "Card.Cultivation.Update.v2.4.1.1-TENOKE (1 GB) applied over",
+          "Game version: v2.4.1.1",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from cumulative 2.7 GB to 640 MB)",
+          "Installation takes 1-2 minutes",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 1.6 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-12-31T20:19:31.931857+00:00"
     },
     {
       "id": "tabletop-tavern",

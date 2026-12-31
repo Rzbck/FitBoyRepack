@@ -1,9 +1,22 @@
 {
   "catalog_version": 2,
-  "generated_at": "2026-12-31T19:31:21.987817+00:00",
+  "generated_at": "2026-12-31T20:17:52.254894+00:00",
   "source_pages": 836,
   "last_full_scan_at": "2026-12-31T17:33:08.301668+00:00",
   "games": [
+    {
+      "id": "card-cultivation",
+      "title": "Card Cultivation – v2.4.1.1",
+      "source_url": "https://fitgirl-repacks.site/card-cultivation/",
+      "image_url": "https://i7.imageban.ru/out/2026/12/31/ddc298c2a7d0c743d19480d5cff0d716.jpg",
+      "post_date": "2026-12-31T23:08:00+03:00",
+      "genres": [
+        "Card game",
+        "2D",
+        "Turn-based"
+      ],
+      "repack_size": "640 MB"
+    },
     {
       "id": "tabletop-tavern",
       "title": "Tabletop Tavern – v1.12.6",

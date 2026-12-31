@@ -5242,10 +5242,8 @@
       "source_url": "https://fitgirl-repacks.site/updates-digest-for-december-26-2026/",
       "classification": "non_game",
       "reason": "updates-digest",
-      "score": 7,
+      "score": 1,
       "signals": [
-        "genres",
-        "repack-size",
         "image"
       ],
       "action": "excluded-new"
@@ -12624,6 +12622,18 @@
         "image"
       ],
       "action": "review-retained"
+    },
+    {
+      "id": "newyear2027",
+      "title": "New Year 2027: Festive Repack, v1.0.2027 + All DLCs & Good Vibes",
+      "source_url": "https://fitgirl-repacks.site/newyear2027/",
+      "classification": "review",
+      "reason": "insufficient-game-signals",
+      "score": 1,
+      "signals": [
+        "image"
+      ],
+      "action": "excluded-new"
     },
     {
       "id": "pro-cycling-manager-2015",

@@ -3107,6 +3107,16 @@
       "action": "excluded-new"
     },
     {
+      "id": "tabletop-tavern-repack-updated",
+      "title": "Tabletop Tavern Repack Updated",
+      "source_url": "https://fitgirl-repacks.site/tabletop-tavern-repack-updated/",
+      "classification": "non_game",
+      "reason": "repack-update-post",
+      "score": 0,
+      "signals": [],
+      "action": "excluded-new"
+    },
+    {
       "id": "tank-squad-repack-updated",
       "title": "Tank Squad Repack Updated",
       "source_url": "https://fitgirl-repacks.site/tank-squad-repack-updated/",
@@ -5274,8 +5284,10 @@
       "source_url": "https://fitgirl-repacks.site/updates-digest-for-december-27-2026/",
       "classification": "non_game",
       "reason": "updates-digest",
-      "score": 1,
+      "score": 7,
       "signals": [
+        "genres",
+        "repack-size",
         "image"
       ],
       "action": "excluded-new"

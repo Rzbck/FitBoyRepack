@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2027-01-01T17:20:41.946449+00:00",
+  "generated_at": "2027-01-01T17:24:35.277330+00:00",
   "source_pages": 836,
   "last_full_scan_at": "2026-12-31T17:33:08.301668+00:00",
   "games": [
@@ -17,7 +17,59 @@
         "Third-person",
         "3D"
       ],
-      "repack_size": "3.9 GB"
+      "repack_size": "3.9 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/cd/49/cd49c92a-cbf4-48dd-83ae-263028893872.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/cd/49/cd49c92a-cbf4-48dd-83ae-263028893872.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/f2/be/f2be532e-1e79-4749-a03d-b8b56dbbd1af.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/f2/be/f2be532e-1e79-4749-a03d-b8b56dbbd1af.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/38/d0/38d0addc-7682-429a-b718-184460d6161d.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/38/d0/38d0addc-7682-429a-b718-184460d6161d.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/5a/7f/5a7f6d85-487a-4b4c-82b5-932c02fd5563.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/5a/7f/5a7f6d85-487a-4b4c-82b5-932c02fd5563.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/d2/f4/d2f4777f-925c-4f20-a0ad-d7303667fb4c.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/d2/f4/d2f4777f-925c-4f20-a0ad-d7303667fb4c.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/5f/38/5f3835d4-fd21-4d86-bf4e-0ccb15712980.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/5f/38/5f3835d4-fd21-4d86-bf4e-0ccb15712980.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2027-01-01T17:24:35.275044+00:00",
+      "details": {
+        "description": "Prepare your defenses during the day and survive until dawn. Defender Bros is a top-down tower defense roguelike where you play as a soldier defending your base, solo or with up to 3 friends.\nAs a Recruit of the Data Administration Corps, your job is to hold down a Base while it collects data on alien planets full of\ngiant man-eating Insects\n. Every morning a drop box brings\nScrap, Ammo and Medkits\n.\nExplore\nthe map, dispatch any hostiles and collect loot for the night.\nSpend your scrap on\nBarricades, Turrets, Flamethrower Turrets, Missile Turrets\nand even\nMechs\nthat you can control or have as a personal bodyguard.\nEvery level gives you a choice of\nrandomized abilities\n, from flaming bullets to invulnerability. When you inevitably die, you get gold to buy\npermanent upgrades\nto all your stats for the next run.\nCreate your perfect space soldier with many\ncustomization options\nfor your character model, skin color and building color.\nYou won’t have to face the bugs alone. Bring\nup to 3 friends\nin local co-op, online or both. If you don’t have any friends, you are automatically provided with a\nCanine Unit\nas your personal bodyguard.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Defender.Bros-TENOKE ISO release: tenoke-defender.bros.iso (5,712,955,392 bytes)",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Smaller archive size (compressed from 5.3 to 3.9 GB)",
+          "Installation takes 3-8 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 5.3 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2027-01-01T17:24:35.275044+00:00"
     },
     {
       "id": "monster-train-2",

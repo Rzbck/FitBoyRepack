@@ -1,9 +1,24 @@
 {
   "catalog_version": 2,
-  "generated_at": "2027-01-01T15:26:43.506783+00:00",
+  "generated_at": "2027-01-01T17:20:41.946449+00:00",
   "source_pages": 836,
   "last_full_scan_at": "2026-12-31T17:33:08.301668+00:00",
   "games": [
+    {
+      "id": "defender-bros",
+      "title": "Defender Bros",
+      "source_url": "https://fitgirl-repacks.site/defender-bros/",
+      "image_url": "https://i6.imageban.ru/out/2027/01/01/8f051dd487908f2275258ae9b14fafd4.jpg",
+      "post_date": "2027-01-01T20:17:37+03:00",
+      "genres": [
+        "Action",
+        "Shooter",
+        "Tower defense",
+        "Third-person",
+        "3D"
+      ],
+      "repack_size": "3.9 GB"
+    },
     {
       "id": "monster-train-2",
       "title": "Monster Train 2: Deluxe Edition, Build #17906 + 4 DLCs/Bonuses",

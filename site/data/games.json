@@ -1,6 +1,6 @@
 {
   "catalog_version": 2,
-  "generated_at": "2027-01-01T23:06:37.565037+00:00",
+  "generated_at": "2027-01-01T23:09:03.457234+00:00",
   "source_pages": 837,
   "last_full_scan_at": "2027-01-01T17:54:24.651062+00:00",
   "games": [
@@ -16,7 +16,60 @@
         "Content randomization",
         "3D"
       ],
-      "repack_size": "38.1 GB"
+      "repack_size": "38.1 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/c5/d5/c5d50da0-081a-4762-ba1d-0c0a44cd9260.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/c5/d5/c5d50da0-081a-4762-ba1d-0c0a44cd9260.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/0a/c7/0ac79897-e9d3-477d-b355-0adbc9476888.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/0a/c7/0ac79897-e9d3-477d-b355-0adbc9476888.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/e8/1a/e81aed37-e060-4c42-85c5-b691d43fd3fc.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e8/1a/e81aed37-e060-4c42-85c5-b691d43fd3fc.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/3d/71/3d711b05-583c-4b31-b86f-259f280c87b6.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/3d/71/3d711b05-583c-4b31-b86f-259f280c87b6.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/28/74/28742b3a-0f61-43d0-98e7-74ef6b0fd9ce.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/28/74/28742b3a-0f61-43d0-98e7-74ef6b0fd9ce.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/4b/de/4bdea55d-a0d1-46e7-b35e-dda0e5ae5836.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/4b/de/4bdea55d-a0d1-46e7-b35e-dda0e5ae5836.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2027-01-01T23:09:03.455399+00:00",
+      "details": {
+        "description": "YOUR SHIP. YOUR WAY FORWARD.\nGalaxy Unwritten is a single-player space sandbox built to connect the freedom of flying your own ship with the depth of running a company. Fight for your next payday, turn raw materials into industry, and build a fleet that works beyond the ship you pilot. Your equipment, contracts and investments shape the life you make among the stars.\nFIND YOUR PLACE AMONG THE STARS\nExplore a procedurally generated galaxy as a freelancer, trader, miner or pirate. Take contracts, choose your allegiances and venture beyond familiar routes. Acquire ships, assign traders and miners, and command the vessels that protect them.\nFOUND A FACTION. CLAIM YOUR TERRITORY.\nFound your own faction, capture sectors and manage the territory you control. Put fleets and industrial assets behind your expansion, and fight to hold the resources your economy depends on.\nFIT YOUR SHIP. CHOOSE YOUR FIGHT.\nPilot fighters and larger warships in real-time combat. Compare equipment, combine modules and refit your ship for the job ahead. Choose your weapons, break enemy shields and keep flying as the hull takes damage. Equipment choices and pilot progression shape how you fight.\nRARE EQUIPMENT. LASTING PROGRESSION.\nOutfit your ships with rare modules and hire hero captains to lead them. Your units gain experience, level up and develop special skills. Your own character grows too: choose your path through an extensive passive skill tree and shape the strengths you bring to the galaxy.\nMINE YOUR WAY\nMine asteroids, harvest gas and send mining drones to work. Take direct control when you want to handle the extraction yourself, or expand your operation with dedicated mining vessels. The resources you bring home can be sold or supplied to your industry.\nTURN WRECKAGE INTO OPPORTUNITY\nRecover valuable equipment and salvage from wrecks, recycle materials and trade goods between stations. Connect what you recover with what your customers need. NPC companies trade and produce alongside you, while rival factions pursue their own interests in the same galaxy.\nBUILD THE INDUSTRY BEHIND YOUR FLEET\nStart with a foundation and connect station modules into your own industrial facilities. Manage supplies and production, then use the output to support your next expansion. Bring your stations, traders, miners and combat ships together as a company with a purpose you choose.\nTAKE THE FIGHT INSIDE\nRecruit, train and equip boarding crews to capture enemy ships and bases. Commit forces to boarding battles involving thousands of combatants, and follow their assault in a tactical simulation. Watch from above or through a crew member’s eyes, select your teams and decide when to send reinforcements.\nMAKE IT YOUR OWN\nThe built-in visual modding tools let you edit supported ship, station-module and equipment data without writing code. Import your own models for local mods and create new combinations within the supported systems.",
+        "game_features": [],
+        "repack_features": [
+          "Based on Galaxy.Unwritten-TENOKE ISO release: tenoke-galaxy.unwritten.iso (63,860,961,280 bytes)",
+          "Game version: v0.9.9",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 59.5 to 38.1 GB)",
+          "Installation takes 12-50 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 59.3 GB",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2027-01-01T23:09:03.455399+00:00"
     },
     {
       "id": "for-the-king-2",

@@ -1,9 +1,86 @@
 {
   "catalog_version": 2,
-  "generated_at": "2027-01-01T17:54:24.651062+00:00",
+  "generated_at": "2027-01-01T19:19:08.020749+00:00",
   "source_pages": 836,
   "last_full_scan_at": "2027-01-01T17:54:24.651062+00:00",
   "games": [
+    {
+      "id": "pathologic-3",
+      "title": "Pathologic 3 – v64163 + 3 DLC/Bonuses",
+      "source_url": "https://fitgirl-repacks.site/pathologic-3/",
+      "image_url": "https://i5.imageban.ru/out/2026/01/10/b1ee5cc6c405c2cccb0e0243fb0b1d95.jpg",
+      "post_date": "2027-01-01T22:00:51+03:00",
+      "genres": [
+        "Adventure",
+        "Open world",
+        "Survival",
+        "First-person",
+        "3D"
+      ],
+      "repack_size": "N/A",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/5a/17/5a177a9a-5794-46c6-af03-3128caa50d36.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/5a/17/5a177a9a-5794-46c6-af03-3128caa50d36.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ad/64/ad64d229-0ab1-4e9e-99f3-80985deb3ee3.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ad/64/ad64d229-0ab1-4e9e-99f3-80985deb3ee3.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/ca/65/ca656b1e-83c5-403d-b60f-12483209aaee.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/ca/65/ca656b1e-83c5-403d-b60f-12483209aaee.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/18/71/1871dda4-3cb3-4a0b-8d01-a6dc909f8e27.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/18/71/1871dda4-3cb3-4a0b-8d01-a6dc909f8e27.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/0a/03/0a03f712-41b1-41cf-b31b-8427704cb53d.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/0a/03/0a03f712-41b1-41cf-b31b-8427704cb53d.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/a5/51/a551b691-d4b0-4248-901b-951b897a84c4.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/a5/51/a551b691-d4b0-4248-901b-951b897a84c4.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
+      "details": {
+        "description": "ARE THERE MISTAKES THAT CAN’T BE FIXED?\nPathologic 3 is a psychological horror game where you have only 12 days to save a town from a mysterious plague.\nYou are Daniil Dankovsky: physician, researcher, prodigy. Your research into the nature of death has brought you to this remote town deep in the eastern steppe, looking for a man said to be immortal.\nBut the outbreak of a deadly contagion sweeps through the town. The immortal man is dead. You failed to stop it.\nNow you must return to the beginning. Fix your mistakes. Save the town.\nEXAMINE PATIENTS, SEE THROUGH THEIR LIES, DELIVER LIFE-OR-DEATH DIAGNOSES.\nORDER QUARANTINES, CURFEWS, DECREES, ROADBLOCKS.\nGAIN THE TRUST OF THE TOWNSFOLK AND THE THREE RULING FAMILIES.\nFIGHT THE PLAGUE IN THE STREETS AND SUPPRESS RIOTS.\nAND IF YOU FIND YOURSELF CORNERED BY YOUR OWN DECISIONS: RETURN TO THE PAST, AND CHOOSE DIFFERENTLY.\nEvery minute counts. Save them all, discover the secrets of immortality… don’t go mad in the process.",
+        "game_features": [
+          "SAVE LIVES",
+          "Bring your medical training to bear. Observation and knowledge are your tools. Work with patients face-to-face. Examine the sick and make diagnoses. Each patient is a unique story – and a medical mystery. They may lie, omit the truth, or hide their motives. You must separate fact from fiction, and identify the real symptoms. Step by step, you’ll get closer to developing a vaccine that could change everything.",
+          "TAKE CONTROL OF THE TOWN",
+          "Fight for every new day. Ensure the town’s survival by imposing your own rules: enforce quarantines, confiscate precious medicine, vaccinate the population, suppress riots, deploy patrols, and declare curfews. You will make mistakes, face their consequences, and unlock new decrees. Your actions will shape the town – even if the people grow to hate you for it. Power is in your hands. It’s up to you whether the streets will see gunfire or fireworks.",
+          "BEND TIME AND SHAPE YOUR STORY",
+          "Made a mistake? Go back, and fix it. Time is your tool for navigating a narrative web filled with moral dilemmas and branching paths. Rewind if you think you could have done better. Keep your eye on your ultimate goal – even if the road there is paved with sacrifices.",
+          "DON’T LOSE YOUR MIND",
+          "How far will you go to find the truth? Your mental state directly affects your actions, and even how you interpret events. Falling into apathy or wandering into mania may lead you to new insights… or to your death."
+        ],
+        "repack_features": [
+          "Based on Pathologic.3.v61974-RUNE ISO release: rune-pathologic.3.v61974.iso (33,870,053,376 bytes)",
+          "Game version: v61974; Supporter Pack, Polyhedral Room & Bonus OST DLCs are included",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Selective Download feature: you may skip downloading and installing of bonus OST",
+          "Smaller archive size (compressed from 31.5 to 26.3/26.5 GB)",
+          "Installation takes 3-15 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: up to 41.6 GB",
+          "Language can be changed in game settings",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
+    },
     {
       "id": "defender-bros",
       "title": "Defender Bros",
@@ -96519,83 +96596,6 @@
           "HDD space after installation: 3.8 GB",
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:16:56.647414+00:00"
-    },
-    {
-      "id": "pathologic-3",
-      "title": "Pathologic 3 – v61974 + 3 DLC/Bonuses",
-      "source_url": "https://fitgirl-repacks.site/pathologic-3/",
-      "image_url": "https://i5.imageban.ru/out/2026/01/10/b1ee5cc6c405c2cccb0e0243fb0b1d95.jpg",
-      "post_date": "2026-02-28T20:30:51+03:00",
-      "genres": [
-        "Adventure",
-        "Open world",
-        "Survival",
-        "First-person",
-        "3D"
-      ],
-      "repack_size": "N/A",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/5a/17/5a177a9a-5794-46c6-af03-3128caa50d36.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/5a/17/5a177a9a-5794-46c6-af03-3128caa50d36.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/ad/64/ad64d229-0ab1-4e9e-99f3-80985deb3ee3.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/ad/64/ad64d229-0ab1-4e9e-99f3-80985deb3ee3.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/ca/65/ca656b1e-83c5-403d-b60f-12483209aaee.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/ca/65/ca656b1e-83c5-403d-b60f-12483209aaee.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/18/71/1871dda4-3cb3-4a0b-8d01-a6dc909f8e27.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/18/71/1871dda4-3cb3-4a0b-8d01-a6dc909f8e27.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/0a/03/0a03f712-41b1-41cf-b31b-8427704cb53d.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/0a/03/0a03f712-41b1-41cf-b31b-8427704cb53d.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/a5/51/a551b691-d4b0-4248-901b-951b897a84c4.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/a5/51/a551b691-d4b0-4248-901b-951b897a84c4.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:16:56.647414+00:00",
-      "details": {
-        "description": "ARE THERE MISTAKES THAT CAN’T BE FIXED?\nPathologic 3 is a psychological horror game where you have only 12 days to save a town from a mysterious plague.\nYou are Daniil Dankovsky: physician, researcher, prodigy. Your research into the nature of death has brought you to this remote town deep in the eastern steppe, looking for a man said to be immortal.\nBut the outbreak of a deadly contagion sweeps through the town. The immortal man is dead. You failed to stop it.\nNow you must return to the beginning. Fix your mistakes. Save the town.\nEXAMINE PATIENTS, SEE THROUGH THEIR LIES, DELIVER LIFE-OR-DEATH DIAGNOSES.\nORDER QUARANTINES, CURFEWS, DECREES, ROADBLOCKS.\nGAIN THE TRUST OF THE TOWNSFOLK AND THE THREE RULING FAMILIES.\nFIGHT THE PLAGUE IN THE STREETS AND SUPPRESS RIOTS.\nAND IF YOU FIND YOURSELF CORNERED BY YOUR OWN DECISIONS: RETURN TO THE PAST, AND CHOOSE DIFFERENTLY.\nEvery minute counts. Save them all, discover the secrets of immortality… don’t go mad in the process.",
-        "game_features": [
-          "SAVE LIVES",
-          "Bring your medical training to bear. Observation and knowledge are your tools. Work with patients face-to-face. Examine the sick and make diagnoses. Each patient is a unique story – and a medical mystery. They may lie, omit the truth, or hide their motives. You must separate fact from fiction, and identify the real symptoms. Step by step, you’ll get closer to developing a vaccine that could change everything.",
-          "TAKE CONTROL OF THE TOWN",
-          "Fight for every new day. Ensure the town’s survival by imposing your own rules: enforce quarantines, confiscate precious medicine, vaccinate the population, suppress riots, deploy patrols, and declare curfews. You will make mistakes, face their consequences, and unlock new decrees. Your actions will shape the town – even if the people grow to hate you for it. Power is in your hands. It’s up to you whether the streets will see gunfire or fireworks.",
-          "BEND TIME AND SHAPE YOUR STORY",
-          "Made a mistake? Go back, and fix it. Time is your tool for navigating a narrative web filled with moral dilemmas and branching paths. Rewind if you think you could have done better. Keep your eye on your ultimate goal – even if the road there is paved with sacrifices.",
-          "DON’T LOSE YOUR MIND",
-          "How far will you go to find the truth? Your mental state directly affects your actions, and even how you interpret events. Falling into apathy or wandering into mania may lead you to new insights… or to your death."
-        ],
-        "repack_features": [
-          "Based on Pathologic.3.v61974-RUNE ISO release: rune-pathologic.3.v61974.iso (33,870,053,376 bytes)",
-          "Game version: v61974; Supporter Pack, Polyhedral Room & Bonus OST DLCs are included",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Selective Download feature: you may skip downloading and installing of bonus OST",
-          "Smaller archive size (compressed from 31.5 to 26.3/26.5 GB)",
-          "Installation takes 3-15 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: up to 41.6 GB",
-          "Language can be changed in game settings",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },

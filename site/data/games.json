@@ -1,9 +1,89 @@
 {
   "catalog_version": 2,
-  "generated_at": "2027-01-01T19:29:17.443868+00:00",
+  "generated_at": "2027-01-01T20:52:43.501125+00:00",
   "source_pages": 837,
   "last_full_scan_at": "2027-01-01T17:54:24.651062+00:00",
   "games": [
+    {
+      "id": "for-the-king-2",
+      "title": "For The King II: Deluxe Edition – v1.15.16 + 7 DLCs/Bonuses",
+      "source_url": "https://fitgirl-repacks.site/for-the-king-2/",
+      "image_url": "https://i2.imageban.ru/out/2023/11/04/19774e6e5039edb79bd85295b46585f6.jpg",
+      "post_date": "2027-01-01T23:20:42+03:00",
+      "genres": [
+        "RPG",
+        "Turn-based",
+        "Isometric",
+        "3D"
+      ],
+      "repack_size": "4.8 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/21/c9/21c9914b-b102-4107-aaef-ff6c3c712123.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/21/c9/21c9914b-b102-4107-aaef-ff6c3c712123.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/57/35/5735968b-3796-4869-b965-a10ae8afa2c3.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/57/35/5735968b-3796-4869-b965-a10ae8afa2c3.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/f0/09/f009c646-cd0a-4ae1-b9ff-2db742d0e048.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/f0/09/f009c646-cd0a-4ae1-b9ff-2db742d0e048.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/5b/86/5b86f85f-c6da-40b8-8090-6826b208c6e3.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/5b/86/5b86f85f-c6da-40b8-8090-6826b208c6e3.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/11/96/1196d38f-2a5c-44f5-8ccd-fd11d54fe8de.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/11/96/1196d38f-2a5c-44f5-8ccd-fd11d54fe8de.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/38/78/38787862-c44d-4c5c-8ca9-9ead7a9cac43.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/38/78/38787862-c44d-4c5c-8ca9-9ead7a9cac43.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
+      "details": {
+        "description": "Once beloved by her people, Queen Rosomon has turned against her subjects, casting them into servitude in the darkness of Fahrul’s mines whilst building alliances with sinister and malevolent forces.\nGather your party in four player co-op or adventure alone through Fahrul as you risk everything to fight the tyrannical queen and bring an end to her oppressive reign.\nFrom the creators of For The King, the much-loved RPG that blends roguelite and tabletop gameplay comes a new chapter in Fahrul’s history, designed on an updated engine bringing innovation and gameplay refinement for returning heroes and new adventurers alike.",
+        "game_features": [
+          "Based on Board Game motifs:",
+          "For The King II is easy for anyone to pick up and play, but takes skill, patience, and strategic excellence to master whilst remaining infinitely replayable with a procedurally generated map that ensures no two playthroughs will ever be the same. Unique yet familiar dice roll inspired movement, encounter and combat mechanics add even more spontaneity and variety as your fortunes rise and fall on the roll of the dice.",
+          "Roguelite-friendly Campaign:",
+          "For The King II provides a complete campaign with over 30 hours of gameplay, split into 5 separate adventures, each narratively linked. The journey is long and the path is treacherous but fear not, if your party fails you will start stronger and wiser on your next playthrough with better starting items to draft into your loadout.",
+          "Team Selection:",
+          "Create your party from 12 unique character classes, each with their own unique perks, strengths and playstyles. From the heavy-handed hitter of The Blacksmith, to the wily potion-wielding Alchemist, you choose which characters will take on the fearsome Queensguard and the combat strategies that will ensure success. Introduce new characters to your party with mercenaries and companions that enable you to pluck wild beasts from the forest floor and recruit ruthless mercenaries from local taverns (",
+          "Four-player game:",
+          "Traverse Fahrul solo or with up-to three friends in four-player co-op. As a solo player you can control all characters in your party, giving you complete ownership of the campaign map and combat strategy whilst in four-player co-op you must coordinate and negotiate with your party members. Play online multiplayer with your friends controlling your own character(s) or play offline co-op on the same PC. Offline co-op supports multiple controllers; each controller will have input control on everyon",
+          "Improved Turn-based Battles:",
+          "Inspired by turn-based classics, For The King II adds strategic depth to much-loved combat mechanics with the new Battle Grid, where movement and position provide you and your enemies with strategic buffs and penalties. Defend the back row by equipping a mighty Tower Shield, push enemies into lethal pools of burning fire, or entangle melee troops with dark magic cast with weapons looted from vanquished foes. The choice is yours!",
+          "Incredible Kingdom:",
+          "Fahrul is both beautiful and deadly in equal measure. On your journey you will encounter a wealth of diverse biome environments brought to life in a breathtaking art style. From lush forests, toxic swamps and lava-filled wastelands to pirate (no scratch that!) Merling-infested tropical seas, For The King II transports you deep into the wonders of Fahrul, leading you further than ever before into this stunningly-imagined land of adventure."
+        ],
+        "repack_features": [
+          "Based on For.The.King.II.Dungeon.Crawl-RUNE ISO release: rune-for.the.king.ii.dungeon.crawl.iso (10,547,855,360 bytes)",
+          "Game version: v1.12.11 (Dungeon Crawl Update); 5 DLCs/Bonuses are included",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "Bonus Soundtrack in WAV format ripped, NOTHING re-encoded. Bonus content (OST in MP3 + Wallpapers) is included by default",
+          "Significantly smaller archive size (compressed from 9.8 to 4.4 GB)",
+          "Installation takes 4-10 minutes (depending on your system)",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 9.2 GB (12.8 GB during installation)",
+          "Language can be changed in game settings",
+          "Repack uses XTool library by Razor12911",
+          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
+    },
     {
       "id": "pathologic-3",
       "title": "Pathologic 3 – v64163 + 3 DLC/Bonuses",
@@ -74766,86 +74846,6 @@
           "Installation takes 8-35 minutes (depending on your system, mostly on your drive speed)",
           "After-install integrity check so you could make sure that everything installed properly",
           "HDD space after installation: up to 55.2 GB",
-          "Language can be changed in game settings",
-          "Repack uses XTool library by Razor12911",
-          "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
-    },
-    {
-      "id": "for-the-king-2",
-      "title": "For The King II: Deluxe Edition – v1.12.11 + 5 DLCs/Bonuses",
-      "source_url": "https://fitgirl-repacks.site/for-the-king-2/",
-      "image_url": "https://i2.imageban.ru/out/2023/11/04/19774e6e5039edb79bd85295b46585f6.jpg",
-      "post_date": "2026-05-19T01:50:42+03:00",
-      "genres": [
-        "RPG",
-        "Turn-based",
-        "Isometric",
-        "3D"
-      ],
-      "repack_size": "4.4 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/21/c9/21c9914b-b102-4107-aaef-ff6c3c712123.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/21/c9/21c9914b-b102-4107-aaef-ff6c3c712123.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/57/35/5735968b-3796-4869-b965-a10ae8afa2c3.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/57/35/5735968b-3796-4869-b965-a10ae8afa2c3.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/f0/09/f009c646-cd0a-4ae1-b9ff-2db742d0e048.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/f0/09/f009c646-cd0a-4ae1-b9ff-2db742d0e048.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/5b/86/5b86f85f-c6da-40b8-8090-6826b208c6e3.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/5b/86/5b86f85f-c6da-40b8-8090-6826b208c6e3.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/11/96/1196d38f-2a5c-44f5-8ccd-fd11d54fe8de.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/11/96/1196d38f-2a5c-44f5-8ccd-fd11d54fe8de.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/38/78/38787862-c44d-4c5c-8ca9-9ead7a9cac43.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/38/78/38787862-c44d-4c5c-8ca9-9ead7a9cac43.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
-      "details": {
-        "description": "Once beloved by her people, Queen Rosomon has turned against her subjects, casting them into servitude in the darkness of Fahrul’s mines whilst building alliances with sinister and malevolent forces.\nGather your party in four player co-op or adventure alone through Fahrul as you risk everything to fight the tyrannical queen and bring an end to her oppressive reign.\nFrom the creators of For The King, the much-loved RPG that blends roguelite and tabletop gameplay comes a new chapter in Fahrul’s history, designed on an updated engine bringing innovation and gameplay refinement for returning heroes and new adventurers alike.",
-        "game_features": [
-          "Based on Board Game motifs:",
-          "For The King II is easy for anyone to pick up and play, but takes skill, patience, and strategic excellence to master whilst remaining infinitely replayable with a procedurally generated map that ensures no two playthroughs will ever be the same. Unique yet familiar dice roll inspired movement, encounter and combat mechanics add even more spontaneity and variety as your fortunes rise and fall on the roll of the dice.",
-          "Roguelite-friendly Campaign:",
-          "For The King II provides a complete campaign with over 30 hours of gameplay, split into 5 separate adventures, each narratively linked. The journey is long and the path is treacherous but fear not, if your party fails you will start stronger and wiser on your next playthrough with better starting items to draft into your loadout.",
-          "Team Selection:",
-          "Create your party from 12 unique character classes, each with their own unique perks, strengths and playstyles. From the heavy-handed hitter of The Blacksmith, to the wily potion-wielding Alchemist, you choose which characters will take on the fearsome Queensguard and the combat strategies that will ensure success. Introduce new characters to your party with mercenaries and companions that enable you to pluck wild beasts from the forest floor and recruit ruthless mercenaries from local taverns (",
-          "Four-player game:",
-          "Traverse Fahrul solo or with up-to three friends in four-player co-op. As a solo player you can control all characters in your party, giving you complete ownership of the campaign map and combat strategy whilst in four-player co-op you must coordinate and negotiate with your party members. Play online multiplayer with your friends controlling your own character(s) or play offline co-op on the same PC. Offline co-op supports multiple controllers; each controller will have input control on everyon",
-          "Improved Turn-based Battles:",
-          "Inspired by turn-based classics, For The King II adds strategic depth to much-loved combat mechanics with the new Battle Grid, where movement and position provide you and your enemies with strategic buffs and penalties. Defend the back row by equipping a mighty Tower Shield, push enemies into lethal pools of burning fire, or entangle melee troops with dark magic cast with weapons looted from vanquished foes. The choice is yours!",
-          "Incredible Kingdom:",
-          "Fahrul is both beautiful and deadly in equal measure. On your journey you will encounter a wealth of diverse biome environments brought to life in a breathtaking art style. From lush forests, toxic swamps and lava-filled wastelands to pirate (no scratch that!) Merling-infested tropical seas, For The King II transports you deep into the wonders of Fahrul, leading you further than ever before into this stunningly-imagined land of adventure."
-        ],
-        "repack_features": [
-          "Based on For.The.King.II.Dungeon.Crawl-RUNE ISO release: rune-for.the.king.ii.dungeon.crawl.iso (10,547,855,360 bytes)",
-          "Game version: v1.12.11 (Dungeon Crawl Update); 5 DLCs/Bonuses are included",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "Bonus Soundtrack in WAV format ripped, NOTHING re-encoded. Bonus content (OST in MP3 + Wallpapers) is included by default",
-          "Significantly smaller archive size (compressed from 9.8 to 4.4 GB)",
-          "Installation takes 4-10 minutes (depending on your system)",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 9.2 GB (12.8 GB during installation)",
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"

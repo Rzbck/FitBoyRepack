@@ -262,6 +262,16 @@
       "action": "excluded-new"
     },
     {
+      "id": "automobilista-2-repack-updated-11",
+      "title": "Automobilista 2 Repack Updated",
+      "source_url": "https://fitgirl-repacks.site/automobilista-2-repack-updated-11/",
+      "classification": "non_game",
+      "reason": "repack-update-post",
+      "score": 0,
+      "signals": [],
+      "action": "excluded-new"
+    },
+    {
       "id": "ball-x-pit-repack-updated",
       "title": "BALL x PIT Repack Updated",
       "source_url": "https://fitgirl-repacks.site/ball-x-pit-repack-updated/",
@@ -5438,10 +5448,8 @@
       "source_url": "https://fitgirl-repacks.site/updates-digest-for-december-31-2026/",
       "classification": "non_game",
       "reason": "updates-digest",
-      "score": 7,
+      "score": 1,
       "signals": [
-        "genres",
-        "repack-size",
         "image"
       ],
       "action": "excluded-new"

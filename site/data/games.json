@@ -1,9 +1,75 @@
 {
   "catalog_version": 2,
-  "generated_at": "2027-01-01T23:09:03.457234+00:00",
+  "generated_at": "2027-01-02T00:50:36.234729+00:00",
   "source_pages": 837,
   "last_full_scan_at": "2027-01-01T17:54:24.651062+00:00",
   "games": [
+    {
+      "id": "automobilista-2",
+      "title": "Automobilista 2: All-Inclusive Bundle, v1.7.1.0.3563 + 32 DLCs",
+      "source_url": "https://fitgirl-repacks.site/automobilista-2/",
+      "image_url": "https://i6.imageban.ru/out/2021/10/04/f773685507caac665f7d53baa6288b3d.jpg",
+      "post_date": "2027-01-02T03:00:11+03:00",
+      "genres": [
+        "Racing",
+        "Simulation",
+        "3D"
+      ],
+      "repack_size": "28.2 GB",
+      "media": [
+        {
+          "url": "https://s01.riotpixels.net/data/e2/8d/e28ddb11-1ee3-4b12-9f71-a2238c29e7e5.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/e2/8d/e28ddb11-1ee3-4b12-9f71-a2238c29e7e5.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/94/c3/94c3b33d-92cc-450b-baf2-a103c446c974.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/94/c3/94c3b33d-92cc-450b-baf2-a103c446c974.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b8/37/b837e317-5653-49f3-851a-b077e4fee0f2.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b8/37/b837e317-5653-49f3-851a-b077e4fee0f2.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/b6/a3/b6a3c056-96d2-4449-9180-dac905904351.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/b6/a3/b6a3c056-96d2-4449-9180-dac905904351.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/7c/b9/7cb97f26-28e3-495b-a514-89398e102fbf.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/7c/b9/7cb97f26-28e3-495b-a514-89398e102fbf.jpg.240p.jpg"
+        },
+        {
+          "url": "https://s01.riotpixels.net/data/5e/b0/5eb0b8f7-9f3c-45b2-ab58-a9ddbfd2083d.jpg",
+          "type": "image",
+          "preview_url": "https://s01.riotpixels.net/data/5e/b0/5eb0b8f7-9f3c-45b2-ab58-a9ddbfd2083d.jpg.240p.jpg"
+        }
+      ],
+      "media_version": 7,
+      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
+      "details": {
+        "description": "Automobilista 2 is the culmination of a project developed over the course of nearly a decade. At its core, it is a comprehensive simulation of the brazilian motorsports scene, featuring all major brazilian racing series, race tracks and manufacturers.\nPacking an even larger roster of diverse cars and tracks than its predecessor, Automobilista 2 ventures further into the best of international motorsports, including prestigious brands along with iconic venues such as Brands Hatch, Mount Panorama and Imola, at the same time continuing to explore the more exotic and exciting forms of motorsports from around the world.\nBoosted by a new technical partnership with the developers of the award-winning Project CARS series, Automobilista 2 is built on the MADNESS engine, providing incredible graphical quality, the most advanced dynamic weather and track condition systems in a racing simulator and superior VR support, to deliver a substantial realism upgrade over its precedecessor and a fully immersive visual experience.\nIncluded DLCs:\nAdrenaline Pack Pt1\nAdrenaline Pack Pt2\nBrazilian Racing Legends Pack Pt1\nCircuit de Barcelona-Catalunya\nCircuit des 24 Heures du Mans\nEndurance Pack Pt1\nEndurance Pack Pt2\nEndurance Pack Pt3\nFormula HiTech\nHistorical Endurance Pack Pt1\nHistorical Track Pack Pt1\nHistorical Track Pack Pt2\nHistorical Track Pack Pt3\nHistorical Track Pack Pt4\nHockenheimring Pack\nHungaroring\nIMSA Track Pack\nLamborghini Dream Pack Pt1\nLamborghini Dream Pack Pt2\nMonza Pack\nNurburgring 2025\nNurburgring Pack\nRacin’ USA Pack Pt1\nRacin’ USA Pack Pt2\nRacin’ USA Pack Pt3\nSilverstone Pack\nSpa-Francorchamps Pack\nSupercars Pack Pt1\nSupercars Pack Pt2\n2020-2021 Season Pass, Premium Expansion Packs, Premium Track Pack & Racin’ USA Full Expansion Pack DLCs are not counted here, as those are not real DLCs, but just containers for other DLCs",
+        "game_features": [],
+        "repack_features": [
+          "Based on Automobilista.2.Hungaroring-RUNE ISO release: rune-automobilista.2.hungaroring.iso (117,920,268,288 bytes)",
+          "Game version: v1.6.9.8.3359; 29 DLCs are included and activated",
+          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
+          "NOTHING ripped, NOTHING re-encoded",
+          "Significantly smaller archive size (compressed from 109.8 to 26.8 GB)",
+          "Installation takes from 35 minutes up to 2 hours, depending on your config",
+          "After-install integrity check so you could make sure that everything installed properly",
+          "HDD space after installation: 141.3 GB (up to 179.6 GB during installation)",
+          "Language can be changed in “steam_emu.ini” file",
+          "Repack uses XTool library by Razor12911",
+          "At least 4 GB of free RAM (inc. virtual) required for installing this repack"
+        ]
+      },
+      "details_version": 1,
+      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
+    },
     {
       "id": "galaxy-unwritten",
       "title": "Galaxy Unwritten – v0.9.9",
@@ -62585,72 +62651,6 @@
           "Language can be changed in game settings",
           "Repack uses XTool library by Razor12911",
           "At least 2 GB of free RAM (inc. virtual) required for installing this repack"
-        ]
-      },
-      "details_version": 1,
-      "details_checked_at": "2026-10-01T08:15:21.074025+00:00"
-    },
-    {
-      "id": "automobilista-2",
-      "title": "Automobilista 2: All-Inclusive Bundle, v1.6.9.8.3359 + 29 DLCs",
-      "source_url": "https://fitgirl-repacks.site/automobilista-2/",
-      "image_url": "https://i6.imageban.ru/out/2021/10/04/f773685507caac665f7d53baa6288b3d.jpg",
-      "post_date": "2026-06-17T00:01:11+03:00",
-      "genres": [
-        "Racing",
-        "Simulation",
-        "3D"
-      ],
-      "repack_size": "26.8 GB",
-      "media": [
-        {
-          "url": "https://s01.riotpixels.net/data/e2/8d/e28ddb11-1ee3-4b12-9f71-a2238c29e7e5.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/e2/8d/e28ddb11-1ee3-4b12-9f71-a2238c29e7e5.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/94/c3/94c3b33d-92cc-450b-baf2-a103c446c974.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/94/c3/94c3b33d-92cc-450b-baf2-a103c446c974.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/b8/37/b837e317-5653-49f3-851a-b077e4fee0f2.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/b8/37/b837e317-5653-49f3-851a-b077e4fee0f2.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/b6/a3/b6a3c056-96d2-4449-9180-dac905904351.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/b6/a3/b6a3c056-96d2-4449-9180-dac905904351.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/7c/b9/7cb97f26-28e3-495b-a514-89398e102fbf.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/7c/b9/7cb97f26-28e3-495b-a514-89398e102fbf.jpg.240p.jpg"
-        },
-        {
-          "url": "https://s01.riotpixels.net/data/5e/b0/5eb0b8f7-9f3c-45b2-ab58-a9ddbfd2083d.jpg",
-          "type": "image",
-          "preview_url": "https://s01.riotpixels.net/data/5e/b0/5eb0b8f7-9f3c-45b2-ab58-a9ddbfd2083d.jpg.240p.jpg"
-        }
-      ],
-      "media_version": 7,
-      "media_checked_at": "2026-10-01T08:15:21.074025+00:00",
-      "details": {
-        "description": "Automobilista 2 is the culmination of a project developed over the course of nearly a decade. At its core, it is a comprehensive simulation of the brazilian motorsports scene, featuring all major brazilian racing series, race tracks and manufacturers.\nPacking an even larger roster of diverse cars and tracks than its predecessor, Automobilista 2 ventures further into the best of international motorsports, including prestigious brands along with iconic venues such as Brands Hatch, Mount Panorama and Imola, at the same time continuing to explore the more exotic and exciting forms of motorsports from around the world.\nBoosted by a new technical partnership with the developers of the award-winning Project CARS series, Automobilista 2 is built on the MADNESS engine, providing incredible graphical quality, the most advanced dynamic weather and track condition systems in a racing simulator and superior VR support, to deliver a substantial realism upgrade over its precedecessor and a fully immersive visual experience.\nIncluded DLCs:\nAdrenaline Pack Pt1\nAdrenaline Pack Pt2\nBrazilian Racing Legends Pack Pt1\nCircuit de Barcelona-Catalunya\nCircuit des 24 Heures du Mans\nEndurance Pack Pt1\nEndurance Pack Pt2\nEndurance Pack Pt3\nFormula HiTech\nHistorical Endurance Pack Pt1\nHistorical Track Pack Pt1\nHistorical Track Pack Pt2\nHistorical Track Pack Pt3\nHistorical Track Pack Pt4\nHockenheimring Pack\nHungaroring\nIMSA Track Pack\nLamborghini Dream Pack Pt1\nLamborghini Dream Pack Pt2\nMonza Pack\nNurburgring 2025\nNurburgring Pack\nRacin’ USA Pack Pt1\nRacin’ USA Pack Pt2\nRacin’ USA Pack Pt3\nSilverstone Pack\nSpa-Francorchamps Pack\nSupercars Pack Pt1\nSupercars Pack Pt2\n2020-2021 Season Pass, Premium Expansion Packs, Premium Track Pack & Racin’ USA Full Expansion Pack DLCs are not counted here, as those are not real DLCs, but just containers for other DLCs",
-        "game_features": [],
-        "repack_features": [
-          "Based on Automobilista.2.Hungaroring-RUNE ISO release: rune-automobilista.2.hungaroring.iso (117,920,268,288 bytes)",
-          "Game version: v1.6.9.8.3359; 29 DLCs are included and activated",
-          "100% Lossless & MD5 Perfect: all files are identical to originals after installation",
-          "NOTHING ripped, NOTHING re-encoded",
-          "Significantly smaller archive size (compressed from 109.8 to 26.8 GB)",
-          "Installation takes from 35 minutes up to 2 hours, depending on your config",
-          "After-install integrity check so you could make sure that everything installed properly",
-          "HDD space after installation: 141.3 GB (up to 179.6 GB during installation)",
-          "Language can be changed in “steam_emu.ini” file",
-          "Repack uses XTool library by Razor12911",
-          "At least 4 GB of free RAM (inc. virtual) required for installing this repack"
         ]
       },
       "details_version": 1,
